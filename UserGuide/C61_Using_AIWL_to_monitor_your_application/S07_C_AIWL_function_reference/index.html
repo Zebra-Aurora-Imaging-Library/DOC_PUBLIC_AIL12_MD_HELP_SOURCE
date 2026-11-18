@@ -1,0 +1,876 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">C/C++ Aurora Imaging Web Library function reference | Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="C/C++ Aurora Imaging Web Library function reference | Documentation"><meta data-rh="true" name="description" content="The following functions are available for creating an Aurora Imaging Web Library client using C/C++."><meta data-rh="true" property="og:description" content="The following functions are available for creating an Aurora Imaging Web Library client using C/C++."><link data-rh="true" rel="icon" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference" hreflang="en"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"C/C++ Aurora Imaging Web Library function reference","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference"}]}</script><link rel="stylesheet" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/css/styles.25ba2b73.css">
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/runtime~main.be728705.js" defer="defer"></script>
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/main.bbf95216.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><div class="navbar__logo"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Documentation</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/toc">User Guide</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc">Reference</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/BoardSpecificNotes/toc">Board-Specific Notes</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Examples/toc">Examples</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" aria-label="Search" class="navbar__search-button" style="display:flex;align-items:center;gap:0.4rem;padding:0.3rem 0.75rem;border:1px solid var(--ifm-toc-border-color);border-radius:999px;background:transparent;color:var(--ifm-font-color-secondary);font-size:0.8125rem;cursor:pointer;transition:border-color 0.15s, color 0.15s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>Search<kbd style="margin-left:0.25rem;padding:0.1rem 0.35rem;font-size:0.7rem;border:1px solid var(--ifm-toc-border-color);border-radius:4px;opacity:0.6;font-family:inherit">⌘K</kbd></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/toc"><span title="Table of Contents" class="linkLabel_WmDU">Table of Contents</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C00_AIL_Introduction/ChapterInformation"><span title="C00_AIL_Introduction" class="categoryLinkLabel_W154">C00_AIL_Introduction</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C01_Tools_and_utilities/ChapterInformation"><span title="C01_Tools_and_utilities" class="categoryLinkLabel_W154">C01_Tools_and_utilities</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C02_Building_an_application/ChapterInformation"><span title="C02_Building_an_application" class="categoryLinkLabel_W154">C02_Building_an_application</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C03_Image_processing/ChapterInformation"><span title="C03_Image_processing" class="categoryLinkLabel_W154">C03_Image_processing</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C04_Advanced_image_processing/ChapterInformation"><span title="C04_Advanced_image_processing" class="categoryLinkLabel_W154">C04_Advanced_image_processing</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C05_Specialized_image_processing/ChapterInformation"><span title="C05_Specialized_image_processing" class="categoryLinkLabel_W154">C05_Specialized_image_processing</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C06_Blob_analysis/ChapterInformation"><span title="C06_Blob_analysis" class="categoryLinkLabel_W154">C06_Blob_analysis</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C07_Pattern_matching/ChapterInformation"><span title="C07_Pattern_matching" class="categoryLinkLabel_W154">C07_Pattern_matching</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C08_Geometric_Model_Finder/ChapterInformation"><span title="C08_Geometric_Model_Finder" class="categoryLinkLabel_W154">C08_Geometric_Model_Finder</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C09_Advanced_Geometric_Matcher/ChapterInformation"><span title="C09_Advanced_Geometric_Matcher" class="categoryLinkLabel_W154">C09_Advanced_Geometric_Matcher</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C10_Edge_Finder/ChapterInformation"><span title="C10_Edge_Finder" class="categoryLinkLabel_W154">C10_Edge_Finder</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C11_Registration/ChapterInformation"><span title="C11_Registration" class="categoryLinkLabel_W154">C11_Registration</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C12_Correlation_stitching_registration/ChapterInformation"><span title="C12_Correlation_stitching_registration" class="categoryLinkLabel_W154">C12_Correlation_stitching_registration</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C13_Optical_character_recognition/ChapterInformation"><span title="C13_Optical_character_recognition" class="categoryLinkLabel_W154">C13_Optical_character_recognition</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C14_String_Reader/ChapterInformation"><span title="C14_String_Reader" class="categoryLinkLabel_W154">C14_String_Reader</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C15_SureDotOCR/ChapterInformation"><span title="C15_SureDotOCR" class="categoryLinkLabel_W154">C15_SureDotOCR</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C16_Deep_learning_OCR/ChapterInformation"><span title="C16_Deep_learning_OCR" class="categoryLinkLabel_W154">C16_Deep_learning_OCR</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C17_Codes/ChapterInformation"><span title="C17_Codes" class="categoryLinkLabel_W154">C17_Codes</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C18_More_on_grading_codes/ChapterInformation"><span title="C18_More_on_grading_codes" class="categoryLinkLabel_W154">C18_More_on_grading_codes</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C19_Measurements/ChapterInformation"><span title="C19_Measurements" class="categoryLinkLabel_W154">C19_Measurements</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C20_Bead/ChapterInformation"><span title="C20_Bead" class="categoryLinkLabel_W154">C20_Bead</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C21_Metrology/ChapterInformation"><span title="C21_Metrology" class="categoryLinkLabel_W154">C21_Metrology</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C22_Color/ChapterInformation"><span title="C22_Color" class="categoryLinkLabel_W154">C22_Color</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C23_Data_buffers/ChapterInformation"><span title="C23_Data_buffers" class="categoryLinkLabel_W154">C23_Data_buffers</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C24_Lookup_tables/ChapterInformation"><span title="C24_Lookup_tables" class="categoryLinkLabel_W154">C24_Lookup_tables</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C25_Displaying_an_image/ChapterInformation"><span title="C25_Displaying_an_image" class="categoryLinkLabel_W154">C25_Displaying_an_image</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C26_Generating_graphics/ChapterInformation"><span title="C26_Generating_graphics" class="categoryLinkLabel_W154">C26_Generating_graphics</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C27_Grabbing_with_your_digitizer/ChapterInformation"><span title="C27_Grabbing_with_your_digitizer" class="categoryLinkLabel_W154">C27_Grabbing_with_your_digitizer</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C28_Calibration/ChapterInformation"><span title="C28_Calibration" class="categoryLinkLabel_W154">C28_Calibration</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C29_Fixturing/ChapterInformation"><span title="C29_Fixturing" class="categoryLinkLabel_W154">C29_Fixturing</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C30_JPEG_and_JPEG2000_compression/ChapterInformation"><span title="C30_JPEG_and_JPEG2000_compression" class="categoryLinkLabel_W154">C30_JPEG_and_JPEG2000_compression</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C31_Sequence/ChapterInformation"><span title="C31_Sequence" class="categoryLinkLabel_W154">C31_Sequence</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C32_3D_processing_and_analysis_overview/ChapterInformation"><span title="C32_3D_processing_and_analysis_overview" class="categoryLinkLabel_W154">C32_3D_processing_and_analysis_overview</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C33_Common_tasks_with_3D_data/ChapterInformation"><span title="C33_Common_tasks_with_3D_data" class="categoryLinkLabel_W154">C33_Common_tasks_with_3D_data</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C34_3D_analysis_using_planar_views_of_an_object/ChapterInformation"><span title="C34_3D_analysis_using_planar_views_of_an_object" class="categoryLinkLabel_W154">C34_3D_analysis_using_planar_views_of_an_object</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C35_3D_Image_processing/ChapterInformation"><span title="C35_3D_Image_processing" class="categoryLinkLabel_W154">C35_3D_Image_processing</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C36_3D_Blob_analysis/ChapterInformation"><span title="C36_3D_Blob_analysis" class="categoryLinkLabel_W154">C36_3D_Blob_analysis</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C37_3D_Model_finder/ChapterInformation"><span title="C37_3D_Model_finder" class="categoryLinkLabel_W154">C37_3D_Model_finder</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C38_3D_Measurement/ChapterInformation"><span title="C38_3D_Measurement" class="categoryLinkLabel_W154">C38_3D_Measurement</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C39_3D_Metrology/ChapterInformation"><span title="C39_3D_Metrology" class="categoryLinkLabel_W154">C39_3D_Metrology</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C40_3D_Registration/ChapterInformation"><span title="C40_3D_Registration" class="categoryLinkLabel_W154">C40_3D_Registration</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C41_3D_Containers/ChapterInformation"><span title="C41_3D_Containers" class="categoryLinkLabel_W154">C41_3D_Containers</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C42_Grabbing_from_3D_sensors/ChapterInformation"><span title="C42_Grabbing_from_3D_sensors" class="categoryLinkLabel_W154">C42_Grabbing_from_3D_sensors</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C43_3D_Display_and_graphics/ChapterInformation"><span title="C43_3D_Display_and_graphics" class="categoryLinkLabel_W154">C43_3D_Display_and_graphics</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C44_Using_the_3D_Geometry_module/ChapterInformation"><span title="C44_Using_the_3D_Geometry_module" class="categoryLinkLabel_W154">C44_Using_the_3D_Geometry_module</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C45_Fixturing_in_3D/ChapterInformation"><span title="C45_Fixturing_in_3D" class="categoryLinkLabel_W154">C45_Fixturing_in_3D</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C46_3D_reconstruction_using_laser_line_profiling/ChapterInformation"><span title="C46_3D_reconstruction_using_laser_line_profiling" class="categoryLinkLabel_W154">C46_3D_reconstruction_using_laser_line_profiling</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C47_ML_with_the_MIL_Classification_module/ChapterInformation"><span title="C47_ML_with_the_MIL_Classification_module" class="categoryLinkLabel_W154">C47_ML_with_the_MIL_Classification_module</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C48_ML_Datasets/ChapterInformation"><span title="C48_ML_Datasets" class="categoryLinkLabel_W154">C48_ML_Datasets</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C49_ML_Training/ChapterInformation"><span title="C49_ML_Training" class="categoryLinkLabel_W154">C49_ML_Training</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C50_ML_Prediction/ChapterInformation"><span title="C50_ML_Prediction" class="categoryLinkLabel_W154">C50_ML_Prediction</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C51_ML_Image_classification/ChapterInformation"><span title="C51_ML_Image_classification" class="categoryLinkLabel_W154">C51_ML_Image_classification</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C52_ML_Segmentation/ChapterInformation"><span title="C52_ML_Segmentation" class="categoryLinkLabel_W154">C52_ML_Segmentation</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C53_ML_Object_detection/ChapterInformation"><span title="C53_ML_Object_detection" class="categoryLinkLabel_W154">C53_ML_Object_detection</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C54_ML_Anomaly_detection/ChapterInformation"><span title="C54_ML_Anomaly_detection" class="categoryLinkLabel_W154">C54_ML_Anomaly_detection</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C55_ML_Feature_classification/ChapterInformation"><span title="C55_ML_Feature_classification" class="categoryLinkLabel_W154">C55_ML_Feature_classification</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C56_ML_Locate_points/ChapterInformation"><span title="C56_ML_Locate_points" class="categoryLinkLabel_W154">C56_ML_Locate_points</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C57_ML_Locate_objects_2/ChapterInformation"><span title="C57_ML_Locate_objects_2" class="categoryLinkLabel_W154">C57_ML_Locate_objects_2</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C58_ML_Detect_features/ChapterInformation"><span title="C58_ML_Detect_features" class="categoryLinkLabel_W154">C58_ML_Detect_features</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C59_IO_signals/ChapterInformation"><span title="C59_IO_signals" class="categoryLinkLabel_W154">C59_IO_signals</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C60_Industrial_communication/ChapterInformation"><span title="C60_Industrial_communication" class="categoryLinkLabel_W154">C60_Industrial_communication</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/ChapterInformation"><span title="C61_Using_AIWL_to_monitor_your_application" class="categoryLinkLabel_W154">C61_Using_AIWL_to_monitor_your_application</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/ChapterInformation"><span title="Using Aurora Imaging Web Library to monitor your application" class="linkLabel_WmDU">Using Aurora Imaging Web Library to monitor your application</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S01_AIWL_overview"><span title="Aurora Imaging Web Library overview" class="linkLabel_WmDU">Aurora Imaging Web Library overview</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S02_Basic_concepts"><span title="Basic concepts for Aurora Imaging Web Library" class="linkLabel_WmDU">Basic concepts for Aurora Imaging Web Library</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S03_Using_AIWL_to_monitor_your_application"><span title="Fundamentals for creating your Aurora Imaging Web Library client application" class="linkLabel_WmDU">Fundamentals for creating your Aurora Imaging Web Library client application</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S04_Creating_an_AIWL_client_with_JavaScript"><span title="Creating an Aurora Imaging Web Library client application with JavaScript" class="linkLabel_WmDU">Creating an Aurora Imaging Web Library client application with JavaScript</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S05_JavaScript_AIWL_function_reference"><span title="JavaScript Aurora Imaging Web Library function reference" class="linkLabel_WmDU">JavaScript Aurora Imaging Web Library function reference</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S06_Creating_an_AIWL_client_with_C"><span title="Creating an Aurora Imaging Web Library client application with C/C++" class="linkLabel_WmDU">Creating an Aurora Imaging Web Library client application with C/C++</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference"><span title="C/C++ Aurora Imaging Web Library function reference" class="linkLabel_WmDU">C/C++ Aurora Imaging Web Library function reference</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S08_Miscellaneous_AIWL_notes_Command_reference"><span title="Miscellaneous reference information for Aurora Imaging Web Library" class="linkLabel_WmDU">Miscellaneous reference information for Aurora Imaging Web Library</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S09_Miscellaneous_AIWL_notes_User_guide"><span title="Miscellaneous user guide information for Aurora Imaging Web Library" class="linkLabel_WmDU">Miscellaneous user guide information for Aurora Imaging Web Library</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C62_Using_AIL_with_Python/ChapterInformation"><span title="C62_Using_AIL_with_Python" class="categoryLinkLabel_W154">C62_Using_AIL_with_Python</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C63_Using_AIL_with_NET/ChapterInformation"><span title="C63_Using_AIL_with_NET" class="categoryLinkLabel_W154">C63_Using_AIL_with_NET</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C64_Using_AIL_under_Linux/ChapterInformation"><span title="C64_Using_AIL_under_Linux" class="categoryLinkLabel_W154">C64_Using_AIL_under_Linux</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C65_Using_Linux_and_GigE_Vision_Cameras/ChapterInformation"><span title="C65_Using_Linux_and_GigE_Vision_Cameras" class="categoryLinkLabel_W154">C65_Using_Linux_and_GigE_Vision_Cameras</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C66_Distributed_AIL/ChapterInformation"><span title="C66_Distributed_AIL" class="categoryLinkLabel_W154">C66_Distributed_AIL</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C67_HTTP_servers/ChapterInformation"><span title="C67_HTTP_servers" class="categoryLinkLabel_W154">C67_HTTP_servers</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C68_Development_and_Debugging_Tools_and_Techniques/ChapterInformation"><span title="C68_Development_and_Debugging_Tools_and_Techniques" class="categoryLinkLabel_W154">C68_Development_and_Debugging_Tools_and_Techniques</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C69_Using_AIL_with_multiprocessing_and_under_multithread_systems/ChapterInformation"><span title="C69_Using_AIL_with_multiprocessing_and_under_multithread_systems" class="categoryLinkLabel_W154">C69_Using_AIL_with_multiprocessing_and_under_multithread_systems</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C70_Using_AIL_with_FPGA_processing/ChapterInformation"><span title="C70_Using_AIL_with_FPGA_processing" class="categoryLinkLabel_W154">C70_Using_AIL_with_FPGA_processing</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C71_The_AIL_function_development_module/ChapterInformation"><span title="C71_The_AIL_function_development_module" class="categoryLinkLabel_W154">C71_The_AIL_function_development_module</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C72_Distribution_and_licensing/ChapterInformation"><span title="C72_Distribution_and_licensing" class="categoryLinkLabel_W154">C72_Distribution_and_licensing</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C73_About_the_Help/ChapterInformation"><span title="C73_About_the_Help" class="categoryLinkLabel_W154">C73_About_the_Help</span></a></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">C61_Using_AIWL_to_monitor_your_application</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">C/C++ Aurora Imaging Web Library function reference</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>C/C++ Aurora Imaging Web Library function reference</h1></header>
+<p>The following functions are available for creating an Aurora Imaging Web Library client using C/C++.</p>
+<p>To use these functions, you must include <em>AIWL.h</em> and link to <em>AIWLclient.dll</em> (under Windows) or <em>AIWLclient.so</em> (under Linux).</p>
+<blockquote>
+<p><strong>Note:</strong> The C++ function names (including the <code>AIWL</code> namespace) are used. For C, replace the namespace with the prefix Aurora Imaging Web Library. For example, instead of <code>AIWL::MappCloseConnection</code>, use <code>AIWLMappCloseConnection</code>. Unlike JavaScript, Aurora Imaging Library constants have no prefix in C nor namespace in C++.</p>
+</blockquote>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmapp">AIWL::Mapp<a href="#aiwlmapp" class="hash-link" aria-label="Direct link to AIWL::Mapp" title="Direct link to AIWL::Mapp" translate="no">​</a></h2>
+<p>The functions prefixed with AIWL::Mapp make up the Aurora Imaging Web Library Application module. The Application module allows you to connect to an Aurora Imaging Web Library server, inquire the Aurora Imaging Library identifiers of objects published by an server, and hook functions to connection and publishing events.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmappcloseconnection">AIWL::MappCloseConnection<a href="#aiwlmappcloseconnection" class="hash-link" aria-label="Direct link to AIWL::MappCloseConnection" title="Direct link to AIWL::MappCloseConnection" translate="no">​</a></h3>
+<p>This function closes a connection to an Aurora Imaging Web Library server application opened by <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappOpenConnection</a>.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappCloseConnection"><code>MappCloseConnection</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MappCloseConnection</strong> (<em>AIL_ID</em> <strong>ContextAppId</strong>)</th></tr></thead><tbody><tr><td><strong>ContextAppId</strong></td><td>Specifies the client-side Aurora Imaging Library application context identifier of the Aurora Imaging Web Library server application from which to disconnect. The application context identifier must have been previously obtained, typically when connecting to the server application using<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappOpenConnection</a>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmappcontrol">AIWL::MappControl<a href="#aiwlmappcontrol" class="hash-link" aria-label="Direct link to AIWL::MappControl" title="Direct link to AIWL::MappControl" translate="no">​</a></h3>
+<p>This function controls the settings of your Aurora Imaging Web Library client application environment.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappControl"><code>MappControl</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MappControl</strong> (<em>AIL_ID</em> <strong>ContextAppId</strong>,<em>AIL_INT64</em> <strong>ControlType</strong>,<em>AIL_INT</em> <strong>ControlValue</strong>)</th></tr></thead><tbody><tr><td><strong>ContextAppId</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_DEFAULT</code>.</td></tr><tr><td><strong>ControlType</strong></td><td>Specifies the type of application setting about which to inquire. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_ERROR</code></td><td>Sets whether the printing of error messages to screen is enabled. In this case, set <strong>ControlValue</strong> to one of the following values:</td></tr><tr><td><code>M_PRINT_DISABLE</code></td><td>Specifies not to print error messages. If error printing is disabled, you can still check for errors. To do so, hook a function to application errors using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappHookFunction</a>with <code>M_ERROR</code>. You can retrieve the error code within the hook-handler function, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappGetHookInfo</a> with <code>M_ERROR</code>.</td></tr><tr><td><code>M_PRINT_ENABLE</code></td><td>Specifies to print error messages. This is the default value.</td></tr><tr><td><strong>ControlValue</strong></td><td>Specifies the setting&#x27;s new value.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmappgethookinfo">AIWL::MappGetHookInfo<a href="#aiwlmappgethookinfo" class="hash-link" aria-label="Direct link to AIWL::MappGetHookInfo" title="Direct link to AIWL::MappGetHookInfo" translate="no">​</a></h3>
+<p>This function retrieves information about the event that caused the hook-handler function to be called. This function should only be called within the scope of an application hook-handler function call (see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappHookFunction</a>).</p>
+<p>The returned value is the requested information.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappGetHookInfo"><code>MappGetHookInfo</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>AIL_INT</em> <strong>AIWL::MappGetHookInfo</strong> (<em>AIL_ID</em> <strong>ContextAppId</strong>,<em>AIL_ID</em> <strong>EventId</strong>,<em>AIL_INT64</em> <strong>InfoType</strong>,<em>void *</em> **UserVarPtr **)</th></tr></thead><tbody><tr><td><strong>ContextAppId</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_DEFAULT</code>.</td></tr><tr><td><strong>EventId</strong></td><td>Specifies the application event identifier received by the hook-handler function</td></tr><tr><td><strong>InfoType</strong></td><td>Specifies the type of information to get. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_CURRENT</code></td><td>Retrieves the error code returned by the last Aurora Imaging Web Library function call (if the hook-handler function was called due to an <code>M_ERROR</code> event type). The current-error code is reset to <code>M_NULL_ERROR</code> before each function call and is set to a specific error code if an error occurs while trying to execute the function. &gt; <strong>Note:</strong> This only retrieves error codes for your Aurora Imaging Web Library client application; it does not retrieve error codes for the Aurora Imaging Web Library server. In this case,<strong>UserVarPtr</strong> returns the error code; the recommended casting type for the data is <em>AIL_INT</em>. &gt; <strong>Note:</strong> You can combine this value with <code>M_MESSAGE</code>.</td></tr><tr><td><code>M_CURRENT_SUB_1</code></td><td>Retrieves the first error subcode returned by the last Aurora Imaging Web Library function call (if the hook-handler function was called due to an <code>M_ERROR</code> event type). Note that when there is no error, the error subcode is set to <code>M_NULL_ERROR</code>. &gt; <strong>Note:</strong> This only retrieves error subcodes for your Aurora Imaging Web Library client application; it does not retrieve error codes for the Aurora Imaging Web Library server. In this case,<strong>UserVarPtr</strong> returns the error subcode; the recommended casting type for the data is <em>AIL_INT</em>. &gt; <strong>Note:</strong> You can combine this value with <code>M_MESSAGE</code>.</td></tr><tr><td><code>M_CURRENT_SUB_NB</code></td><td>Retrieves the number of error subcodes associated with the last Aurora Imaging Web Library function called, when it returns an error (if the hook-handler function was called due to an <code>M_ERROR</code> event type). In this case,<strong>UserVarPtr</strong> returns the number of error subcodes; the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td><code>M_OBJECT_ID</code></td><td>Retrieves the client-side Aurora Imaging Library identifier of the Aurora Imaging Web Library server application or Aurora Imaging Library object that generated the event. &gt; <strong>Note:</strong> Note that this Aurora Imaging Library identifier should only be used within the instance of your Aurora Imaging Web Library client application that called this function. The server application, and other instances of your client application, use a different Aurora Imaging Library identifier to refer to the same object. In this case,<strong>UserVarPtr</strong> returns the client-side Aurora Imaging Library identifier of the server application; the recommended casting type for the data is <em>AIL_ID</em>.</td></tr><tr><td><code>M_WEB_CLIENT_INDEX</code></td><td>Retrieves the index of this instance of the Aurora Imaging Web Library client application, from the perspective of the Aurora Imaging Web Library server application that generated the event. &gt; <strong>Note:</strong> This index is guaranteed not to change until this instance of the client application is disconnected. Note that this is not an iterable index; connected instances of your client are not guaranteed to be assigned sequential indices, and the indices do not shift when a client disconnects. If this instance of the Aurora Imaging Web Library client is connected to multiple Aurora Imaging Web Library servers, each Aurora Imaging Web Library server assigns a different index to this instance of the client. In this case,<strong>UserVarPtr</strong> returns the index of this instance of the Aurora Imaging Web Library client; the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td>You can combine <code>M_CURRENT</code> and <code>M_CURRENT_SUB_1</code> with the following:</td><td></td></tr><tr><td><code>M_MESSAGE</code></td><td>Returns the error message instead of the error code. In this case, the recommended casting type for the data written to <strong>UserVarPtr</strong> is an array of_AIL_TEXT_CHAR _[optionally, in C++: <em>AIL_STRING</em>]. &gt; <strong>Note:</strong> You can combine this value with <code>M_STRING_SIZE</code>.</td></tr><tr><td>You can combine <code>M_MESSAGE</code> with the following:</td><td></td></tr><tr><td><code>M_STRING_SIZE</code></td><td>Retrieves the length of the string, including the terminating null character (&quot;\0&quot;). In this case, the recommended casting type for the data written to <code>UserVarPtr</code> is <em>AIL_INT</em>.</td></tr><tr><td>**UserVarPtr **</td><td>Specifies the address in which to write the requested information. Since this function also returns the requested information, you can set this parameter to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmapphookfunction">AIWL::MappHookFunction<a href="#aiwlmapphookfunction" class="hash-link" aria-label="Direct link to AIWL::MappHookFunction" title="Direct link to AIWL::MappHookFunction" translate="no">​</a></h3>
+<p>This function allows you to attach or detach a user-defined function to a specified application event. Once a hook-handler function is defined and hooked to an event, it is automatically called when the event occurs.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappHookFunction"><code>MappHookFunction</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MappHookFunction</strong> (<em>AIL_ID</em> <strong>ContextAppId</strong>,<em>AIL_INT</em> <strong>HookType</strong>,<em>AIL_HOOK_FUNCTION_PTR</em> <strong>HookHandlerPtr</strong>,<em>void *</em> **UserDataPtr **)</th></tr></thead><tbody><tr><td><strong>ContextAppId</strong></td><td>Specifies the client-side Aurora Imaging Library application context identifier of the Aurora Imaging Web Library server application to which to hook the function. The application context identifier must have been previously obtained, typically when connecting to the server application using<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappOpenConnection</a>.</td></tr><tr><td><strong>HookType</strong></td><td>Specifies the event type. This parameter can be set to one of the following values: To detach (unhook) a function that you previously hooked, combine the event type with <code> M_UNHOOK</code> (for example, <code> M_CONNECT</code>+<code> M_UNHOOK</code>).</td></tr><tr><td><code>M_CONNECT</code></td><td>Specifies to call the hook-handler function when your Aurora Imaging Web Library client application establishes a connection with the specified Aurora Imaging Web Library server application (or one of its published Aurora Imaging Library objects). You can use<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappGetHookInfo</a>with <code> M_OBJECT_ID</code> to learn which application or object connected, and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MobjInquire</a>with <code> M_OBJECT_TYPE</code> to learn the type of the application or object.</td></tr><tr><td><code>M_DISCONNECT</code></td><td>Specifies to call the hook-handler function when your Aurora Imaging Web Library client application disconnects from the specified Aurora Imaging Web Library server application (or one of its published Aurora Imaging Library objects). You can use<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappGetHookInfo</a>with <code> M_OBJECT_ID</code> to learn which application or object disconnected, and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MobjInquire</a>with <code> M_OBJECT_TYPE</code> to learn the type of the application or object.</td></tr><tr><td><code>M_ERROR</code></td><td>Specifies to call the hook-handler function when an error occurs while attempting to connected to the Aurora Imaging Web Library server application or published Aurora Imaging Library object.</td></tr><tr><td><code>M_OBJECT_PUBLISH_WEB </code></td><td>Specifies to call the hook-handler function each time the specified Aurora Imaging Web Library server application publishes or unpublishes an object.</td></tr><tr><td><strong>HookHandlerPtr</strong></td><td>Specifies the address of the function that should be called when an event occurs. This function must have the following prototype:<code>AIL_INT MFTYPE HookHandler(AIL_INT HookType, AIL_ID EventId, void * UserDataPtr)</code>.</td></tr><tr><td>**UserDataPtr **</td><td>Specifies the address of the user data that you want to make available to the hook-handler function. This address is passed to the hook-handler function, through its <strong>UserDataPtr</strong> parameter, when the specified event occurs. Set this parameter to <code>M_NULL</code> if user data is not required.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmappinquire">AIWL::MappInquire<a href="#aiwlmappinquire" class="hash-link" aria-label="Direct link to AIWL::MappInquire" title="Direct link to AIWL::MappInquire" translate="no">​</a></h3>
+<p>This function inquires about the specified application setting of either the Aurora Imaging Web Library client or Aurora Imaging Web Library server application.</p>
+<p>The returned value is the requested information.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappInquire"><code>MappInquire</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>AIL_INT</em> <strong>AIWL::MappInquire</strong> (<em>AIL_ID</em> <strong>ContextAppId</strong>,<em>AIL_INT64</em> <strong>InquireType</strong>,<em>void *</em> **UserDataPtr **)</th></tr></thead><tbody><tr><td><strong>ContextAppId</strong></td><td>Specifies the client-side Aurora Imaging Library application context identifier of the Aurora Imaging Web Library server application for which to inquire the settings. The application context identifier must have been previously obtained, typically when connecting to the Aurora Imaging Web Library server application using<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappOpenConnection</a>. To inquire about a setting of the client application, set this parameter to <code>M_DEFAULT</code>. &gt; <strong>Note:</strong> See the description of a setting for the <strong>InquireType</strong> parameter to learn whether the setting inquires the client application or server application.</td></tr><tr><td><strong>InquireType</strong></td><td>Specifies the type of application setting about which to inquire. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_ERROR</code></td><td>Inquires the error printing mode of the Aurora Imaging Web Library client application. In this case, the recommended casting type for the data written to <strong>UserDataPtr</strong> is <em>AIL_INT</em>, and it returns one of the following values:</td></tr><tr><td><code>M_PRINT_DISABLE</code></td><td>Specifies not to print error messages.</td></tr><tr><td><code>M_PRINT_ENABLE</code></td><td>Specifies to print error messages.</td></tr><tr><td><code>M_WEB_CLIENT_INDEX</code></td><td>Retrieves the index of this instance of the Aurora Imaging Web Library client application, from the perspective of the specified Aurora Imaging Web Library server application. This index does not change for this instance of the client as long as it is connected. If this instance of the client disconnects and then reconnects, it is assigned a new index by the server. If this instance of the client is connected to multiple servers, each server assigns a different index to this instance of the client. &gt; <strong>Note:</strong> Indices of clients are not zero or one-based, nor are they sequential. In this case,<strong>UserDataPtr</strong> returns the index of this instance of the client; the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td>**UserDataPtr **</td><td>Specifies the address in which to write the requested information. Since this function also returns the requested information, you can set this parameter to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmappinquireconnection">AIWL::MappInquireConnection<a href="#aiwlmappinquireconnection" class="hash-link" aria-label="Direct link to AIWL::MappInquireConnection" title="Direct link to AIWL::MappInquireConnection" translate="no">​</a></h3>
+<p>This function inquires about the published Aurora Imaging Library objects in the Aurora Imaging Web Library server application.</p>
+<p>The returned value is the requested information.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappInquireConnection"><code>MappInquireConnection</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>AIL_INT</em> <strong>AIWL::MappInquireConnection</strong> (<em>AIL_ID</em> <strong>ContextAppId</strong>,<em>AIL_INT64</em> <strong>InquireType</strong>,<em>AIL_INT64</em> <strong>ControlFlag</strong>,<em>AIL_INT64</em> <strong>ExtraFlag</strong>,<em>void *</em> <strong>UserVarPtr</strong>)</th></tr></thead><tbody><tr><td><strong>ContextAppId</strong></td><td>Specifies the client-side Aurora Imaging Library application context identifier of the Aurora Imaging Web Library server application, For which to inquire the settings of published objects. The application context identifier must have been previously obtained, typically when connecting to the server application using<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappOpenConnection</a>.</td></tr><tr><td><strong>InquireType</strong></td><td>Specifies the type of application setting about which to inquire. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_WEB_PUBLISHED_LIST</code></td><td>Inquires the list of client-side Aurora Imaging Library identifiers associated with the Aurora Imaging Library objects published by the Aurora Imaging Web Library server application. Published Aurora Imaging Library objects are those Aurora Imaging Library objects set to read or read/write. In this case,<strong>UserVarPtr</strong> returns an array of client-side Aurora Imaging Library identifiers of the published objects; the recommended casting type for the data is an array of type_AIL_ID_. &gt; <strong>Note:</strong> Use this function with <code>M_WEB_PUBLISHED_LIST_SIZE</code> to learn the number of published objects.</td></tr><tr><td><code>M_WEB_PUBLISHED_LIST_SIZE</code></td><td>Inquires the current number of Aurora Imaging Library objects published by the Aurora Imaging Web Library server application. In this case,<strong>UserVarPtr</strong> returns the number of published objects; the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td><code>M_WEB_PUBLISHED_NAME</code></td><td>Inquires the client-side Aurora Imaging Library identifier of a published Aurora Imaging Library object associated with the name specified by the <strong>ControlFlag</strong> parameter. This name must have been previously associated with an object in the Aurora Imaging Web Library server application using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>MobjControl</code></a>with<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>M_OBJECT_NAME</code></a>. In this case, set <strong>ControlFlag</strong> to <code>M_PTR_TO_AIL_INT(AIL_TEXT(&quot;ObjectName&quot;))</code>. If you are passing the object name in a variable, don&#x27;t enclose it in <code>AIL_TEXT()</code>. In this case,<strong>UserVarPtr</strong> returns the client-side Aurora Imaging Library identifier of the published object; the recommended casting type for the data is <em>AIL_ID</em>. &gt; <strong>Note:</strong> Note that this client-side Aurora Imaging Library identifier should only be used within the instance of your Aurora Imaging Web Library client application that called this function. The server application, and other instances of your client application, use a different Aurora Imaging Library identifier to refer to the same object.</td></tr><tr><td><strong>ControlFlag</strong></td><td>Specifies an attribute of the inquire operation to perform. If this parameter is not required for the inquire operation, it must be set to <code>M_DEFAULT</code>.</td></tr><tr><td><strong>ExtraFlag</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_DEFAULT</code>.</td></tr><tr><td>**UserVarPtr **</td><td>Specifies the address in which to write the requested information. Since this function also returns the requested information, you can set this parameter to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmappopenconnection">AIWL::MappOpenConnection<a href="#aiwlmappopenconnection" class="hash-link" aria-label="Direct link to AIWL::MappOpenConnection" title="Direct link to AIWL::MappOpenConnection" translate="no">​</a></h3>
+<p>This function opens a connection to an Aurora Imaging Web Library server application, through the listening port of the server application. The server application can be running on a local or remote computer.</p>
+<p>You can later close the connection using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappCloseConnection</a>.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappOpenConnection"><code>MappOpenConnection</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MappOpenConnection</strong> (_AIL_CONST_TEXT_PTR _ <strong>ConnectionDescriptor</strong>,<em>AIL_INT64</em> <strong>InitFlag</strong>,<em>AIL_INT64</em> <strong>ControlFlag</strong>,<em>AIL_ID *</em> **RemoteContextAppIdPtr **)</th></tr></thead><tbody><tr><td><strong>ConnectionDescriptor</strong></td><td>Specifies the computer to which to connect, and if necessary the listening port of the Aurora Imaging Web Library server application. You must specify the prefix &quot;ws://&quot;, followed by the domain name or IP address of the computer, optionally followed by the listening port number. This should be enclosed in the <code>AIL_TEXT</code> macro. For example, <code>AIL_TEXT(&quot;ws://localhost:7861&quot;)</code> or <code>AIL_TEXT(&quot;ws://192.168.1.51:7861&quot;)</code>. &gt; <strong>Note:</strong> You can always use the Hostname <code>localhost</code> to connect to a server application running on the same computer as the instance of the client application. In your Aurora Imaging Library application, you can set the listening port using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappControl"><code>MappControl</code></a>with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappControl"><code>M_WEB_CONNECTION_PORT</code></a>. The default port is 7861. &gt; <strong>Note:</strong> You might find it useful to create an Aurora Imaging Web Library client application that allows the user to enter the IP address or Hostname dynamically before connecting (for example, using a dialog box).</td></tr><tr><td><strong>InitFlag</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_DEFAULT</code>.</td></tr><tr><td><strong>ControlFlag</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_DEFAULT</code>.</td></tr><tr><td>**RemoteContextAppIdPtr **</td><td>Specifies the address in which to write the client-side identifier of the Aurora Imaging Web Library server application. If the connection fails, the value <code>M_NULL</code> is written. &gt; <strong>Note:</strong> Note that this client-side Aurora Imaging Library identifier should only be used within the instance of your Aurora Imaging Web Library client application that called this function. The server application, and other instances of your client application, use a different Aurora Imaging Library identifier to refer to the same object.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdisp">AIWL::Mdisp<a href="#aiwlmdisp" class="hash-link" aria-label="Direct link to AIWL::Mdisp" title="Direct link to AIWL::Mdisp" translate="no">​</a></h2>
+<p>The functions prefixed with AIWL::Mdisp make up the Aurora Imaging Web Library Display module. The Display module allows you to access the image output of a published 2D or 3D display, enable interactive manipulation of a published display, and hook functions to display events (such as user interaction).</p>
+<blockquote>
+<p><strong>Note:</strong> Unlike Aurora Imaging Library, Aurora Imaging Web Library uses the same module for both 2D and 3D displays. For a 3D display, only the final rendered image of the display is transmitted to your Aurora Imaging Web Library client application; 3D displays are therefore functionally equivalent to 2D displays from the perspective of a client. All functions and settings in this module are supported for both 2D and 3D displays, except where otherwise noted.</p>
+</blockquote>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdispcontrol">AIWL::MdispControl<a href="#aiwlmdispcontrol" class="hash-link" aria-label="Direct link to AIWL::MdispControl" title="Direct link to AIWL::MdispControl" translate="no">​</a></h3>
+<p>This function controls the specified Aurora Imaging Library display setting.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispControl"><code>MdispControl</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MdispControl</strong> (<em>AIL_ID</em> <strong>DisplayId</strong>,<em>AIL_INT64</em> <strong>ControlType</strong>,<em>AIL_DOUBLE</em> <strong>ControlValue</strong>)</th></tr></thead><tbody><tr><td><strong>DisplayId</strong></td><td>Specifies the client-side Aurora Imaging Library display identifier of the display. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>ControlType</strong></td><td>Specifies the type of display setting to control. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_INTERACTIVE</code></td><td>Sets whether the local user can interact with the display. For C/C++, Aurora Imaging Web Library does not automatically transmit user input to the Aurora Imaging Web Library server. You must manually pass user input to the Aurora Imaging Library display using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispMessage</a>. For more information, see<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S06_Creating_an_AIWL_client_with_C">Making a presented display interactive</a>. &gt; <strong>Note:</strong> To learn the default keyboard controls, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispControl"><code>M_KEYBOARD_USE</code></a>. In this case, set <strong>ControlValue</strong> to one of the following values:</td></tr><tr><td><code>M_DISABLE</code></td><td>Specifies that the user cannot interact with the display. &gt; <strong>Note:</strong> Note that this instance of your Aurora Imaging Web Library client application will still generate mouse and keyboard events for the purposes of hooked functions (if you generate those events using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispMessage</a>). However, the events are not sent to the Aurora Imaging Web Library server application, or other instances of your client application. This is the default value.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies that the user can interact with the display, using a keyboard and mouse. Only one connected instance of your Aurora Imaging Web Library client application can enable this feature at a time for the specified display. If another instance of the client application has this feature enabled for the specified display, this function has no effect.</td></tr><tr><td><code>M_UPDATE_WEB</code></td><td>Sets whether the Aurora Imaging Web Library server application should send updated images of this display to this instance of the Aurora Imaging Web Library client application. In this case, set <strong>ControlValue</strong> to one of the following values:</td></tr><tr><td><code>M_DISABLE</code></td><td>Specifies not to update the display.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to update the display. Also, the display is forced to update immediately. This is the default value.</td></tr><tr><td><code>M_NOW</code></td><td>Forces an immediate update of the display. In this case, the display is updated even if <code>M_UPDATE_WEB</code> is set to <code>M_DISABLE</code>.</td></tr><tr><td><code>M_WEB_PUBLISHED_FORMAT</code></td><td>Sets whether to automatically convert the transmitted image to a different color format. &gt; <strong>Note:</strong> The image of the display is always transmitted in the RGBA32 color format (the alpha channel always specifies 100 percent opacity for all pixels). If you specify to convert the image to a different color format, the conversion is performed on the local computer. This setting does not affect the display on the Aurora Imaging Web Library server, or other instances of the Aurora Imaging Web Library client. In this case, set <strong>ControlValue</strong> to oe of the following values:</td></tr><tr><td><code>M_BGR32</code></td><td>Specifies to convert the image to the BGRA32 color format (the alpha channel always specifies 100 percent opacity for all pixels).</td></tr><tr><td><code>M_RGB32</code></td><td>Specifies that the image is not converted; it remains in the transmitted RGBA32 format (the alpha channel always specifies 100 percent opacity for all pixels). This is the default value.</td></tr><tr><td><strong>ControlValue</strong></td><td>Specifies the setting&#x27;s new value.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdispgethookinfo">AIWL::MdispGetHookInfo<a href="#aiwlmdispgethookinfo" class="hash-link" aria-label="Direct link to AIWL::MdispGetHookInfo" title="Direct link to AIWL::MdispGetHookInfo" translate="no">​</a></h3>
+<p>This function retrieves information about the event that caused the hook-handler function to be called. This function should only be called within the scope of a display hook-handler function call (see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispHookFunction</a>).</p>
+<p>The returned value is the requested information.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>MdispGetHookInfo</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>AIL_INT</em> <strong>AIWL::MdispGetHookInfo</strong> (<em>AIL_ID</em> <strong>EventId</strong><em>AIL_INT64</em> <strong>InfoType</strong>,<em>void *</em> **UserVarPtr **)</th></tr></thead><tbody><tr><td><strong>EventId</strong></td><td>Specifies the display event identifier received by the hook-handler function.</td></tr><tr><td><strong>InfoType</strong></td><td>Specifies the type of information to get. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_DISPLAY</code></td><td>Retrieves the client-side Aurora Imaging Library identifier of the display that generated the event. &gt; <strong>Note:</strong> Note that this Aurora Imaging Library identifier should only be used within the instance of your Aurora Imaging Web Library client application that called this function. The Aurora Imaging Web Library server application, and other instances of your client application, use a different Aurora Imaging Library identifier to refer to the same object. In this case,<strong>UserVarPtr</strong> returns the client-side Aurora Imaging Library identifier of the display; the recommended casting type for the data is <em>AIL_ID</em>.</td></tr><tr><td>**UserVarPtr **</td><td>Specifies the address in which to write the requested information. Since this function also returns the requested information, you can set this parameter to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdisphookfunction">AIWL::MdispHookFunction<a href="#aiwlmdisphookfunction" class="hash-link" aria-label="Direct link to AIWL::MdispHookFunction" title="Direct link to AIWL::MdispHookFunction" translate="no">​</a></h3>
+<p>This function allows you to attach or detach a user-defined function to a specified display event. Once a hook-handler function is defined and hooked to an event, it is automatically called when the event occurs. For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S03_Using_AIWL_to_monitor_your_application">Hooking to display events</a>.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispHookFunction"><code>MdispHookFunction</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MdispHookFunction</strong> (<em>AIL_ID</em> <strong>DisplayId</strong>,<em>AIL_INT</em> <strong>HookType</strong>,<em>AIL_HOOK_FUNCTION_PTR</em> <strong>HookHandlerPtr</strong>,<em>void *</em> **UserDataPtr **)</th></tr></thead><tbody><tr><td><strong>DisplayId</strong></td><td>Specifies the client-side Aurora Imaging Library display identifier of the display to use. This identifier must have been previously inquired, typically using <code>MappInquireConnection</code> with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>HookType</strong></td><td>Specifies the event type. This parameter can be set to one of the following values: To detach (unhook) a function that you previously hooked, combine the event type with <code> M_UNHOOK</code> (for example, <code>M_UPDATE_INTERACTIVE_STATE</code>+<code> M_UNHOOK</code>).</td></tr><tr><td><code>M_UPDATE_INTERACTIVE_STATE</code></td><td>Specifies to call the hook-handler function each time an Aurora Imaging Web Library client takes or releases interactive control of the display (using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispControl</a>with <code> M_INTERACTIVE</code>). This includes other connected instances of your client application.</td></tr><tr><td><strong>HookHandlerPtr</strong></td><td>Specifies the address of the function that should be called when an event occurs. This function must have the following prototype:<code>AIL_INT MFTYPE HookHandler(AIL_INT HookType, AIL_ID EventId, void * UserDataPtr)</code>.</td></tr><tr><td>**UserDataPtr **</td><td>Specifies the address of the user data that you want to make available to the hook-handler function. This address is passed to the hook-handler function, through its <strong>UserDataPtr</strong> parameter, when the specified event occurs. Set this parameter to <code>M_NULL</code> if user data is not required.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdispinquire">AIWL::MdispInquire<a href="#aiwlmdispinquire" class="hash-link" aria-label="Direct link to AIWL::MdispInquire" title="Direct link to AIWL::MdispInquire" translate="no">​</a></h3>
+<p>This function inquires about the specified display setting.</p>
+<p>The returned value is the requested information.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispInquire"><code>MdispInquire</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>AIL_INT</em> <strong>AIWL::MdispInquire</strong> (<em>AIL_ID</em> <strong>DisplayId</strong>,<em>AIL_INT64</em> <strong>InquireType</strong>,<em>void *</em> **UserVarPtr **)</th></tr></thead><tbody><tr><td><strong>DisplayId</strong></td><td>Specifies the client-side Aurora Imaging Library display identifier of the display to use. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>InquireType</strong></td><td>Specifies the type of display setting about which to inquire. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_IMAGE_HOST_ADDRESS</code></td><td>Inquires the Host address (on the computer running your Aurora Imaging Web Library client application) of the image of the display transmitted by the Aurora Imaging Web Library server application. This address can be used to directly access the data of the transmitted image with the Host CPU. &gt; <strong>Note:</strong> For a 3D display, this image is the rendered output of the display. This is functionally equivalent to receiving the output of a 2D display; you can present both 2D and 3D displays using the same methods. The image is always transmitted in the RGBA32 packed format, whereby the different color components of each pixel are stored sequentially as 8-bit values (starting with the R value). You can specify to automatically convert the data to the BGRA32 packed format using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispControl</a>with <code>M_WEB_PUBLISHED_FORMAT</code> and <code>M_BGR32</code>. In this case, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispInquire</a>returns the Host address of the converted image data. To learn the size and pitch of the image, use <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispInquire</a>with <code>M_SIZE_X</code>,<code>M_SIZE_Y</code>, and <code>M_PITCH_BYTE</code>. In this case,<strong>UserVarPtr</strong> returns the Host address of the image; the recommended casting type for the data is <em>AIL_INT8 *</em>.</td></tr><tr><td><code>M_INTERACTIVE</code></td><td>Inquires whether the user can interact with the display. In this case, the recommended casting type for the data written to <strong>UserVarPtr</strong> is <em>AIL_INT</em>, and it returns one of the following values:</td></tr><tr><td><code>M_DISABLE</code></td><td>Specifies that the user cannot interact with the display, using a keyboard and mouse.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies that the user can interact with the display, using a keyboard and mouse.</td></tr><tr><td><code>M_PITCH_BYTE</code></td><td>Inquires the number of bytes between the beginnings of any two adjacent lines of the transmitted image data. In this case,<strong>UserVarPtr</strong> returns the pitch of the transmitted image (in bytes); the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td><code>M_SIZE_BYTE</code></td><td>Inquires the total number of bytes in the transmitted image data. In this case,<strong>UserVarPtr</strong> returns the size of the image data (in bytes); the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td><code>M_SIZE_X</code></td><td>Inquires the width of the transmitted image. In this case,<strong>UserVarPtr</strong> returns the width of the transmitted image (in pixels); the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td><code>M_SIZE_Y</code></td><td>Inquires the height of the transmitted image. In this case,<strong>UserVarPtr</strong> returns the height of the transmitted image (in pixels); the recommended casting type for the data is <em>AIL_INT</em>.</td></tr><tr><td><code>M_WEB_PUBLISHED_FORMAT</code></td><td>Inquires the color format of the image of the display, transmitted by the Aurora Imaging Web Library server application. &gt; <strong>Note:</strong> The image of the display is always transmitted in the RGBA32 format. If another color format is specified, the conversion is performed automatically on the local computer. In this case, the recommended casting type for the data written to <strong>UserDataPtr</strong> is <em>AIL_INT</em>, and it returns one of the following values:</td></tr><tr><td><code>M_BGR32</code></td><td>Specifies that the image is automatically converted to the BGRA32 format (the alpha channel always specifies 100 percent opacity for all pixels).</td></tr><tr><td><code>M_RGB32</code></td><td>Specifies that the image is not converted; it remains in the transmitted RGBA32 format (the alpha channel always specifies 100 percent opacity for all pixels).</td></tr><tr><td><strong>UserVarPtr</strong></td><td>Specifies the address in which to write the requested information. Since this function also returns the requested information, you can set this parameter to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdispmessage">AIWL::MdispMessage<a href="#aiwlmdispmessage" class="hash-link" aria-label="Direct link to AIWL::MdispMessage" title="Direct link to AIWL::MdispMessage" translate="no">​</a></h3>
+<p>This function generates a mouse or keyboard event for the specified display. This manipulates the display if interactive control is enabled (using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MdispControl</a>with <code>AIWL.M_INTERACTIVE</code>), and generates an event for the purposes of hooked functions. This allows you to simulate keyboard and mouse input.</p>
+<blockquote>
+<p><strong>Note:</strong> Note that if interactive control is not enabled, the event is only generated for this instance of your Aurora Imaging Web Library client application (not for the Aurora Imaging Web Library server application). The event is never generated for other instances of your client application.</p>
+</blockquote>
+<p>This function is not similar to any Aurora Imaging Library function.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MdispMessage</strong> (<em>AIL_ID</em> <strong>DisplayId</strong>,<em>AIL_INT</em> <strong>EventType</strong>,<em>AIL_INT</em> <strong>MousePositionX</strong>,<em>AIL_INT</em> <strong>MousePositionY</strong>,<em>AIL_INT</em> <strong>EventValue</strong>,<em>AIL_INT</em> <strong>CombinationKeys</strong>,<em>AIL_INT</em> <strong>UserValue</strong>)</th></tr></thead><tbody><tr><td><strong>DisplayId</strong></td><td>Specifies the client-side Aurora Imaging Library display identifier of the display to use. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>EventType</strong></td><td>Specifies the type of event to generate. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_KEY_DOWN</code></td><td>Specifies to generate an event as though a key was pressed. In this case, set <strong>EventValue</strong> to one of the Aurora Imaging Library constants that can be written to the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>UserVarPtr</code></a>parameter of<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>MdispGetHookInfo</code></a> when the<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>InfoType</code></a> parameter is set to<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>M_AIL_KEY_VALUE</code></a>.</td></tr><tr><td><code>M_KEY_UP</code></td><td>Specifies to generate an event as though a key was released. In this case, set <strong>EventValue</strong> to one of the Aurora Imaging Library constants that can be written to the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>UserVarPtr</code></a>parameter of<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>MdispGetHookInfo</code></a> when the<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>InfoType</code></a> parameter is set to<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispGetHookInfo"><code>M_AIL_KEY_VALUE</code></a>.</td></tr><tr><td><code>M_MOUSE_LEFT_BUTTON_DOWN</code></td><td>Specifies to generate an event as though the left mouse button was pressed. In this case, set <strong>EventValue</strong> to <code>M_NULL</code>.</td></tr><tr><td><code>M_MOUSE_LEFT_BUTTON_UP</code></td><td>Specifies to generate an event as though the left mouse button was released. In this case, set <strong>EventValue</strong> to <code>M_NULL</code>.</td></tr><tr><td><code>M_MOUSE_MIDDLE_BUTTON_DOWN</code></td><td>Specifies to generate an event as though the middle mouse button was pressed. In this case, set <strong>EventValue</strong> to <code>M_NULL</code>.</td></tr><tr><td><code>M_MOUSE_MIDDLE_BUTTON_UP</code></td><td>Specifies to generate an event as though the middle mouse button was released. In this case, set <strong>EventValue</strong> to <code>M_NULL</code>.</td></tr><tr><td><code>M_MOUSE_MOVE</code></td><td>Specifies to generate an event as though the mouse was moved. In this case, set <strong>MousePositionX</strong> and <strong>MousePositionY</strong> to the X and Y positions (in display coordinates) to which to simulate moving the mouse.</td></tr><tr><td><code>M_MOUSE_RIGHT_BUTTON_DOWN</code></td><td>Specifies to generate an event as though the right mouse button was pressed. In this case, set <strong>EventValue</strong> to <code>M_NULL</code>.</td></tr><tr><td><code>M_MOUSE_RIGHT_BUTTON_UP</code></td><td>Specifies to generate an event as though the right mouse button was released. In this case, set <strong>EventValue</strong> to <code>M_NULL</code>.</td></tr><tr><td><code>M_MOUSE_WHEEL</code></td><td>Specifies to generate an event as though the mouse wheel was moved. In this case, set <strong>EventValue</strong> to the simulated value for the wheel&#x27;s rotation. A positive value indicates that the wheel was rotated forward, away from the user; a negative value indicates that the wheel was rotate backward, toward the user.</td></tr><tr><td><strong>MousePositionX</strong></td><td>Specifies the simulated position of the mouse cursor along the X-axis in display coordinates. If not used, set this value to <code>M_DEFAULT</code>.</td></tr><tr><td><strong>MousePositionY</strong></td><td>Specifies the simulated position of the mouse cursor along the Y-axis in display coordinates. If not used, set this value to <code>M_DEFAULT</code>.</td></tr><tr><td><strong>EventValue</strong></td><td>Specifies additional information related to the event specified by the <strong>EventType</strong> parameter. If not used, set this parameter to <code>M_NULL</code>.</td></tr><tr><td><strong>CombinationKeys</strong></td><td>Specifies which combination keys to simulate holding. This parameter can be set to <code>M_NULL</code> (which specifies no combination keys), or any combination of the following values:</td></tr><tr><td><code>M_KEY_ALT</code></td><td>Specifies the Alt key.</td></tr><tr><td><code>M_KEY_CTRL</code></td><td>Specifies the CTRL key.</td></tr><tr><td><code>M_KEY_SHIFT</code></td><td>Specifies the Shift key.</td></tr><tr><td><code>M_KEY_WIN</code></td><td>Specifies the Windows key.</td></tr><tr><td><strong>UserVar</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdisppan">AIWL::MdispPan<a href="#aiwlmdisppan" class="hash-link" aria-label="Direct link to AIWL::MdispPan" title="Direct link to AIWL::MdispPan" translate="no">​</a></h3>
+<p>This function associates X- and Y-panning offsets with the specified display. The transmitted image is a panned version of the selected image buffer, offset from the top-left corner and cropped to that image buffer&#x27;s pixel dimensions. For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S03_Using_AIWL_to_monitor_your_application">Size of an Aurora Imaging Web Library display</a>.</p>
+<blockquote>
+<p><strong>Note:</strong> This pans the display for all instances of your Aurora Imaging Web Library client application. If you need to pan the image separately for each instance of your client application, you must allocate and publish a separate display for each instance and select the image to each display.</p>
+</blockquote>
+<p>This function is not supported for 3D displays.</p>
+<p>This function causes the Aurora Imaging Web Library server application to call the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispPan"><code>MdispPan</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MdispPan</strong> (<em>AIL_ID</em> <strong>DisplayId</strong>,<em>AIL_DOUBLE</em> <strong>XOffset</strong>,<em>AIL_DOUBLE</em> <strong>YOffset</strong>)</th></tr></thead><tbody><tr><td><strong>DisplayId</strong></td><td>Specifies the client-side Aurora Imaging Library display identifier of the 2D display to use. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>XFactor</strong></td><td>Specifies the number of image pixels by which to pan the display. Specify a positive offset value to displace the image to the left.</td></tr><tr><td><strong>YFactor</strong></td><td>Specifies the number of image pixels by which to pan the display. Specify a positive offset value to displace the image upwards.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmdispzoom">AIWL::MdispZoom<a href="#aiwlmdispzoom" class="hash-link" aria-label="Direct link to AIWL::MdispZoom" title="Direct link to AIWL::MdispZoom" translate="no">​</a></h3>
+<p>This function associates a zoom factor in X and/or in Y with the specified display. The transmitted image is a zoomed version of the selected image buffer, cropped to that image buffer&#x27;s pixel dimensions. For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S03_Using_AIWL_to_monitor_your_application">Size of an Aurora Imaging Web Library display</a>.</p>
+<blockquote>
+<p><strong>Note:</strong> This zooms the display for all instances of your Aurora Imaging Web Library client application. If you need to zoom the image separately for each instance of your client application, you must allocate and publish a separate display for each instance and select the image to each display.</p>
+</blockquote>
+<p>This function is not supported for 3D displays.</p>
+<p>This function causes the Aurora Imaging Web Library server application to call the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispZoom"><code>MdispZoom</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MdispZoom</strong> (<em>AIL_ID</em> <strong>DisplayId</strong>,<em>AIL_DOUBLE</em> <strong>XFactor</strong>,<em>AIL_DOUBLE</em> <strong>YFactor</strong>)</th></tr></thead><tbody><tr><td><strong>DisplayId</strong></td><td>Specifies the client-side Aurora Imaging Library display identifier of the 2D display to use. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>XFactor</strong></td><td>Specifies the zoom factor for the X-direction of the display. This value must be larger than 0. A value greater than 1.0 will zoom in, while a value less than 1.0 will zoom out.</td></tr><tr><td><strong>YFactor</strong></td><td>Specifies the zoom factor for the Y-direction of the display. This value must be larger than 0. A value greater than 1.0 will zoom in, while a value less than 1.0 will zoom out.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmobj">AIWL::Mobj<a href="#aiwlmobj" class="hash-link" aria-label="Direct link to AIWL::Mobj" title="Direct link to AIWL::Mobj" translate="no">​</a></h2>
+<p>The functions prefixed with AIWL::Mobj make up the Aurora Imaging Web Library Object module. The Object module allows you to read and write messages in Aurora Imaging Library message mailboxes, inquire the types of published objects, and hook functions to the update and connection events of published objects.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmobjgethookinfo">AIWL::MobjGetHookInfo<a href="#aiwlmobjgethookinfo" class="hash-link" aria-label="Direct link to AIWL::MobjGetHookInfo" title="Direct link to AIWL::MobjGetHookInfo" translate="no">​</a></h3>
+<p>This function retrieves information about the event that caused the hook-handler function to be called. This function should only be called within the scope of an object hook-handler function call (see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MobjHookFunction</a>).</p>
+<p>The returned value is the requested information.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjGetHookInfo"><code>MobjGetHookInfo</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>AIL_INT</em> <strong>AIWL::MobjGetHookInfo</strong> (<em>AIL_ID</em> <strong>EventId</strong>,<em>AIL_INT64</em> <strong>InfoType</strong>,<em>void *</em> <strong>UserPtr</strong>)</th></tr></thead><tbody><tr><td><strong>EventId</strong></td><td>Specifies the object event identifier that was received by the hook-handler function.</td></tr><tr><td><strong>InfoType</strong></td><td>Specifies the type of information to return about the event. This parameter can be set to the following value:</td></tr><tr><td><code>M_OBJECT_ID</code></td><td>Retrieves the Aurora Imaging Library identifier of the object that generated the event. &gt; <strong>Note:</strong> Note that this Aurora Imaging Library identifier should only be used within the instance of your Aurora Imaging Web Library client application that called this function. The Aurora Imaging Web Library server application, and other instances of your client application, use a different Aurora Imaging Library identifier to refer to the same object.</td></tr><tr><td><strong>UserPtr</strong></td><td>Specifies the address in which to write the requested information. Since this function also returns the requested information, you can set this parameter to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmobjhookfunction">AIWL::MobjHookFunction<a href="#aiwlmobjhookfunction" class="hash-link" aria-label="Direct link to AIWL::MobjHookFunction" title="Direct link to AIWL::MobjHookFunction" translate="no">​</a></h3>
+<p>This function allows you to attach or detach a user-defined function to a specified object event. Once a hook-handler function is defined and hooked to an event, it is automatically called when the event occurs.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjHookFunction"><code>MobjHookFunction</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MobjHookFunction</strong> (<em>AIL_ID</em> <strong>ObjectId</strong>,<em>AIL_INT</em> <strong>HookType</strong>,<em>AIL_HOOK_FUNCTION_PTR</em> <strong>HookHandlerPtr</strong>,<em>void *</em> **UserDataPtr **)</th></tr></thead><tbody><tr><td><strong>ObjectId</strong></td><td>Specifies the client-side Aurora Imaging Library identifier of the object to use. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>HookType</strong></td><td>Specifies the event type. This parameter can be set to one of the following values: To detach (unhook) a function that you previously hooked, combine the event type with <code> M_UNHOOK</code> (for example, <code> M_UPDATE_WEB</code>+<code> M_UNHOOK</code>).</td></tr><tr><td><code>M_UPDATE_WEB</code></td><td>Specifies to call the hook-handler function each time the contents of the object changes.</td></tr><tr><td><strong>HookHandlerPtr</strong></td><td>Specifies the address of the function that should be called when an event occurs. This function must have the following prototype:<code>AIL_INT MFTYPE HookHandler(AIL_INT HookType, AIL_ID EventId, void * UserDataPtr)</code>.</td></tr><tr><td>**UserDataPtr **</td><td>Specifies the address of the user data that you want to make available to the hook-handler function. This address is passed to the hook-handler function, through its <strong>UserDataPtr</strong> parameter, when the specified event occurs. Set this parameter to <code>M_NULL</code> if user data is not required.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmobjinquire">AIWL::MobjInquire<a href="#aiwlmobjinquire" class="hash-link" aria-label="Direct link to AIWL::MobjInquire" title="Direct link to AIWL::MobjInquire" translate="no">​</a></h3>
+<p>This function inquires about the specified object setting.</p>
+<p>The returned value is the requested information.</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjInquire"><code>MobjInquire</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th>_AIL_INT_AIWL::<strong>MobjInquire</strong> (<em>AIL_ID</em> <strong>ObjectId</strong>,<em>AIL_INT64</em> <strong>InquireType</strong>,<em>void *</em> **UserDataPtr **)</th></tr></thead><tbody><tr><td><strong>ObjectId</strong></td><td>Specifies the client-side Aurora Imaging Library identifier of the object about which to inquire. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>InquireType</strong></td><td>Specifies the type of display setting about which to inquire. This parameter can be set to one of the following values:</td></tr><tr><td><code>M_OBJECT_NAME</code></td><td>Inquires the Aurora Imaging Library object&#x27;s user-defined name (set in the Aurora Imaging Web Library server application, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>MobjControl</code></a>with<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>M_OBJECT_NAME</code></a>). In this case,<strong>UserDataPtr</strong> returns the name,; the recommended casting type for the data is an array of_AIL_TEXT_CHAR _[optionally, in C++: <em>AIL_STRING</em>].</td></tr><tr><td><code>M_OBJECT_TYPE</code></td><td>Inquires what type of access to the object your Aurora Imaging Web Library client application has (set in the Aurora Imaging Web Library server application, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>MobjControl</code></a>with<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>M_WEB_PUBLISH</code></a>). In this case, the recommended casting type for the data written to <strong>UserDataPtr</strong> is <em>AIL_INT</em>, and it returns one of the following values:</td></tr><tr><td><code>M_APPLICATION</code></td><td>Specifies a server application.</td></tr><tr><td><code>M_DISPLAY</code></td><td>Specifies an Aurora Imaging Library display (allocated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispAlloc"><code>MdispAlloc</code></a> in the server application).</td></tr><tr><td><code>M_MESSAGE_MAILBOX</code></td><td>Specifies an Aurora Imaging Library message mailbox (allocated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjAlloc"><code>MobjAlloc</code></a>with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjAlloc"><code>M_MESSAGE_MAILBOX</code></a> in the server application).</td></tr><tr><td><code>M_WEB_PUBLISH</code></td><td>Inquires what type of access to the object your Aurora Imaging Web Library client application has (set in the Aurora Imaging Web Library server application, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>MobjControl</code></a>with<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjControl"><code>M_WEB_PUBLISH</code></a>). In this case, the recommended casting type for the data written to <strong>UserDataPtr</strong> is <em>AIL_INT</em>, and it returns one of the following values:</td></tr><tr><td><code>M_READ_ONLY</code></td><td>Specifies that the client application has read-only access to the object.</td></tr><tr><td><code>M_READ_WRITE</code></td><td>Specifies that the client application has both read and write access to the object.</td></tr><tr><td>**UserDataPtr **</td><td>Specifies the address in which to write the requested information. Since this function also returns the requested information, you can set this parameter to <code>M_NULL</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmobjmessageread">AIWL::MobjMessageRead<a href="#aiwlmobjmessageread" class="hash-link" aria-label="Direct link to AIWL::MobjMessageRead" title="Direct link to AIWL::MobjMessageRead" translate="no">​</a></h3>
+<p>This function reads data from a message sent to a message mailbox (previously published by an Aurora Imaging Web Library server application).</p>
+<blockquote>
+<p><strong>Note:</strong> Reading a message using this function always removes the message from the mailbox (if the read operation is successful).</p>
+</blockquote>
+<p>The returned value is the size of the message (the same as the value written in <strong>MessageOutSizePtr</strong>).</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjMessageRead"><code>MobjMessageRead</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>AIL_INT64</em> <strong>AIWL::MobjMessageRead</strong> (<em>AIL_ID</em> <strong>MessageId</strong>,<em>AIL_INT64 *</em> <strong>MessagePtr</strong>,<em>AIL_INT64</em> <strong>MessageInSize</strong>,<em>AIL_INT64 *</em> <strong>MessageTagPtr</strong>,<em>AIL_INT64 *</em> <strong>StatusPtr</strong>,<em>AIL_INT64</em> <strong>OperationFlag</strong>)</th></tr></thead><tbody><tr><td><strong>MessageId</strong></td><td>Specifies the client-side Aurora Imaging Library identifier of the message mailbox. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>MessagePtr</strong></td><td>Specifies the address of the variable in which to write the message. This must be a pointer to an array of type <em>AIL_UINT8</em> [optionally, in C++: a reference to a <em>std::vector&lt;AIL_UINT8&gt;</em>]. &gt; <strong>Note:</strong> If <code>M_NULL</code> is specified, this function will instead return the length of the message.</td></tr><tr><td><strong>MessageInSize</strong></td><td>Specifies the size of the array pointed to by MessagePtr, in bytes. You must set this value to 0 if <strong>MessagePtr</strong> is set to <code>M_NULL</code>. &gt; <strong>Note:</strong> When using a standard vector (<em>std::vector</em>) overload function in C++, you can pass <code>M_DEFAULT</code> to this parameter and Aurora Imaging Library will automatically determine the size based on the number of items in the vector passed to the parameter.</td></tr><tr><td><strong>MessageOutSizePtr</strong></td><td>Specifies the address of the variable in which to write the size of the message to be read. If unused, set this parameter to <code>M_NULL</code>.</td></tr><tr><td><strong>MessageTagPtr</strong></td><td>Specifies the address of the variable in which to write the message tag associated with the message. If unused, set this parameter to <code>M_NULL</code>.</td></tr><tr><td><strong>StatusPtr</strong></td><td>Specifies the address of the variable in which the status of the read operation will be written. This parameter returns one of the following values.</td></tr><tr><td><code>M_BUFFER_TOO_SMALL</code></td><td>Specifies the current message is not copied to <strong>MessagePtr</strong> or deleted. The returned message length will be the required length in bytes.</td></tr><tr><td><code>M_SUCCESS</code></td><td>Specifies the message is copied to <strong>MessagePtr</strong>.</td></tr><tr><td><strong>OperationFlag</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_DEFAULT</code>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="aiwlmobjmessagewrite">AIWL::MobjMessageWrite<a href="#aiwlmobjmessagewrite" class="hash-link" aria-label="Direct link to AIWL::MobjMessageWrite" title="Direct link to AIWL::MobjMessageWrite" translate="no">​</a></h3>
+<p>This function writes a message that will be added to a message mailbox (previously published by an Aurora Imaging Web Library server application).</p>
+<p>This function is similar, but not identical, to the Aurora Imaging Library function<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/MobjMessageWrite"><code>MobjMessageWrite</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th><em>[Image: z_TableSpacer20x20.png]</em></th><th><em>void</em> <strong>AIWL::MobjMessageWrite</strong> (<em>AIL_ID</em> <strong>MessageId</strong>,<em>const void *</em> <strong>MessagePtr</strong>,<em>AIL_INT64</em> <strong>MessageSize</strong>,<em>AIL_INT64</em> <strong>MessageTag</strong>,<em>AIL_INT64</em> <strong>OperationFlag</strong>)</th></tr></thead><tbody><tr><td><strong>MessageId</strong></td><td>Specifies the client-side Aurora Imaging Library identifier of the message mailbox. This identifier must have been previously inquired, typically using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S07_C_AIWL_function_reference">AIWL::MappInquireConnection</a>with <code>M_WEB_PUBLISHED_NAME</code>.</td></tr><tr><td><strong>MessagePtr</strong></td><td>Specifies the address of the variable of the user message to write. This must be a pointer to an array of type <em>AIL_UINT8</em> [optionally, in C++: a reference to a <em>std::vector&lt;AIL_UINT8&gt;</em>].</td></tr><tr><td><strong>MessageSize</strong></td><td>Specifies the length of the message to write, in bytes. &gt; <strong>Note:</strong> When using a standard vector (<em>std::vector</em>) overload function in C++, you can pass <code>M_DEFAULT</code> to this parameter and Aurora Imaging Library will automatically determine the size based on the number of items in the vector passed to the parameter.</td></tr><tr><td><strong>MessageTag</strong></td><td>Specifies a user-defined tag to send with the message.</td></tr><tr><td><strong>OperationFlag</strong></td><td>This parameter is reserved for future expansion and must be set to <code>M_DEFAULT</code>.</td></tr></tbody></table></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S06_Creating_an_AIWL_client_with_C"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Creating an Aurora Imaging Web Library client application with C/C++</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C61_Using_AIWL_to_monitor_your_application/S08_Miscellaneous_AIWL_notes_Command_reference"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Miscellaneous reference information for Aurora Imaging Web Library</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#aiwlmapp" class="table-of-contents__link toc-highlight">AIWL::Mapp</a><ul><li><a href="#aiwlmappcloseconnection" class="table-of-contents__link toc-highlight">AIWL::MappCloseConnection</a></li><li><a href="#aiwlmappcontrol" class="table-of-contents__link toc-highlight">AIWL::MappControl</a></li><li><a href="#aiwlmappgethookinfo" class="table-of-contents__link toc-highlight">AIWL::MappGetHookInfo</a></li><li><a href="#aiwlmapphookfunction" class="table-of-contents__link toc-highlight">AIWL::MappHookFunction</a></li><li><a href="#aiwlmappinquire" class="table-of-contents__link toc-highlight">AIWL::MappInquire</a></li><li><a href="#aiwlmappinquireconnection" class="table-of-contents__link toc-highlight">AIWL::MappInquireConnection</a></li><li><a href="#aiwlmappopenconnection" class="table-of-contents__link toc-highlight">AIWL::MappOpenConnection</a></li></ul></li><li><a href="#aiwlmdisp" class="table-of-contents__link toc-highlight">AIWL::Mdisp</a><ul><li><a href="#aiwlmdispcontrol" class="table-of-contents__link toc-highlight">AIWL::MdispControl</a></li><li><a href="#aiwlmdispgethookinfo" class="table-of-contents__link toc-highlight">AIWL::MdispGetHookInfo</a></li><li><a href="#aiwlmdisphookfunction" class="table-of-contents__link toc-highlight">AIWL::MdispHookFunction</a></li><li><a href="#aiwlmdispinquire" class="table-of-contents__link toc-highlight">AIWL::MdispInquire</a></li><li><a href="#aiwlmdispmessage" class="table-of-contents__link toc-highlight">AIWL::MdispMessage</a></li><li><a href="#aiwlmdisppan" class="table-of-contents__link toc-highlight">AIWL::MdispPan</a></li><li><a href="#aiwlmdispzoom" class="table-of-contents__link toc-highlight">AIWL::MdispZoom</a></li></ul></li><li><a href="#aiwlmobj" class="table-of-contents__link toc-highlight">AIWL::Mobj</a><ul><li><a href="#aiwlmobjgethookinfo" class="table-of-contents__link toc-highlight">AIWL::MobjGetHookInfo</a></li><li><a href="#aiwlmobjhookfunction" class="table-of-contents__link toc-highlight">AIWL::MobjHookFunction</a></li><li><a href="#aiwlmobjinquire" class="table-of-contents__link toc-highlight">AIWL::MobjInquire</a></li><li><a href="#aiwlmobjmessageread" class="table-of-contents__link toc-highlight">AIWL::MobjMessageRead</a></li><li><a href="#aiwlmobjmessagewrite" class="table-of-contents__link toc-highlight">AIWL::MobjMessageWrite</a></li></ul></li></ul></div></div></div></div></main></div></div></div><div class="footerBar_TWO7"><span>Copyright © <!-- -->2026<!-- --> Zebra Technologies.</span><span>Content built from branch: <code>release_1200</code></span><span>Built at: <code>2026-11-18 10:59</code></span></div></div>
+</body>
+</html>

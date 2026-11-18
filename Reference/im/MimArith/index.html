@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Reference/im/MimArith" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">MimArith | Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="MimArith | Documentation"><meta data-rh="true" name="description" content="| Board | Supported |"><meta data-rh="true" property="og:description" content="| Board | Supported |"><link data-rh="true" rel="icon" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith" hreflang="en"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"im","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/"},{"@type":"ListItem","position":2,"name":"MimArith","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"}]}</script><link rel="stylesheet" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/css/styles.25ba2b73.css">
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/runtime~main.be728705.js" defer="defer"></script>
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/main.bbf95216.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><div class="navbar__logo"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Documentation</b></a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/toc">User Guide</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc">Reference</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/BoardSpecificNotes/toc">Board-Specific Notes</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Examples/toc">Examples</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" aria-label="Search" class="navbar__search-button" style="display:flex;align-items:center;gap:0.4rem;padding:0.3rem 0.75rem;border:1px solid var(--ifm-toc-border-color);border-radius:999px;background:transparent;color:var(--ifm-font-color-secondary);font-size:0.8125rem;cursor:pointer;transition:border-color 0.15s, color 0.15s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>Search<kbd style="margin-left:0.25rem;padding:0.1rem 0.35rem;font-size:0.7rem;border:1px solid var(--ifm-toc-border-color);border-radius:4px;opacity:0.6;font-family:inherit">⌘K</kbd></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc"><span title="Table of Contents" class="linkLabel_WmDU">Table of Contents</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dblob/"><span title="3dblob" class="categoryLinkLabel_W154">3dblob</span></a><button aria-label="Expand sidebar category &#x27;3dblob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3ddisp/"><span title="3ddisp" class="categoryLinkLabel_W154">3ddisp</span></a><button aria-label="Expand sidebar category &#x27;3ddisp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgeo/"><span title="3dgeo" class="categoryLinkLabel_W154">3dgeo</span></a><button aria-label="Expand sidebar category &#x27;3dgeo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgra/"><span title="3dgra" class="categoryLinkLabel_W154">3dgra</span></a><button aria-label="Expand sidebar category &#x27;3dgra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/"><span title="3dim" class="categoryLinkLabel_W154">3dim</span></a><button aria-label="Expand sidebar category &#x27;3dim&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmap/"><span title="3dmap" class="categoryLinkLabel_W154">3dmap</span></a><button aria-label="Expand sidebar category &#x27;3dmap&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmeas/"><span title="3dmeas" class="categoryLinkLabel_W154">3dmeas</span></a><button aria-label="Expand sidebar category &#x27;3dmeas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmet/"><span title="3dmet" class="categoryLinkLabel_W154">3dmet</span></a><button aria-label="Expand sidebar category &#x27;3dmet&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmod/"><span title="3dmod" class="categoryLinkLabel_W154">3dmod</span></a><button aria-label="Expand sidebar category &#x27;3dmod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/"><span title="3dreg" class="categoryLinkLabel_W154">3dreg</span></a><button aria-label="Expand sidebar category &#x27;3dreg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/agm/"><span title="agm" class="categoryLinkLabel_W154">agm</span></a><button aria-label="Expand sidebar category &#x27;agm&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/"><span title="app" class="categoryLinkLabel_W154">app</span></a><button aria-label="Expand sidebar category &#x27;app&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/bead/"><span title="bead" class="categoryLinkLabel_W154">bead</span></a><button aria-label="Expand sidebar category &#x27;bead&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/blob/"><span title="blob" class="categoryLinkLabel_W154">blob</span></a><button aria-label="Expand sidebar category &#x27;blob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/"><span title="buf" class="categoryLinkLabel_W154">buf</span></a><button aria-label="Expand sidebar category &#x27;buf&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/cal/"><span title="cal" class="categoryLinkLabel_W154">cal</span></a><button aria-label="Expand sidebar category &#x27;cal&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/class/"><span title="class" class="categoryLinkLabel_W154">class</span></a><button aria-label="Expand sidebar category &#x27;class&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/code/"><span title="code" class="categoryLinkLabel_W154">code</span></a><button aria-label="Expand sidebar category &#x27;code&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/col/"><span title="col" class="categoryLinkLabel_W154">col</span></a><button aria-label="Expand sidebar category &#x27;col&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/com/"><span title="com" class="categoryLinkLabel_W154">com</span></a><button aria-label="Expand sidebar category &#x27;com&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dig/"><span title="dig" class="categoryLinkLabel_W154">dig</span></a><button aria-label="Expand sidebar category &#x27;dig&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/"><span title="disp" class="categoryLinkLabel_W154">disp</span></a><button aria-label="Expand sidebar category &#x27;disp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/"><span title="dlocr" class="categoryLinkLabel_W154">dlocr</span></a><button aria-label="Expand sidebar category &#x27;dlocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dmr/"><span title="dmr" class="categoryLinkLabel_W154">dmr</span></a><button aria-label="Expand sidebar category &#x27;dmr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/edge/"><span title="edge" class="categoryLinkLabel_W154">edge</span></a><button aria-label="Expand sidebar category &#x27;edge&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/fpga/"><span title="fpga" class="categoryLinkLabel_W154">fpga</span></a><button aria-label="Expand sidebar category &#x27;fpga&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/func/"><span title="func" class="categoryLinkLabel_W154">func</span></a><button aria-label="Expand sidebar category &#x27;func&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gen/"><span title="gen" class="categoryLinkLabel_W154">gen</span></a><button aria-label="Expand sidebar category &#x27;gen&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gra/"><span title="gra" class="categoryLinkLabel_W154">gra</span></a><button aria-label="Expand sidebar category &#x27;gra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/"><span title="im" class="categoryLinkLabel_W154">im</span></a><button aria-label="Collapse sidebar category &#x27;im&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimAlloc"><span title="MimAlloc" class="linkLabel_WmDU">MimAlloc</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimAllocResult"><span title="MimAllocResult" class="linkLabel_WmDU">MimAllocResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><span title="MimArith" class="linkLabel_WmDU">MimArith</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArithMultiple"><span title="MimArithMultiple" class="linkLabel_WmDU">MimArithMultiple</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimAugment"><span title="MimAugment" class="linkLabel_WmDU">MimAugment</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimBinarize"><span title="MimBinarize" class="linkLabel_WmDU">MimBinarize</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimBinarizeAdaptive"><span title="MimBinarizeAdaptive" class="linkLabel_WmDU">MimBinarizeAdaptive</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimBoundingBox"><span title="MimBoundingBox" class="linkLabel_WmDU">MimBoundingBox</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimClip"><span title="MimClip" class="linkLabel_WmDU">MimClip</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimClose"><span title="MimClose" class="linkLabel_WmDU">MimClose</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimConnectMap"><span title="MimConnectMap" class="linkLabel_WmDU">MimConnectMap</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimControl"><span title="MimControl" class="linkLabel_WmDU">MimControl</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimConvert"><span title="MimConvert" class="linkLabel_WmDU">MimConvert</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimConvolve"><span title="MimConvolve" class="linkLabel_WmDU">MimConvolve</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimCountDifference"><span title="MimCountDifference" class="linkLabel_WmDU">MimCountDifference</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimDeadPixelCorrection"><span title="MimDeadPixelCorrection" class="linkLabel_WmDU">MimDeadPixelCorrection</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimDeinterlace"><span title="MimDeinterlace" class="linkLabel_WmDU">MimDeinterlace</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimDetectEvent"><span title="MimDetectEvent" class="linkLabel_WmDU">MimDetectEvent</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimDifferential"><span title="MimDifferential" class="linkLabel_WmDU">MimDifferential</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimDilate"><span title="MimDilate" class="linkLabel_WmDU">MimDilate</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimDistance"><span title="MimDistance" class="linkLabel_WmDU">MimDistance</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimDraw"><span title="MimDraw" class="linkLabel_WmDU">MimDraw</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimEdgeDetect"><span title="MimEdgeDetect" class="linkLabel_WmDU">MimEdgeDetect</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimErode"><span title="MimErode" class="linkLabel_WmDU">MimErode</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFilterAdaptive"><span title="MimFilterAdaptive" class="linkLabel_WmDU">MimFilterAdaptive</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFilterBinomial"><span title="MimFilterBinomial" class="linkLabel_WmDU">MimFilterBinomial</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFilterMajority"><span title="MimFilterMajority" class="linkLabel_WmDU">MimFilterMajority</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFindExtreme"><span title="MimFindExtreme" class="linkLabel_WmDU">MimFindExtreme</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFindOrientation"><span title="MimFindOrientation" class="linkLabel_WmDU">MimFindOrientation</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFlatField"><span title="MimFlatField" class="linkLabel_WmDU">MimFlatField</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFlip"><span title="MimFlip" class="linkLabel_WmDU">MimFlip</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimFree"><span title="MimFree" class="linkLabel_WmDU">MimFree</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimGet"><span title="MimGet" class="linkLabel_WmDU">MimGet</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimGetResult"><span title="MimGetResult" class="linkLabel_WmDU">MimGetResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimGetResult1d"><span title="MimGetResult1d" class="linkLabel_WmDU">MimGetResult1d</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimGetResult2d"><span title="MimGetResult2d" class="linkLabel_WmDU">MimGetResult2d</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimGetResultSingle"><span title="MimGetResultSingle" class="linkLabel_WmDU">MimGetResultSingle</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimHistogram"><span title="MimHistogram" class="linkLabel_WmDU">MimHistogram</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimHistogramEqualize"><span title="MimHistogramEqualize" class="linkLabel_WmDU">MimHistogramEqualize</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimHistogramEqualizeAdaptive"><span title="MimHistogramEqualizeAdaptive" class="linkLabel_WmDU">MimHistogramEqualizeAdaptive</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimInquire"><span title="MimInquire" class="linkLabel_WmDU">MimInquire</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimLabel"><span title="MimLabel" class="linkLabel_WmDU">MimLabel</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimLocateDifference"><span title="MimLocateDifference" class="linkLabel_WmDU">MimLocateDifference</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimLocateEvent"><span title="MimLocateEvent" class="linkLabel_WmDU">MimLocateEvent</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimLocatePeak1d"><span title="MimLocatePeak1d" class="linkLabel_WmDU">MimLocatePeak1d</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimLutMap"><span title="MimLutMap" class="linkLabel_WmDU">MimLutMap</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimMatch"><span title="MimMatch" class="linkLabel_WmDU">MimMatch</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimMorphic"><span title="MimMorphic" class="linkLabel_WmDU">MimMorphic</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimMorphicShape"><span title="MimMorphicShape" class="linkLabel_WmDU">MimMorphicShape</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimOpen"><span title="MimOpen" class="linkLabel_WmDU">MimOpen</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimPolarTransform"><span title="MimPolarTransform" class="linkLabel_WmDU">MimPolarTransform</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimProjection"><span title="MimProjection" class="linkLabel_WmDU">MimProjection</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimPut"><span title="MimPut" class="linkLabel_WmDU">MimPut</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimRank"><span title="MimRank" class="linkLabel_WmDU">MimRank</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimRearrange"><span title="MimRearrange" class="linkLabel_WmDU">MimRearrange</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimRemap"><span title="MimRemap" class="linkLabel_WmDU">MimRemap</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimResize"><span title="MimResize" class="linkLabel_WmDU">MimResize</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimRestore"><span title="MimRestore" class="linkLabel_WmDU">MimRestore</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimRotate"><span title="MimRotate" class="linkLabel_WmDU">MimRotate</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimSave"><span title="MimSave" class="linkLabel_WmDU">MimSave</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimShift"><span title="MimShift" class="linkLabel_WmDU">MimShift</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimStatCalculate"><span title="MimStatCalculate" class="linkLabel_WmDU">MimStatCalculate</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimStream"><span title="MimStream" class="linkLabel_WmDU">MimStream</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimThick"><span title="MimThick" class="linkLabel_WmDU">MimThick</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimThin"><span title="MimThin" class="linkLabel_WmDU">MimThin</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimTransform"><span title="MimTransform" class="linkLabel_WmDU">MimTransform</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimTranslate"><span title="MimTranslate" class="linkLabel_WmDU">MimTranslate</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimUnwarpAlongPath"><span title="MimUnwarpAlongPath" class="linkLabel_WmDU">MimUnwarpAlongPath</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimWarp"><span title="MimWarp" class="linkLabel_WmDU">MimWarp</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimWarpList"><span title="MimWarpList" class="linkLabel_WmDU">MimWarpList</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimWatershed"><span title="MimWatershed" class="linkLabel_WmDU">MimWatershed</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimWaveletDenoise"><span title="MimWaveletDenoise" class="linkLabel_WmDU">MimWaveletDenoise</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimWaveletSetFilter"><span title="MimWaveletSetFilter" class="linkLabel_WmDU">MimWaveletSetFilter</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimWaveletTransform"><span title="MimWaveletTransform" class="linkLabel_WmDU">MimWaveletTransform</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimZoneOfInfluence"><span title="MimZoneOfInfluence" class="linkLabel_WmDU">MimZoneOfInfluence</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/meas/"><span title="meas" class="categoryLinkLabel_W154">meas</span></a><button aria-label="Expand sidebar category &#x27;meas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/met/"><span title="met" class="categoryLinkLabel_W154">met</span></a><button aria-label="Expand sidebar category &#x27;met&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/mod/"><span title="mod" class="categoryLinkLabel_W154">mod</span></a><button aria-label="Expand sidebar category &#x27;mod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/"><span title="obj" class="categoryLinkLabel_W154">obj</span></a><button aria-label="Expand sidebar category &#x27;obj&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"><span title="ocr" class="categoryLinkLabel_W154">ocr</span></a><button aria-label="Expand sidebar category &#x27;ocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/pat/"><span title="pat" class="categoryLinkLabel_W154">pat</span></a><button aria-label="Expand sidebar category &#x27;pat&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/reg/"><span title="reg" class="categoryLinkLabel_W154">reg</span></a><button aria-label="Expand sidebar category &#x27;reg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/seq/"><span title="seq" class="categoryLinkLabel_W154">seq</span></a><button aria-label="Expand sidebar category &#x27;seq&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/str/"><span title="str" class="categoryLinkLabel_W154">str</span></a><button aria-label="Expand sidebar category &#x27;str&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"><span title="sys" class="categoryLinkLabel_W154">sys</span></a><button aria-label="Expand sidebar category &#x27;sys&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sysIo/"><span title="sysIo" class="categoryLinkLabel_W154">sysIo</span></a><button aria-label="Expand sidebar category &#x27;sysIo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/thr/"><span title="thr" class="categoryLinkLabel_W154">thr</span></a><button aria-label="Expand sidebar category &#x27;thr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/"><span>im</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">MimArith</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>MimArith</h1></header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Board</th><th>Supported</th></tr></thead><tbody><tr><td>Clarity UHD</td><td>Yes</td></tr><tr><td>Concord PoE</td><td>No</td></tr><tr><td>GenTL</td><td>Yes</td></tr><tr><td>GevIQ</td><td>Yes</td></tr><tr><td>GigE Vision</td><td>Yes</td></tr><tr><td>Host System</td><td>Yes</td></tr><tr><td>Indio</td><td>No</td></tr><tr><td>Octo</td><td>Yes</td></tr><tr><td>Radient eV-CL</td><td>Yes</td></tr><tr><td>Rapixo CL</td><td>Yes</td></tr><tr><td>Rapixo CoF</td><td>Yes</td></tr><tr><td>Rapixo CXP</td><td>Yes</td></tr><tr><td>USB3 Vision</td><td>Yes</td></tr><tr><td>V4L2</td><td>Yes</td></tr></tbody></table>
+<blockquote>
+<p>Perform a point-to-point arithmetic operation.</p>
+</blockquote>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="syntax">Syntax<a href="#syntax" class="hash-link" aria-label="Direct link to Syntax" title="Direct link to Syntax" translate="no">​</a></h2>
+<div class="language-c codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-c codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token keyword" style="color:#00009f">void</span><span class="token plain"> </span><span class="token function" style="color:#d73a49">MimArith</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_DOUBLE Src1ImageBufIdOrConst</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">  </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_DOUBLE Src2ImageBufIdOrConst</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">  </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_ID     DstImageBufId</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">          </span><span class="token comment" style="color:#999988;font-style:italic">//out</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT64  Operation               </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token punctuation" style="color:#393A34">)</span><br></span></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="description">Description<a href="#description" class="hash-link" aria-label="Direct link to Description" title="Direct link to Description" translate="no">​</a></h2>
+<p>This function performs the specified point-to-point operation on two images, an image and a constant, an image, or a constant, storing results in the specified destination image buffer.</p>
+<p>You can limit this function&#x27;s results to a region of an image buffer using a region of interest (ROI) set using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/MbufSetRegion"><code>MbufSetRegion</code></a>. The ROI must be defined in raster format (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/MbufInquire"><code>M_RASTER</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/MbufInquire"><code>M_VECTOR_AND_RASTER</code></a>). An error is generated if the ROI is only in vector format (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/MbufInquire"><code>M_VECTOR</code></a>). If you specify multiple image buffers with an ROI, results are limited to the portion of the ROIs that intersect.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters">Parameters<a href="#parameters" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="src1imagebufidorconst-in-ail_double"><code>Src1ImageBufIdOrConst</code> <em>(in, AIL_DOUBLE)</em><a href="#src1imagebufidorconst-in-ail_double" class="hash-link" aria-label="Direct link to src1imagebufidorconst-in-ail_double" title="Direct link to src1imagebufidorconst-in-ail_double" translate="no">​</a></h3>
+<p>Specifies the data source of the first operand. This parameter can be given an image buffer identifier or a constant. When using a constant, it will be considered to have the same type as the destination buffer unless <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_FLOAT_PROC</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_FIXED_POINT</code></a> has been added to the operation type. If you specify an image buffer that has an ROI associated with it, the ROI must be in raster format; otherwise, you will get an error.</p>
+<blockquote>
+<p><strong>Note:</strong> Note that when the destination buffer is unsigned and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>Src1ImageBufIdOrConst</code></a> refers to a constant, it will be considered unsigned as well. In this case, you should not use a negative value for <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>Src1ImageBufIdOrConst</code></a>, since it might cause unexpected results.</p>
+</blockquote>
+<blockquote>
+<p><strong>Note:</strong> Note that logical operations (for example <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_AND</code></a> and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_OR</code></a>) cannot be performed on a floating-point buffer.</p>
+</blockquote>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="src2imagebufidorconst-in-ail_double"><code>Src2ImageBufIdOrConst</code> <em>(in, AIL_DOUBLE)</em><a href="#src2imagebufidorconst-in-ail_double" class="hash-link" aria-label="Direct link to src2imagebufidorconst-in-ail_double" title="Direct link to src2imagebufidorconst-in-ail_double" translate="no">​</a></h3>
+<p>Specifies the data source of the second operand. This parameter can be given an image buffer identifier or a constant. If the selected operation uses only one operand, set this parameter to <code>M_NULL</code>. When using a constant, it will be considered to have the same type as the destination buffer unless <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_FLOAT_PROC</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_FIXED_POINT</code></a> has been added to the operation type. If you specify an image buffer that has an ROI associated with it, the ROI must be in raster format; otherwise, you will get an error.</p>
+<blockquote>
+<p><strong>Note:</strong> Note that when the destination buffer is unsigned and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>Src2ImageBufIdOrConst</code></a> refers to a constant, it will be considered unsigned as well. In this case, you should not use a negative value for <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>Src2ImageBufIdOrConst</code></a>, since it might cause unexpected results.</p>
+</blockquote>
+<blockquote>
+<p><strong>Note:</strong> Note that logical operations (for example<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_AND</code></a> and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_OR</code></a>) cannot be performed on a floating-point buffer.</p>
+</blockquote>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="dstimagebufid-out-ail_id"><code>DstImageBufId</code> <em>(out, AIL_ID)</em><a href="#dstimagebufid-out-ail_id" class="hash-link" aria-label="Direct link to dstimagebufid-out-ail_id" title="Direct link to dstimagebufid-out-ail_id" translate="no">​</a></h3>
+<p>Specifies the identifier of the destination of the results. This parameter must be given an image buffer identifier. If you specify an image buffer that has an ROI associated with it, the ROI must be in raster format; otherwise, you will get an error.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="operation-in-ail_int64"><code>Operation</code> <em>(in, AIL_INT64)</em><a href="#operation-in-ail_int64" class="hash-link" aria-label="Direct link to operation-in-ail_int64" title="Direct link to operation-in-ail_int64" translate="no">​</a></h3>
+<p>Specifies the operation to perform. This parameter should be set in accordance to the operands.</p>
+<p><em>For specifying the type of operation</em></p>
+<p>Operations using two image buffer operands are the following:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_ABS_SUB</code></td><td>Subtracts the absolute values of the second image from the corresponding absolute values of the first image.</td></tr><tr><td><code>M_ADD</code></td><td>Adds the values of the first image to the corresponding values of the second image.</td></tr><tr><td><code>M_AND</code></td><td>Performs a bitwise AND operation between the values of the first and second images.</td></tr><tr><td><code>M_ATAN2</code></td><td>Performs the two-argument arctangent function, <code>atan2(_x_, _y_)</code>, using the first image for the X-coordinates and the second image for the Y-coordinates. This results in the counter-clockwise angle between the positive X-axis and each X- and Y-coordinate.<br>&gt; <strong>Note:</strong> Note that <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_ATAN2</code></a> uses the standard mathematical convention, where the Y-axis is oriented upwards. If you want to use the Aurora Imaging Library angle convention, negate the Y-coordinate buffer using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>MimArith</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_NEG</code></a> before you use this operation.<br>Aurora Imaging Library establishes the resulting angle according to the type of the source image buffer, and its minimum and maximum values. For unsigned buffers, Aurora Imaging Library maps 0° to the minimum value of the two images, and 360° to the maximum value plus 1 (for 8-bit buffers, a maximum possible value of 256 maps to 360°). For signed buffers, Aurora Imaging Library maps -180° to the minimum value of the two images, and +180° to the maximum value plus 1. For float buffers, Aurora Imaging Library expects values between 0 and 1, and maps them to angles between 0° and 360°.</td></tr><tr><td><code>M_AVG</code></td><td>Averages the values of the first and second images.</td></tr><tr><td><code>M_DIV</code></td><td>Divides the values of the first image by the values of the second image.<br>Note that dividing a value by 0 will generate a destination pixel with an unpredictable value. This will not generate an error.</td></tr><tr><td><code>M_EXP</code></td><td>Raises the values of the first image to the power of the second image&#x27;s values.</td></tr><tr><td><code>M_LOG</code></td><td>Takes the logarithm of the values of the second image, to the base of the values of the first image.</td></tr><tr><td><code>M_MAX</code></td><td>Compares the values of the first image with the values of the second image, and takes the maximum of the two.</td></tr><tr><td><code>M_MAX_ABS</code></td><td>Compares the absolute values of the first image with the absolute values of the second image, and takes the maximum of the two.</td></tr><tr><td><code>M_MIN</code></td><td>Compares the values of the first image with the values of the second image, and takes the minimum of the two.</td></tr><tr><td><code>M_MIN_ABS</code></td><td>Compares the absolute values of the first image with the absolute values of the second image, and takes the minimum of the two.</td></tr><tr><td><code>M_MULT</code></td><td>Multiplies the values of the first image with the values of the second image.</td></tr><tr><td><code>M_NAND</code></td><td>Performs a bitwise NAND operation between the values of the first and second images.</td></tr><tr><td><code>M_NOR</code></td><td>Performs a bitwise NOR operation between the values of the first and second images.</td></tr><tr><td><code>M_OR</code></td><td>Performs a bitwise OR operation between the values of the first and second images.</td></tr><tr><td><code>M_SUB</code></td><td>Subtracts the values of the second image from the values of the first image (for example, image 1 - image 2).</td></tr><tr><td><code>M_SUB_ABS</code></td><td>Takes the absolute value of the result of subtracting the values of the second image from the values of the first image.</td></tr><tr><td><code>M_XNOR</code></td><td>Performs a bitwise exclusive NOR operation between the values of the first and second images.</td></tr><tr><td><code>M_XOR</code></td><td>Performs a bitwise exclusive OR operation between the first and second images.</td></tr></tbody></table>
+<p><em>For logical operations using two image buffers</em></p>
+<p>For a signed or unsigned destination buffer, the following logical operations will result in either the highest unsigned buffer value (regardless if the buffer is signed) or 0. For a floating-point buffer, the result will either be 0 or 1. Logical operations using two image buffer operands include the following.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_EQUAL</code></td><td>Determines if the values of the first and second images are equal.</td></tr><tr><td><code>M_GREATER</code></td><td>Determines if the values of the first image are greater than the second image.</td></tr><tr><td><code>M_GREATER_OR_EQUAL</code></td><td>Determines if the values of the first image are greater than or equal to the second image.</td></tr><tr><td><code>M_LESS</code></td><td>Determines if the values of the first image are less than the second image.</td></tr><tr><td><code>M_LESS_OR_EQUAL</code></td><td>Determines if the values of the first image are less than or equal to the second image.</td></tr><tr><td><code>M_NOT_EQUAL</code></td><td>Determines if the values of the first and second images are not equal.</td></tr></tbody></table>
+<p><em>For operations using one image buffer and a constant</em></p>
+<p>The following are operations that use an image buffer operand and a constant. If the operation is not commutative, you must pass the constant as either the first or second operand, as can be determined from the predefined operation name.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_ADD_CONST</code></td><td>Adds a constant to the values of an image.</td></tr><tr><td><code>M_AND_CONST</code></td><td>Performs a bitwise AND operation on the image and a constant.</td></tr><tr><td><code>M_CONST_DIV</code></td><td>Divides a constant by the values of an image (for example, constant / image).<br>Note that dividing the constant by 0 will generate a destination pixel with an unpredictable value. This will not generate an error.</td></tr><tr><td><code>M_CONST_EXP</code></td><td>Raises a constant to the power specified by the values of an image.</td></tr><tr><td><code>M_CONST_LOG</code></td><td>Takes the logarithm of the values of an image, to the base of a constant (for example LOG<sub>constant</sub>Image).</td></tr><tr><td><code>M_CONST_PASS</code></td><td>Copies the constant to each destination pixel.</td></tr><tr><td><code>M_CONST_SUB</code></td><td>Subtracts the image from the constant (for example, constant - image).</td></tr><tr><td><code>M_DIV_CONST</code></td><td>Divides the values of an image by a constant (for example, image / constant).<br>Note that dividing a value by 0 will generate an error.</td></tr><tr><td><code>M_EXP_CONST</code></td><td>Raises the values of the image to the power specified by the constant.</td></tr><tr><td><code>M_LOG_CONST</code></td><td>Takes the logarithm of a constant, to the base of the values of an image (for example LOG<sub>image</sub>Constant).</td></tr><tr><td><code>M_MAX_CONST</code></td><td>Compares the values of one image with a constant, and takes the maximum of the two.</td></tr><tr><td><code>M_MIN_CONST</code></td><td>Compares the values of one image with a constant, and takes the minimum of the two.</td></tr><tr><td><code>M_MULT_CONST</code></td><td>Multiplies the values of the image by the constant.</td></tr><tr><td><code>M_NAND_CONST</code></td><td>Performs a bitwise NAND operation with an image and a constant.</td></tr><tr><td><code>M_NOR_CONST</code></td><td>Performs a bitwise NOR operation with an image and a constant.</td></tr><tr><td><code>M_OR_CONST</code></td><td>Performs a bitwise OR operation with an image and a constant.</td></tr><tr><td><code>M_SUB_CONST</code></td><td>Subtracts a constant from the values of an image (for example, image - constant).</td></tr><tr><td><code>M_SUB_CONST_ABS</code></td><td>Takes the absolute value of the subtraction of a constant value from the values of the first image.</td></tr><tr><td><code>M_XNOR_CONST</code></td><td>Performs a bitwise exclusive NOR operation with an image and a constant.</td></tr><tr><td><code>M_XOR_CONST</code></td><td>Performs a bitwise exclusive OR operation with an image and a constant.</td></tr></tbody></table>
+<p><em>For logical operations using one image buffer and a constant</em></p>
+<p>For a signed or unsigned destination buffer, the following logical operations will result in either the highest unsigned buffer value (regardless if the buffer is signed) or 0. For a floating-point buffer, the result will either be 0 or 1. Logical operations using one image buffer and a constant include the following.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_EQUAL_CONST</code></td><td>Determines if the values of an image are equal to the specified constant.</td></tr><tr><td><code>M_GREATER_CONST</code></td><td>Determines if the values of an image are greater than the specified constant.</td></tr><tr><td><code>M_GREATER_OR_EQUAL_CONST</code></td><td>Determines if the values of an image are greater than or equal to the specified constant.</td></tr><tr><td><code>M_LESS_CONST</code></td><td>Determines if the values of an image are less than the specified constant.</td></tr><tr><td><code>M_LESS_OR_EQUAL_CONST</code></td><td>Determines if the values of an image are less than or equal to the specified constant.</td></tr><tr><td><code>M_NOT_EQUAL_CONST</code></td><td>Determines if the values of an image are not equal to the specified constant.</td></tr></tbody></table>
+<p><em>For operations using one image buffer</em></p>
+<p>Operations using only one image buffer operand are the following:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_ABS</code></td><td>Takes the absolute value of the image values.</td></tr><tr><td><code>M_CEIL</code></td><td>Rounds the image values up to the next integer.<br>&gt; <strong>Note:</strong> This operation is only supported with float source buffers.</td></tr><tr><td><code>M_CUBE</code></td><td>Raises the image values to the power of 3 (<code>_x_ &lt;sup&gt;3&lt;/sup&gt;</code>).</td></tr><tr><td><code>M_FLOOR</code></td><td>Rounds the image values down to the previous integer.<br>&gt; <strong>Note:</strong> This operation is only supported with float source buffers.</td></tr><tr><td><code>M_INTEGRAL</code></td><td>Takes the integral of the image. This computes the cumulative sum of the source image at the corresponding pixels in the destination. Each pixel in the destination buffer contains the total sum of the pixels in the rectangular sections delimited by the pixel at (0, 0) and itself, inclusively.</td></tr><tr><td><code>M_LN</code></td><td>Performs a natural logarithm on the image values.</td></tr><tr><td><code>M_LOG2</code></td><td>Performs a base-2 logarithm on the image values.</td></tr><tr><td><code>M_LOG10</code></td><td>Performs a base-10 logarithm on the image values.</td></tr><tr><td><code>M_NEG</code></td><td>Performs a unary negation operation (2&#x27;s complement) on an image. For example, if a pixel has a binary value of 0x01000000 (corresponding to a decimal value of 64 in a signed buffer) and you perform an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_NEG</code></a> operation on it, the resulting value will be 0x11000000 (corresponding to a decimal value of -64).<br>&gt; <strong>Note:</strong> This operation is buffer dependent. That is, a signed buffer with a value of 64 will be converted to -64, whereas an unsigned buffer with a value of 64 will be converted to 192.</td></tr><tr><td><code>M_NOT</code></td><td>Performs a bitwise NOT operation (1&#x27;s complement) on an image. For example, if a pixel has a binary value of 0x01000000 (corresponding to a decimal value of 64 in an unsigned buffer) and you perform an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_NOT</code></a> operation on it, the resulting value will be 0x10111111 (corresponding to a decimal value of 191).<br>&gt; <strong>Note:</strong> This operation is buffer dependent. That is, a signed buffer with a value of 64 will be converted to -63, whereas an unsigned buffer with a value of 64 will be converted to 191.</td></tr><tr><td><code>M_PASS</code></td><td>Copies the source buffer to the destination image buffer.</td></tr><tr><td><code>M_ROUND</code></td><td>Rounds image values to the nearest integer value, and values with decimal portion 0.5 are rounded to the nearest integer value, away from 0. For example, 1.5 is rounded to 2, while -1.5 is rounded to -2.<br>&gt; <strong>Note:</strong> This operation is only supported with float source buffers.</td></tr><tr><td><code>M_ROUND_HALF_UP</code></td><td>Rounds image values to the nearest integer value, and values with decimal portion 0.5 are rounded up to the next highest integer value. For example, 1.5 is rounded to 2, while -1.5 is rounded to -1.<br>&gt; <strong>Note:</strong> This operation is only supported with float source buffers.</td></tr><tr><td><code>M_SQUARE</code></td><td>Raises the image values to the power of 2 (<code>_x_ &lt;sup&gt;2&lt;/sup&gt;</code>).</td></tr><tr><td><code>M_SQUARE_ROOT</code></td><td>Performs a square root operation on the image values.</td></tr><tr><td><code>M_TRUNC</code></td><td>Removes the fractional portion of the image values, such that only the integer portion remains. For example, -1.3 truncates to -1, and 2.9 truncates to 2.<br>&gt; <strong>Note:</strong> This operation is only supported with float source buffers.</td></tr></tbody></table>
+<p><em>For specifying to save the source value</em></p>
+<blockquote>
+<p><strong>Usage:</strong> You can add the following value to the above-mentioned values to set the destination buffer to the source value of the selected pixel instead of the pixel&#x27;s value used in the comparison.</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_SOURCE_VALUE</code></td><td>Specifies to write the source value of the selected pixel into the destination buffer. When corresponding pixels from the two source images are compared based on the specified operation, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>MimArith</code></a>writes the source value of the pixel from the selected image into the destination buffer instead of the value used during the comparison.<br>For example, if combined with<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_MAX_ABS</code></a>, after finding the maximum absolute value between the corresponding pixels in the two source images,<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>MimArith</code></a>writes the source value of the bigger absolute value in the destination buffer.</td></tr></tbody></table>
+<p><em>For specifying to perform operations in fixed-point or floating-point format</em></p>
+<blockquote>
+<p><strong>Usage:</strong> You can add one of the following values to the above-mentioned values to specify that the operation is performed in fixed-point or floating-point format.</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_FIXED_POINT</code></td><td>Forces the operation to be performed in a fixed point format.<br>Operations using this attribute result in an 0.8 fixed-point format for an 8-bit destination. That is, the 8 bits comprise only the fractional portion of the value, and no integer portion. When the destination image buffer is 16-bit, operations that use the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_FIXED_POINT</code></a> attribute result in an 8.8 fixed-point format (where the eight most-significant bits are the integer portion and the eight least-significant bits are the fractional portion). For a 32-bit destination, the result is in a 16.16 fixed-point format.<br>Note that this attribute cannot be used when using a floating-point destination buffer and it can only be used with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_CONST_DIV</code></a>, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_DIV</code></a>and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_DIV_CONST</code></a>. In addition, this attribute cannot be used in combination with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_FLOAT_PROC</code></a>.</td></tr><tr><td><code>M_FLOAT_PROC</code></td><td>Forces the operation to be performed in floating-point format.<br>Note that, if the destination buffer is not a floating-point buffer, the resulting data of the operation will be truncated accordingly. This attribute cannot be used with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_DIV</code></a>. In addition, this attribute cannot be used in combination with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_FIXED_POINT</code></a>.</td></tr></tbody></table>
+<p><em>For specifying to perform logical operations</em></p>
+<blockquote>
+<p><strong>Usage:</strong> You can add the following value to the above-mentioned values to specify to use the logical operation rather than the bitwise operation.</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_LOGICAL</code></td><td>Specifies to use the logical operation rather than the bitwise operation.<br>The bitwise operation performs the specified operation on each binary digit. The logical operation determines the boolean state of the image pixel or constant based on whether it is equal to 0, and then performs the specified operation on that boolean state. In the destination buffer, a result of TRUE or FALSE is represented as 1 or 0, respectively.<br><em>[Image: IM_MimArith_Logical.png]</em></td></tr></tbody></table>
+<p><em>For specifying to saturate results that overflow or underflow</em></p>
+<blockquote>
+<p><strong>Usage:</strong> You can add the following value to the above-mentioned values to specify that the operation result should be saturated if necessary.</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_SATURATION</code></td><td>Forces the operation to saturate any resulting pixel values that overflow or underflow the possible range of the destination buffer. The pixel values are clipped to fit within the buffer&#x27;s range, rather than wrapped around the range.<br>If you do not specify <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArith"><code>M_SATURATION</code></a> and there is an overflow or underflow, the resulting pixel values are either clipped (saturated) or wrapped around the buffer&#x27;s range (not saturated), depending on which is faster for your hardware.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="remarks">Remarks<a href="#remarks" class="hash-link" aria-label="Direct link to Remarks" title="Direct link to Remarks" translate="no">​</a></h2>
+<blockquote>
+<p>Optimized in-place processing is supported (source equals destination), but the source and destination image buffers cannot partially overlap (a situation that can only occur when using child buffers).</p>
+</blockquote></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimAllocResult"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">MimAllocResult</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/MimArithMultiple"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">MimArithMultiple</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#syntax" class="table-of-contents__link toc-highlight">Syntax</a></li><li><a href="#description" class="table-of-contents__link toc-highlight">Description</a></li><li><a href="#parameters" class="table-of-contents__link toc-highlight">Parameters</a><ul><li><a href="#src1imagebufidorconst-in-ail_double" class="table-of-contents__link toc-highlight"><code>Src1ImageBufIdOrConst</code> <em>(in, AIL_DOUBLE)</em></a></li><li><a href="#src2imagebufidorconst-in-ail_double" class="table-of-contents__link toc-highlight"><code>Src2ImageBufIdOrConst</code> <em>(in, AIL_DOUBLE)</em></a></li><li><a href="#dstimagebufid-out-ail_id" class="table-of-contents__link toc-highlight"><code>DstImageBufId</code> <em>(out, AIL_ID)</em></a></li><li><a href="#operation-in-ail_int64" class="table-of-contents__link toc-highlight"><code>Operation</code> <em>(in, AIL_INT64)</em></a></li></ul></li><li><a href="#remarks" class="table-of-contents__link toc-highlight">Remarks</a></li></ul></div></div></div></div></main></div></div></div><div class="footerBar_TWO7"><span>Copyright © <!-- -->2026<!-- --> Zebra Technologies.</span><span>Content built from branch: <code>release_1200</code></span><span>Built at: <code>2026-11-18 10:59</code></span></div></div>
+</body>
+</html>

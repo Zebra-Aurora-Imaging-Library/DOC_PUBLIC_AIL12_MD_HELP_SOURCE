@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Reference/3dreg/M3dregControl" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">M3dregControl | Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="M3dregControl | Documentation"><meta data-rh="true" name="description" content="| Board | Supported |"><meta data-rh="true" property="og:description" content="| Board | Supported |"><link data-rh="true" rel="icon" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl" hreflang="en"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"3dreg","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/"},{"@type":"ListItem","position":2,"name":"M3dregControl","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"}]}</script><link rel="stylesheet" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/css/styles.25ba2b73.css">
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/runtime~main.be728705.js" defer="defer"></script>
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/main.bbf95216.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><div class="navbar__logo"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Documentation</b></a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/toc">User Guide</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc">Reference</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/BoardSpecificNotes/toc">Board-Specific Notes</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Examples/toc">Examples</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" aria-label="Search" class="navbar__search-button" style="display:flex;align-items:center;gap:0.4rem;padding:0.3rem 0.75rem;border:1px solid var(--ifm-toc-border-color);border-radius:999px;background:transparent;color:var(--ifm-font-color-secondary);font-size:0.8125rem;cursor:pointer;transition:border-color 0.15s, color 0.15s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>Search<kbd style="margin-left:0.25rem;padding:0.1rem 0.35rem;font-size:0.7rem;border:1px solid var(--ifm-toc-border-color);border-radius:4px;opacity:0.6;font-family:inherit">⌘K</kbd></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc"><span title="Table of Contents" class="linkLabel_WmDU">Table of Contents</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dblob/"><span title="3dblob" class="categoryLinkLabel_W154">3dblob</span></a><button aria-label="Expand sidebar category &#x27;3dblob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3ddisp/"><span title="3ddisp" class="categoryLinkLabel_W154">3ddisp</span></a><button aria-label="Expand sidebar category &#x27;3ddisp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgeo/"><span title="3dgeo" class="categoryLinkLabel_W154">3dgeo</span></a><button aria-label="Expand sidebar category &#x27;3dgeo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgra/"><span title="3dgra" class="categoryLinkLabel_W154">3dgra</span></a><button aria-label="Expand sidebar category &#x27;3dgra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/"><span title="3dim" class="categoryLinkLabel_W154">3dim</span></a><button aria-label="Expand sidebar category &#x27;3dim&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmap/"><span title="3dmap" class="categoryLinkLabel_W154">3dmap</span></a><button aria-label="Expand sidebar category &#x27;3dmap&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmeas/"><span title="3dmeas" class="categoryLinkLabel_W154">3dmeas</span></a><button aria-label="Expand sidebar category &#x27;3dmeas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmet/"><span title="3dmet" class="categoryLinkLabel_W154">3dmet</span></a><button aria-label="Expand sidebar category &#x27;3dmet&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmod/"><span title="3dmod" class="categoryLinkLabel_W154">3dmod</span></a><button aria-label="Expand sidebar category &#x27;3dmod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/"><span title="3dreg" class="categoryLinkLabel_W154">3dreg</span></a><button aria-label="Collapse sidebar category &#x27;3dreg&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregAlloc"><span title="M3dregAlloc" class="linkLabel_WmDU">M3dregAlloc</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregAllocResult"><span title="M3dregAllocResult" class="linkLabel_WmDU">M3dregAllocResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCalculate"><span title="M3dregCalculate" class="linkLabel_WmDU">M3dregCalculate</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><span title="M3dregControl" class="linkLabel_WmDU">M3dregControl</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControlDraw"><span title="M3dregControlDraw" class="linkLabel_WmDU">M3dregControlDraw</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCopy"><span title="M3dregCopy" class="linkLabel_WmDU">M3dregCopy</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCopyResult"><span title="M3dregCopyResult" class="linkLabel_WmDU">M3dregCopyResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregDefineCamera"><span title="M3dregDefineCamera" class="linkLabel_WmDU">M3dregDefineCamera</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregDraw3d"><span title="M3dregDraw3d" class="linkLabel_WmDU">M3dregDraw3d</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregExtract"><span title="M3dregExtract" class="linkLabel_WmDU">M3dregExtract</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregFree"><span title="M3dregFree" class="linkLabel_WmDU">M3dregFree</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregGetResult"><span title="M3dregGetResult" class="linkLabel_WmDU">M3dregGetResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><span title="M3dregInquire" class="linkLabel_WmDU">M3dregInquire</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquireDraw"><span title="M3dregInquireDraw" class="linkLabel_WmDU">M3dregInquireDraw</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregIntegrate"><span title="M3dregIntegrate" class="linkLabel_WmDU">M3dregIntegrate</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregMerge"><span title="M3dregMerge" class="linkLabel_WmDU">M3dregMerge</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregRestore"><span title="M3dregRestore" class="linkLabel_WmDU">M3dregRestore</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregSave"><span title="M3dregSave" class="linkLabel_WmDU">M3dregSave</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregSetLocation"><span title="M3dregSetLocation" class="linkLabel_WmDU">M3dregSetLocation</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregStream"><span title="M3dregStream" class="linkLabel_WmDU">M3dregStream</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/agm/"><span title="agm" class="categoryLinkLabel_W154">agm</span></a><button aria-label="Expand sidebar category &#x27;agm&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/"><span title="app" class="categoryLinkLabel_W154">app</span></a><button aria-label="Expand sidebar category &#x27;app&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/bead/"><span title="bead" class="categoryLinkLabel_W154">bead</span></a><button aria-label="Expand sidebar category &#x27;bead&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/blob/"><span title="blob" class="categoryLinkLabel_W154">blob</span></a><button aria-label="Expand sidebar category &#x27;blob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/"><span title="buf" class="categoryLinkLabel_W154">buf</span></a><button aria-label="Expand sidebar category &#x27;buf&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/cal/"><span title="cal" class="categoryLinkLabel_W154">cal</span></a><button aria-label="Expand sidebar category &#x27;cal&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/class/"><span title="class" class="categoryLinkLabel_W154">class</span></a><button aria-label="Expand sidebar category &#x27;class&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/code/"><span title="code" class="categoryLinkLabel_W154">code</span></a><button aria-label="Expand sidebar category &#x27;code&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/col/"><span title="col" class="categoryLinkLabel_W154">col</span></a><button aria-label="Expand sidebar category &#x27;col&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/com/"><span title="com" class="categoryLinkLabel_W154">com</span></a><button aria-label="Expand sidebar category &#x27;com&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dig/"><span title="dig" class="categoryLinkLabel_W154">dig</span></a><button aria-label="Expand sidebar category &#x27;dig&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/"><span title="disp" class="categoryLinkLabel_W154">disp</span></a><button aria-label="Expand sidebar category &#x27;disp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/"><span title="dlocr" class="categoryLinkLabel_W154">dlocr</span></a><button aria-label="Expand sidebar category &#x27;dlocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dmr/"><span title="dmr" class="categoryLinkLabel_W154">dmr</span></a><button aria-label="Expand sidebar category &#x27;dmr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/edge/"><span title="edge" class="categoryLinkLabel_W154">edge</span></a><button aria-label="Expand sidebar category &#x27;edge&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/fpga/"><span title="fpga" class="categoryLinkLabel_W154">fpga</span></a><button aria-label="Expand sidebar category &#x27;fpga&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/func/"><span title="func" class="categoryLinkLabel_W154">func</span></a><button aria-label="Expand sidebar category &#x27;func&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gen/"><span title="gen" class="categoryLinkLabel_W154">gen</span></a><button aria-label="Expand sidebar category &#x27;gen&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gra/"><span title="gra" class="categoryLinkLabel_W154">gra</span></a><button aria-label="Expand sidebar category &#x27;gra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/"><span title="im" class="categoryLinkLabel_W154">im</span></a><button aria-label="Expand sidebar category &#x27;im&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/meas/"><span title="meas" class="categoryLinkLabel_W154">meas</span></a><button aria-label="Expand sidebar category &#x27;meas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/met/"><span title="met" class="categoryLinkLabel_W154">met</span></a><button aria-label="Expand sidebar category &#x27;met&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/mod/"><span title="mod" class="categoryLinkLabel_W154">mod</span></a><button aria-label="Expand sidebar category &#x27;mod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/"><span title="obj" class="categoryLinkLabel_W154">obj</span></a><button aria-label="Expand sidebar category &#x27;obj&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"><span title="ocr" class="categoryLinkLabel_W154">ocr</span></a><button aria-label="Expand sidebar category &#x27;ocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/pat/"><span title="pat" class="categoryLinkLabel_W154">pat</span></a><button aria-label="Expand sidebar category &#x27;pat&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/reg/"><span title="reg" class="categoryLinkLabel_W154">reg</span></a><button aria-label="Expand sidebar category &#x27;reg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/seq/"><span title="seq" class="categoryLinkLabel_W154">seq</span></a><button aria-label="Expand sidebar category &#x27;seq&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/str/"><span title="str" class="categoryLinkLabel_W154">str</span></a><button aria-label="Expand sidebar category &#x27;str&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"><span title="sys" class="categoryLinkLabel_W154">sys</span></a><button aria-label="Expand sidebar category &#x27;sys&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sysIo/"><span title="sysIo" class="categoryLinkLabel_W154">sysIo</span></a><button aria-label="Expand sidebar category &#x27;sysIo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/thr/"><span title="thr" class="categoryLinkLabel_W154">thr</span></a><button aria-label="Expand sidebar category &#x27;thr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/"><span>3dreg</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">M3dregControl</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>M3dregControl</h1></header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Board</th><th>Supported</th></tr></thead><tbody><tr><td>Clarity UHD</td><td>Yes</td></tr><tr><td>Concord PoE</td><td>No</td></tr><tr><td>GenTL</td><td>Yes</td></tr><tr><td>GevIQ</td><td>Yes</td></tr><tr><td>GigE Vision</td><td>Yes</td></tr><tr><td>Host System</td><td>Yes</td></tr><tr><td>Indio</td><td>No</td></tr><tr><td>Octo</td><td>Yes</td></tr><tr><td>Radient eV-CL</td><td>Yes</td></tr><tr><td>Rapixo CL</td><td>Yes</td></tr><tr><td>Rapixo CoF</td><td>Yes</td></tr><tr><td>Rapixo CXP</td><td>Yes</td></tr><tr><td>USB3 Vision</td><td>Yes</td></tr><tr><td>V4L2</td><td>Yes</td></tr></tbody></table>
+<blockquote>
+<p>Control a pairwise 3D registration context, a 3D integration context, a 3D extraction context, a pairwise 3D registration result buffer, or a 3D integration result buffer.</p>
+</blockquote>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="syntax">Syntax<a href="#syntax" class="hash-link" aria-label="Direct link to Syntax" title="Direct link to Syntax" translate="no">​</a></h2>
+<div class="language-c codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-c codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token keyword" style="color:#00009f">void</span><span class="token plain"> </span><span class="token function" style="color:#d73a49">M3dregControl</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_ID     ContextOrResult3dregId</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">  </span><span class="token comment" style="color:#999988;font-style:italic">//out</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT64  Index</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">                   </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT64  ControlType</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">             </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_DOUBLE ControlValue             </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token punctuation" style="color:#393A34">)</span><br></span></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="description">Description<a href="#description" class="hash-link" aria-label="Direct link to Description" title="Direct link to Description" translate="no">​</a></h2>
+<p>This function controls the settings of a pairwise 3D registration context, one of its registration elements, a pairwise 3D registration result buffer, a 3D integration context, a 3D extraction context, or a 3D integration result buffer.</p>
+<p>To inquire about these control type settings, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><code>M3dregInquire</code></a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters">Parameters<a href="#parameters" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="contextorresult3dregid-out-ail_id"><code>ContextOrResult3dregId</code> <em>(out, AIL_ID)</em><a href="#contextorresult3dregid-out-ail_id" class="hash-link" aria-label="Direct link to contextorresult3dregid-out-ail_id" title="Direct link to contextorresult3dregid-out-ail_id" translate="no">​</a></h3>
+<p>Specifies the identifier of the pairwise 3D registration context, 3D integration context, 3D extraction context, pairwise 3D registration result buffer, or 3D integration result buffer to control. The pairwise 3D registration context, 3D integration context, or 3D extraction context must be allocated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregAlloc"><code>M3dregAlloc</code></a>, and the pairwise 3D registration result buffer or 3D integration result buffer must be allocated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregAllocResult"><code>M3dregAllocResult</code></a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="index-in-ail_int64"><code>Index</code> <em>(in, AIL_INT64)</em><a href="#index-in-ail_int64" class="hash-link" aria-label="Direct link to index-in-ail_int64" title="Direct link to index-in-ail_int64" translate="no">​</a></h3>
+<p>Specifies what to control. Set this parameter to one of the following values:</p>
+<p><em>For specifying the registration element</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.<br>If <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a> specifies a pairwise 3D registration context, then <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_DEFAULT</code></a> is the same as <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_CONTEXT</code></a>.<br>If <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a> specifies a pairwise 3D registration result buffer, then <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_DEFAULT</code></a> is the same as <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_GENERAL</code></a>.</td></tr><tr><td><code>M_CAMERA_LABEL</code></td><td>Specifies to apply the control settings to the camera with the specified label in a 3D integration context.</td></tr><tr><td><code>M_ALL</code></td><td>Specifies to apply the control settings to all registration elements of a pairwise 3D registration context, all registration result elements of a pairwise 3D registration result buffer, or all cameras in a 3D integration context.</td></tr><tr><td><code>M_CONTEXT</code></td><td>Specifies to apply the control settings to a pairwise 3D registration context.</td></tr><tr><td><code>M_GENERAL</code></td><td>Specifies to apply the control settings to a pairwise 3D registration result buffer.</td></tr><tr><td><code>0 &lt;= Value &lt; M3dregInquire(M_NUMBER_OF_REGISTRATION_ELEMENTS)</code></td><td>Specifies the index of the registration element or registration result element to apply the control settings.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="controltype-in-ail_int64"><code>ControlType</code> <em>(in, AIL_INT64)</em><a href="#controltype-in-ail_int64" class="hash-link" aria-label="Direct link to controltype-in-ail_int64" title="Direct link to controltype-in-ail_int64" translate="no">​</a></h3>
+<p>Specifies the setting to change.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="controlvalue-in-ail_double"><code>ControlValue</code> <em>(in, AIL_DOUBLE)</em><a href="#controlvalue-in-ail_double" class="hash-link" aria-label="Direct link to controlvalue-in-ail_double" title="Direct link to controlvalue-in-ail_double" translate="no">​</a></h3>
+<p>Specifies the setting&#x27;s new value.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameter-associations">Parameter Associations<a href="#parameter-associations" class="hash-link" aria-label="Direct link to Parameter Associations" title="Direct link to Parameter Associations" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-pairwise-3d-registration-context">For controlling a pairwise 3D registration context<a href="#for-controlling-a-pairwise-3d-registration-context" class="hash-link" aria-label="Direct link to For controlling a pairwise 3D registration context" title="Direct link to For controlling a pairwise 3D registration context" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a>and corresponding<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control the pairwise 3D registration context specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a>parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_CONTEXT</code></a>.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_error_minimization_metric"><code>M_ERROR_MINIMIZATION_METRIC</code><a href="#m_error_minimization_metric" class="hash-link" aria-label="Direct link to m_error_minimization_metric" title="Direct link to m_error_minimization_metric" translate="no">​</a></h3>
+<p>Sets the technique for performing the pairwise comparison during each iteration of the registration operation, and establishes how to compute the RMS error.  In each iteration, points in the reference point cloud are paired with the closest points in the other point cloud. The points are always paired in the same manner (independent of the setting of <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ERROR_MINIMIZATION_METRIC</code></a>).  Once paired, the RMS error is calculated using the specified distance measurement or error metric.  The best technique for a given registration depends on how many large and flat surfaces the object represented by the point cloud has. Using the correct setting can help avoid registration sliding (when multiple different registration are possible because of large planar surfaces) or diverging (when the registration operation results in the point clouds moving apart).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_POINT_TO_PLANE</code></td></tr><tr><td><code>M_POINT_TO_PLANE</code> <em>(default)</em></td><td>Specifies to calculate the RMS error using the shortest distance between the point (in the reference point cloud), and the plane tangent to the other paired point. The tangent plane is calculated using the normal of the latter point.  <em>[Image: 3dreg_PointToPlaneDiagram.png]</em>  This setting improves the speed of registering organized point clouds, where the normal at a given point is not similar to the normal at nearby points. This implies that the object represented by the point cloud has a large range of surface directions, and no relatively large flat surfaces. Large surfaces can result in the registration sliding or diverging.</td></tr><tr><td><code>M_POINT_TO_POINT</code></td><td>Specifies to calculate the RMS error using the distance between the paired points.  <em>[Image: 3dreg_PointToPointDiagram.png]</em>  This setting is better suited to registering point clouds that represent objects with large planar surfaces, and will avoid registration sliding or diverging.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_max_iterations"><code>M_MAX_ITERATIONS</code><a href="#m_max_iterations" class="hash-link" aria-label="Direct link to m_max_iterations" title="Direct link to m_max_iterations" translate="no">​</a></h3>
+<p>Sets a stop condition for the iterative registration operation. If the maximum number of iterations is reached, the registration operation stops.  To inquire whether this stop condition was met, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregGetResult"><code>M3dregGetResult</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregGetResult"><code>M_STATUS</code></a>.  &gt; <strong>Note:</strong> Note that preregistration constitutes the first iteration.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 20.</td></tr><tr><td><code>Value &gt; 0</code></td><td>Specifies the maximum number of iterations in the registration process.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_number_of_registration_elements"><code>M_NUMBER_OF_REGISTRATION_ELEMENTS</code><a href="#m_number_of_registration_elements" class="hash-link" aria-label="Direct link to m_number_of_registration_elements" title="Direct link to m_number_of_registration_elements" translate="no">​</a></h3>
+<p>Sets the number of registration elements in the pairwise 3D registration context. The number of registration elements should be equal to, or greater than, the number of point clouds to register.  If you reduce the number of registration elements, the settings of the ones that remain are kept unchanged. If you increase the number of registration elements, the new ones are initialized with the default settings.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 2.</td></tr><tr><td><code>2 &lt;= Value &lt;= 65535</code></td><td>Specifies the number of registration elements in a pairwise 3D registration context.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_pairs_creation_from_target"><code>M_PAIRS_CREATION_FROM_TARGET</code><a href="#m_pairs_creation_from_target" class="hash-link" aria-label="Direct link to m_pairs_creation_from_target" title="Direct link to m_pairs_creation_from_target" translate="no">​</a></h3>
+<p>Sets whether to begin pairing points from the reference to target point cloud, and then vice versa. You can enable such pairings so that they are performed for all iterations or only for specific iterations.  When this control type is enabled, the registration operation finds point pairs in both directions. After looping over the reference point cloud to find, for every reference point, its closest pair in the target point cloud, the operation then loops over the target point cloud to find, for every target point, its closest pair in the reference point cloud. Using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_CREATION_FROM_TARGET</code></a> can help prevent divergence when the reference and target point clouds are far apart.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_DISABLE</code></td></tr><tr><td><code>M_AUTO</code></td><td>Specifies to find point pairs in both directions for specific iterations based on an internal heuristic.</td></tr><tr><td><code>M_DISABLE</code> <em>(default)</em></td><td>Specifies not to find point pairs in both directions. The operation finds matches in the target point cloud relative to reference points, and won&#x27;t search for matches in the reference point cloud relative to target points.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to find point pairs in both directions.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_pairs_creation_max_point_distance"><code>M_PAIRS_CREATION_MAX_POINT_DISTANCE</code><a href="#m_pairs_creation_max_point_distance" class="hash-link" aria-label="Direct link to m_pairs_creation_max_point_distance" title="Direct link to m_pairs_creation_max_point_distance" translate="no">​</a></h3>
+<p>Sets the maximum Euclidean distance within which two points could be paired. For any given reference point, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_CREATION_MAX_POINT_DISTANCE</code></a> does not limit how many pairings are possible within the specified distance.  If you know beforehand how far the target is from the reference, you can set this control type to an appropriate value and eliminate plainly irrelevant outliers. You can also use this setting to prevent divergence when there are multiple occurrences of the target in your scene. Place the reference over a rough estimate of an occurrence and set <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_CREATION_MAX_POINT_DISTANCE</code></a> to prevent convergence towards a different occurrence.  &gt; <strong>Note:</strong> <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_CREATION_MAX_POINT_DISTANCE</code></a> is independent from <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_REJECTION_MODE</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_INFINITE</code></td></tr><tr><td><code>M_INFINITE</code> <em>(default)</em></td><td>Specifies that there is no maximum distance.</td></tr><tr><td><code>Value &gt; 0.0</code></td><td>Specifies the maximum distance.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_pairs_creation_per_reference_point_mode"><code>M_PAIRS_CREATION_PER_REFERENCE_POINT_MODE</code><a href="#m_pairs_creation_per_reference_point_mode" class="hash-link" aria-label="Direct link to m_pairs_creation_per_reference_point_mode" title="Direct link to m_pairs_creation_per_reference_point_mode" translate="no">​</a></h3>
+<p>Sets whether to pair each point in the reference point cloud with a single point or multiple points in the target point cloud. You can also choose to allow multiple pairings for specific iterations only.  When the reference and target point clouds are far apart, choosing <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_MULTIPLE</code></a> makes the point clouds less likely to diverge. When the two point clouds are very close, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_SINGLE</code></a> can give a more refined registration.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_SINGLE</code></td></tr><tr><td><code>M_AUTO</code></td><td>Specifies to allow multiple point pairings for specific iterations; the operation adjusts the number of paired points per reference point for each iteration based on an internal heuristic.</td></tr><tr><td><code>M_MULTIPLE</code></td><td>Specifies to pair each reference point with up to 6 neighbors in the target point cloud.</td></tr><tr><td><code>M_SINGLE</code> <em>(default)</em></td><td>Specifies to pair each reference point with a single point in the target point cloud.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_pairs_limit_per_target_point_mode"><code>M_PAIRS_LIMIT_PER_TARGET_POINT_MODE</code><a href="#m_pairs_limit_per_target_point_mode" class="hash-link" aria-label="Direct link to m_pairs_limit_per_target_point_mode" title="Direct link to m_pairs_limit_per_target_point_mode" translate="no">​</a></h3>
+<p>Specifies whether to limit the number of point pairs to which a target point can belong. Once the operation determines each reference point&#x27;s matching pair in the target point cloud, setting this control to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_SINGLE</code></a> checks all target points to ensure that each is matched to no more than one point in the reference point cloud. Set this control to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_AUTO</code></a> to let Aurora Imaging Library determine the number of pairings per target point.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_DISABLE</code></td></tr><tr><td><code>M_AUTO</code></td><td>Specifies to allow every target point to be part of a variable number of point pairs, based on an internal heuristic.</td></tr><tr><td><code>M_DISABLE</code> <em>(default)</em></td><td>Specifies not to limit the number of point pairs to which a target point can belong.</td></tr><tr><td><code>M_SINGLE</code></td><td>Specifies to allow every target point to be part of 1 point pair.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_preregistration_mode"><code>M_PREREGISTRATION_MODE</code><a href="#m_preregistration_mode" class="hash-link" aria-label="Direct link to m_preregistration_mode" title="Direct link to m_preregistration_mode" translate="no">​</a></h3>
+<p>Sets how to perform the preregistration step.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_USER_DEFINED</code></td></tr><tr><td><code>M_CENTROID</code></td><td>Specifies to apply the preregistration transformation matrix, specified using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregSetLocation"><code>M3dregSetLocation</code></a>; it then automatically registers the centroids (center of mass) of the two point clouds.  By default, the registration of the centroids is a translation only and does not include any rotation.  To only register the centroids, you can specify the identity matrix as the transformation matrix of the preregistration; to do so, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregSetLocation"><code>M3dregSetLocation</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregSetLocation"><code>M_IDENTITY_MATRIX</code></a>. Alternatively, you can delegate the translation to the centroid registration, and define the rotation using a user-defined transformation matrix specified using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregSetLocation"><code>M3dregSetLocation</code></a>.</td></tr><tr><td><code>M_USER_DEFINED</code> <em>(default)</em></td><td>Specifies to apply the preregistration transformation matrix in the first iteration of the registration operation. Specify the transformation matrix using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregSetLocation"><code>M3dregSetLocation</code></a>.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_rms_error_relative_threshold"><code>M_RMS_ERROR_RELATIVE_THRESHOLD</code><a href="#m_rms_error_relative_threshold" class="hash-link" aria-label="Direct link to m_rms_error_relative_threshold" title="Direct link to m_rms_error_relative_threshold" translate="no">​</a></h3>
+<p>Sets the stop condition for the registration operation that tests the percentage change of the root-mean-square (RMS) error of successive iterations. The RMS error is calculated from the distance between all paired points. You can control how the distance is calculated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ERROR_MINIMIZATION_METRIC</code></a>.  Specifically, where _E<sub>i</sub> _ is the RMS error of iteration <em>i</em>, the relative RMS error is calculated as:  <code>[(_E&lt;sub&gt;i-1&lt;/sub&gt; _ - _E&lt;sub&gt;i&lt;/sub&gt; _)/_E&lt;sub&gt;i-1&lt;/sub&gt; _]*100</code>  For instance, if the RMS error of the first iteration is 2.0 and the RMS error of the second iteration is 0.8, the relative RMS error of the second iteration is equal to [(2.0-0.8)/2.0]*100, which is 60%. If the relative RMS error is positive, this means the RMS error is decreasing, and the point clouds are becoming increasingly aligned.  If the change in the calculated RMS error between successive iterations is less than or equal to the specified value, the registration operation stops.  If this stop condition is met, the registration is typically considered correct.  &gt; <strong>Note:</strong> Note that the specified value represents a percentage, so the default value of 0.1 represents 0.1%, not 10%.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 0.1.</td></tr><tr><td><code>Value &gt;= 0.0</code></td><td>Specifies the relative RMS error threshold.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_rms_error_threshold"><code>M_RMS_ERROR_THRESHOLD</code><a href="#m_rms_error_threshold" class="hash-link" aria-label="Direct link to m_rms_error_threshold" title="Direct link to m_rms_error_threshold" translate="no">​</a></h3>
+<p>Sets the stop condition for the registration operation that tests the root-mean-square (RMS) error of successive iterations. The RMS error is calculated from the distance between all paired points. You can control how the distance is calculated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ERROR_MINIMIZATION_METRIC</code></a>.  This value should be set to an acceptable average RMS error for a pair of points.  If the calculated RMS error goes under or equals the specified value, the registration operation stops.  If this stop condition is met, the registration is typically considered correct.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 0.0.</td></tr><tr><td><code>Value &gt;= 0.0</code></td><td>Specifies the RMS error threshold.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_save_pairs_info"><code>M_SAVE_PAIRS_INFO</code><a href="#m_save_pairs_info" class="hash-link" aria-label="Direct link to m_save_pairs_info" title="Direct link to m_save_pairs_info" translate="no">​</a></h3>
+<p>Sets whether to save point pairs at each iteration.  When pairs information is saved, you can retrieve diagnostic information using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCopyResult"><code>M3dregCopyResult</code></a> and draw this diagnostic information using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregDraw3d"><code>M3dregDraw3d</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_FALSE</code></td></tr><tr><td><code>M_FALSE</code> <em>(default)</em></td><td>Specifies not to save point pairs at each iteration.</td></tr><tr><td><code>M_TRUE</code></td><td>Specifies to save point pairs at each iteration.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_subsample"><code>M_SUBSAMPLE</code><a href="#m_subsample" class="hash-link" aria-label="Direct link to m_subsample" title="Direct link to m_subsample" translate="no">​</a></h3>
+<p>Sets whether to subsample all point clouds before applying the registration. This subsampling is applied before any point cloud-specific subsampling is applied by <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_SUBSAMPLE_REFERENCE</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_SUBSAMPLE_TARGET</code></a>.  Enabling this control type associates the registration context with an internal subsampling context used when subsampling all point clouds. The subsampling context defines the subsampling technique to use.  To change the settings of the subsampling context, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><code>M3dregInquire</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><code>M_SUBSAMPLE_CONTEXT_ID</code></a> to first get the Aurora Imaging Library identifier of the subsampling context. The subsampling context can then be controlled using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/M3dimControl"><code>M3dimControl</code></a>(see the settings available for <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/M3dimControl"><code>Subsample_context_ID</code></a>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_DISABLE</code></td></tr><tr><td><code>M_DISABLE</code> <em>(default)</em></td><td>Specifies to disable subsampling before applying the registration.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to enable subsampling before applying the registration.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_timeout"><code>M_TIMEOUT</code><a href="#m_timeout" class="hash-link" aria-label="Direct link to m_timeout" title="Direct link to m_timeout" translate="no">​</a></h3>
+<p>Sets the maximum amount of time for <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCalculate"><code>M3dregCalculate</code></a> to complete the registration operation before generating a time-out error.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_DISABLE</code></td></tr><tr><td><code>M_DISABLE</code> <em>(default)</em></td><td>Specifies that there is no timeout value.</td></tr><tr><td><code>Value &gt; 0.0</code></td><td>Specifies the timeout value, in msec.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-the-registration-elements-of-a-pairwise-3d-registration-context">For controlling the registration elements of a pairwise 3D registration context<a href="#for-controlling-the-registration-elements-of-a-pairwise-3d-registration-context" class="hash-link" aria-label="Direct link to For controlling the registration elements of a pairwise 3D registration context" title="Direct link to For controlling the registration elements of a pairwise 3D registration context" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a>and corresponding<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control the registration elements of the pairwise 3D registration context specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a>parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to an index value or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ALL</code></a>:</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_overlap"><code>M_OVERLAP</code><a href="#m_overlap" class="hash-link" aria-label="Direct link to m_overlap" title="Direct link to m_overlap" translate="no">​</a></h3>
+<p>Sets the percentage of point pairings to use in a single iteration of the registration operation.  At the start of an iteration, the points of the reference point cloud are individually paired with the closest points in the other point cloud. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_OVERLAP</code></a> specifies the percentage of those paired points that are used in the registration operation, prioritizing the paired points with the lowest RMS error.  For example, if you specify 80%, then during each iteration, 80% of paired points (with the lowest calculated RMS error as defined by<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ERROR_MINIMIZATION_METRIC</code></a>) are used to calculate the average RMS error of the iteration, and a new transformation. This excludes the 20% worst point pairings, which often contain outliers in the reference point cloud. These outliers are typically caused by image noise, occlusion, object deformity, or misalignment.  Typically, if there are fewer points in the reference point cloud than in the point cloud that will be registered to it, the overlap should roughly equal the ratio of the points in the reference point cloud to the points in the other point cloud.  If the density of points is the same in both point clouds, this ratio could be set to the exact ratio between the two. For example, if there are 100 points in the reference point cloud, 200 points in the point cloud that will be registered to it, and they have a similar density, then the overlap can be set to 50%. This can occur because of occlusion of the object while generating the scene point cloud.  If there are more points in the reference point cloud, this value should be set to a little under 100%. In this case, it is recommended that you use as many of the points in the reference point cloud as possible while still accounting for outliers.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 80.0.</td></tr><tr><td><code>0.0 &lt; Value &lt;= 100.0</code></td><td>Specifies the percentage of possible paired points included in each iteration of the registration operation.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_pairs_rejection_factor"><code>M_PAIRS_REJECTION_FACTOR</code><a href="#m_pairs_rejection_factor" class="hash-link" aria-label="Direct link to m_pairs_rejection_factor" title="Direct link to m_pairs_rejection_factor" translate="no">​</a></h3>
+<p>Sets the rejection factor, which is a constant value with which to multiply the robust standard deviation when calculating the distance threshold (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_REJECTION_MODE</code></a> set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ROBUST_STANDARD_DEVIATION</code></a>). A larger rejection factor sets a larger distance threshold.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 2.5.</td></tr><tr><td><code>Value &gt;= 0.0</code></td><td>Specifies the rejection factor.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_pairs_rejection_mode"><code>M_PAIRS_REJECTION_MODE</code><a href="#m_pairs_rejection_mode" class="hash-link" aria-label="Direct link to m_pairs_rejection_mode" title="Direct link to m_pairs_rejection_mode" translate="no">​</a></h3>
+<p>Sets whether to reject point pairs that are too far apart, according to a distance threshold established from all point pair distances. When using this mode, you can set <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_REJECTION_FACTOR</code></a> to adjust the threshold, which is calculated as follows: <code>_distance threshold_ = _median(all pair distances)_ + _rejection factor_ * _robust standard deviation(all pair distances)_</code>.  Note that <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_REJECTION_MODE</code></a> applies the threshold to each iteration. Note also that, for this control setting, a point pair&#x27;s distance is that defined by <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ERROR_MINIMIZATION_METRIC</code></a>.  &gt; <strong>Note:</strong> <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_REJECTION_MODE</code></a> is independent from <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_CREATION_MAX_POINT_DISTANCE</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_DISABLE</code></td></tr><tr><td><code>M_DISABLE</code> <em>(default)</em></td><td>Specifies not to use pairs rejection mode.</td></tr><tr><td><code>M_ROBUST_STANDARD_DEVIATION</code></td><td>Specifies to use pairs rejection mode with a robust estimate of the variance (standard deviation) of the distance between point pairs. Set the multiplicative factor used in the calculation with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_REJECTION_FACTOR</code></a>.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_subsample_reference"><code>M_SUBSAMPLE_REFERENCE</code><a href="#m_subsample_reference" class="hash-link" aria-label="Direct link to m_subsample_reference" title="Direct link to m_subsample_reference" translate="no">​</a></h3>
+<p>Sets whether to subsample the reference point cloud associated with the specified registration element, before applying the registration. This subsampling is applied to the point cloud after any subsampling is applied by <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_SUBSAMPLE</code></a>.  Enabling this control type associates the registration element with an internal subsampling context used when subsampling the reference point cloud. The subsampling context defines the subsampling technique to use. This allows you to specify a different subsampling method for each registration element within a registration context.  To change the settings of the subsampling context, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><code>M3dregInquire</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><code>M_SUBSAMPLE_REFERENCE_CONTEXT_ID</code></a> to first get the Aurora Imaging Library identifier of the subsampling context. The subsampling context can then be controlled using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/M3dimControl"><code>M3dimControl</code></a>(see the settings available for <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/M3dimControl"><code>Subsample_context_ID</code></a>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_DISABLE</code></td></tr><tr><td><code>M_DISABLE</code> <em>(default)</em></td><td>Specifies to disable subsampling for the reference point cloud before applying the registration.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to enable subsampling for the reference point cloud before applying the registration.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_subsample_target"><code>M_SUBSAMPLE_TARGET</code><a href="#m_subsample_target" class="hash-link" aria-label="Direct link to m_subsample_target" title="Direct link to m_subsample_target" translate="no">​</a></h3>
+<p>Sets whether to subsample the target point cloud associated with the specified registration element, before applying the registration. This subsampling is applied to the point cloud after any subsampling is applied by <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_SUBSAMPLE</code></a>.  Enabling this control type associates the registration element with an internal subsampling context used when subsampling the reference point cloud. The subsampling context defines the subsampling technique to use. This allows you to specify a different subsampling method for each registration element within a registration context.  To change the settings of the subsampling context, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><code>M3dregInquire</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregInquire"><code>M_SUBSAMPLE_TARGET_CONTEXT_ID</code></a> to first get the Aurora Imaging Library identifier of the subsampling context. The subsampling context can then be controlled using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/M3dimControl"><code>M3dimControl</code></a>(see the settings available for <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/M3dimControl"><code>Subsample_context_ID</code></a>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_DISABLE</code></td></tr><tr><td><code>M_DISABLE</code> <em>(default)</em></td><td>Specifies to disable subsampling for the target point cloud before applying the registration.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to enable subsampling for the target point cloud before applying the registration.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-the-registration-elements-of-a-pairwise-3d-registration-result-buffer">For controlling the registration elements of a pairwise 3D registration result buffer<a href="#for-controlling-the-registration-elements-of-a-pairwise-3d-registration-result-buffer" class="hash-link" aria-label="Direct link to For controlling the registration elements of a pairwise 3D registration result buffer" title="Direct link to For controlling the registration elements of a pairwise 3D registration result buffer" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a>and corresponding<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control the registration elements of the pairwise 3D result buffer specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a>parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to an index value or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ALL</code></a>.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_iteration_index"><code>M_ITERATION_INDEX</code><a href="#m_iteration_index" class="hash-link" aria-label="Direct link to m_iteration_index" title="Direct link to m_iteration_index" translate="no">​</a></h3>
+<p>Sets the index of the iteration from which to copy, get, or draw results.  Functions such as <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCopyResult"><code>M3dregCopyResult</code></a> and<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregGetResult"><code>M3dregGetResult</code></a> use this setting to retrieve results from intermediate iterations (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCopyResult"><code>M_INTERMEDIATE_ITERATION</code></a>), which is useful when you want to debug the registration operation or understand it in greater detail. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregDraw3d"><code>M3dregDraw3d</code></a> uses this setting when drawing the result of an intermediate iteration of the registration process.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_LAST_ITERATION</code></td></tr><tr><td><code>M_LAST_ITERATION</code> <em>(default)</em></td><td>Specifies the index of the final iteration of the registration process.</td></tr><tr><td><code>0 &lt;= Value &lt; M3dregGetResult(M_NB_ITERATIONS)</code></td><td>Specifies the index of the iteration from which to copy, get, or draw results.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_pairs_rank"><code>M_PAIRS_RANK</code><a href="#m_pairs_rank" class="hash-link" aria-label="Direct link to m_pairs_rank" title="Direct link to m_pairs_rank" translate="no">​</a></h3>
+<p>Sets the point pair rank when using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCopyResult"><code>M3dregCopyResult</code></a> to create a distance, overlap, or pair index image. When a single reference point is paired to multiple points in the registration result element&#x27;s point cloud, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_PAIRS_RANK</code></a> sets from which point pair to copy results. Note that pairings are ranked from nearest (rank 0) to farthest.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 0.</td></tr><tr><td><code>0 &lt;= Value &lt; M3dregGetResult(M_MAX_PAIRS_RANK)</code></td><td>Specifies the rank of the pairing from which to copy results. If a pair with the specified rank does not exist, Aurora Imaging Library writes an appropriate invalid value to the destination image buffer, depending on the type of image. For example, the invalid value for an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCopyResult"><code>M_OVERLAP_MASK</code></a> image is zero.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-pairwise-3d-registration-result-buffer">For controlling a pairwise 3D registration result buffer<a href="#for-controlling-a-pairwise-3d-registration-result-buffer" class="hash-link" aria-label="Direct link to For controlling a pairwise 3D registration result buffer" title="Direct link to For controlling a pairwise 3D registration result buffer" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a>and corresponding<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control the pairwise 3D registration result buffer specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a>parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_GENERAL</code></a>.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_merge_location"><code>M_MERGE_LOCATION</code><a href="#m_merge_location" class="hash-link" aria-label="Direct link to m_merge_location" title="Direct link to m_merge_location" translate="no">​</a></h3>
+<p>Sets whether to transform the point clouds such that their working coordinate systems are aligned to the global coordinate system, or to transform (fixture) them such that their working coordinate systems are aligned with a specified point cloud&#x27;s working coordinate system, for an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregMerge"><code>M3dregMerge</code></a> operation.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_REGISTRATION_GLOBAL</code></td></tr><tr><td><code>M_REGISTRATION_GLOBAL</code> <em>(default)</em></td><td>Specifies to transform the point clouds to the global coordinate system for the merging operation.</td></tr><tr><td><code>0 &lt;= Value &lt; M3dregInquire(M_NUMBER_OF_REGISTRATION_ELEMENTS)</code></td><td>Specifies the index of the point cloud to which to fixture all point clouds; the point clouds will be aligned to the specified point cloud&#x27;s working coordinate system.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_reset"><code>M_RESET</code><a href="#m_reset" class="hash-link" aria-label="Direct link to m_reset" title="Direct link to m_reset" translate="no">​</a></h3>
+<p>Removes all results from the pairwise 3D registration result buffer. This does not delete the pairwise 3D registration result buffer, as is the case with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregFree"><code>M3dregFree</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_stop_calculate"><code>M_STOP_CALCULATE</code><a href="#m_stop_calculate" class="hash-link" aria-label="Direct link to m_stop_calculate" title="Direct link to m_stop_calculate" translate="no">​</a></h3>
+<p>Stops the current execution of <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCalculate"><code>M3dregCalculate</code></a> from another thread of higher priority. Any results from previous registrations become invalid and are discarded, and any completed results from the current registration operation will be available.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-3d-integration-context">For controlling a 3D integration context<a href="#for-controlling-a-3d-integration-context" class="hash-link" aria-label="Direct link to For controlling a 3D integration context" title="Direct link to For controlling a 3D integration context" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control the 3D integration context specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a> parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_CONTEXT</code></a>.  &gt; <strong>Note:</strong> When changing controls of a 3D integration context that must match a 3D integration result buffer, the next call to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregIntegrate"><code>M3dregIntegrate</code></a> must be done on a result that matches those controls.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_color_size_band"><code>M_COLOR_SIZE_BAND</code><a href="#m_color_size_band" class="hash-link" aria-label="Direct link to m_color_size_band" title="Direct link to m_color_size_band" translate="no">​</a></h3>
+<p>Sets the number of color bands to integrate.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>0</code></td><td>Specifies that no color is integrated.</td></tr><tr><td><code>1</code></td><td>Specifies to integrate one color band.</td></tr><tr><td><code>3</code></td><td>Specifies to integrate three color bands.</td></tr><tr><td><code>M_AUTO</code></td><td>Specifies to determine the number of color bands at initialization, from the first integrated container.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_coordinate_system"><code>M_COORDINATE_SYSTEM</code><a href="#m_coordinate_system" class="hash-link" aria-label="Direct link to m_coordinate_system" title="Direct link to m_coordinate_system" translate="no">​</a></h3>
+<p>Sets the meaning of the transformation matrix passed to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregIntegrate"><code>M3dregIntegrate</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>M_CAMERA_DISPLACEMENT_SINCE_PREVIOUS</code></td><td>Specifies that the matrix expresses the displacement of the camera since the previously integrated container.</td></tr><tr><td><code>M_CAMERA_POSITION_ABSOLUTE</code></td><td>Specifies that the matrix expresses the absolute position of the camera.</td></tr><tr><td><code>M_SCENE_DISPLACEMENT_SINCE_PREVIOUS</code></td><td>Specifies that the matrix expresses the displacement of the scene since the previously integrated container.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_truncation_voxel_size_factor"><code>M_TRUNCATION_VOXEL_SIZE_FACTOR</code><a href="#m_truncation_voxel_size_factor" class="hash-link" aria-label="Direct link to m_truncation_voxel_size_factor" title="Direct link to m_truncation_voxel_size_factor" translate="no">​</a></h3>
+<p>Sets the maximum distance, expressed as a factor of the voxel size, from an observed surface at which a new depth measurement is allowed to update the stored distance value in a voxel.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 8.0.</td></tr><tr><td><code>Value &gt;= 1.0</code></td><td>Specifies the truncation factor.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_voxel_size"><code>M_VOXEL_SIZE</code><a href="#m_voxel_size" class="hash-link" aria-label="Direct link to m_voxel_size" title="Direct link to m_voxel_size" translate="no">​</a></h3>
+<p>Sets the size of a voxel in the integration space.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 1.</td></tr><tr><td><code>Value &gt; 0.0</code></td><td>Specifies the voxel size.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-specific-camera-in-a-3d-integration-context">For controlling a specific camera in a 3D integration context<a href="#for-controlling-a-specific-camera-in-a-3d-integration-context" class="hash-link" aria-label="Direct link to For controlling a specific camera in a 3D integration context" title="Direct link to For controlling a specific camera in a 3D integration context" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control a specific camera in the 3D integration context specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a> parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to a camera index, <strong>M_CAMERA_LABEL()</strong>, or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_ALL</code></a>.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_depth_max"><code>M_DEPTH_MAX</code><a href="#m_depth_max" class="hash-link" aria-label="Direct link to m_depth_max" title="Direct link to m_depth_max" translate="no">​</a></h3>
+<p>Sets the maximum Z value that points can have. Valid points have a Z value such that 0 &lt; Z &lt; <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_DEPTH_MAX</code></a>.  &gt; <strong>Note:</strong> <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregDefineCamera"><code>M3dregDefineCamera</code></a> sets this value to the maximum value of the range component, so the initial value is not necessarily <strong>AIL_FLOAT_MAX</strong>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>Value &gt; 0.0</code></td><td>Specifies the maximum Z value.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_interpolation_surface_angle_max"><code>M_INTERPOLATION_SURFACE_ANGLE_MAX</code><a href="#m_interpolation_surface_angle_max" class="hash-link" aria-label="Direct link to m_interpolation_surface_angle_max" title="Direct link to m_interpolation_surface_angle_max" translate="no">​</a></h3>
+<p>Sets the maximum angle, in degrees, between the camera ray and the surface normal beyond which points will not be interpolated when integrating. This prevents concave regions barely seen by the camera from being integrated over.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 80.</td></tr><tr><td><code>0.0 &lt; Value &lt;= 90.0</code></td><td>Specifies the maximum angle, in degrees.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-3d-extraction-context">For controlling a 3D extraction context<a href="#for-controlling-a-3d-extraction-context" class="hash-link" aria-label="Direct link to For controlling a 3D extraction context" title="Direct link to For controlling a 3D extraction context" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control the 3D extraction context specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a> parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_CONTEXT</code></a>.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_color_component_type"><code>M_COLOR_COMPONENT_TYPE</code><a href="#m_color_component_type" class="hash-link" aria-label="Direct link to m_color_component_type" title="Direct link to m_color_component_type" translate="no">​</a></h3>
+<p>Sets the component type of the color component to extract.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>M_NULL</code></td><td>Specifies that no color component is extracted.</td></tr><tr><td><code>M_AUTO</code></td><td>Specifies to determine the component type at initialization.</td></tr><tr><td><code>M_COMPONENT_INTENSITY</code></td><td>Specifies to extract an intensity color component.</td></tr><tr><td><code>M_COMPONENT_REFLECTANCE</code></td><td>Specifies to extract a reflectance color component.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_color_data_type"><code>M_COLOR_DATA_TYPE</code><a href="#m_color_data_type" class="hash-link" aria-label="Direct link to m_color_data_type" title="Direct link to m_color_data_type" translate="no">​</a></h3>
+<p>Sets the data type of the color component to extract.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>M_AUTO</code></td><td>Specifies to determine the data type at initialization.</td></tr><tr><td><code>M_UNSIGNED + 8</code></td><td>Specifies an 8-bit unsigned color data type.</td></tr><tr><td><code>M_UNSIGNED + 16</code></td><td>Specifies a 16-bit unsigned color data type.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_extract_mesh"><code>M_EXTRACT_MESH</code><a href="#m_extract_mesh" class="hash-link" aria-label="Direct link to m_extract_mesh" title="Direct link to m_extract_mesh" translate="no">​</a></h3>
+<p>Sets whether to extract the mesh component.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>M_DISABLE</code></td><td>Specifies not to extract the mesh component.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to extract the mesh component.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_extract_normals"><code>M_EXTRACT_NORMALS</code><a href="#m_extract_normals" class="hash-link" aria-label="Direct link to m_extract_normals" title="Direct link to m_extract_normals" translate="no">​</a></h3>
+<p>Sets whether to extract the normals component. The extracted normals always point towards the camera.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>M_DISABLE</code></td><td>Specifies not to extract the normals component.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to extract the normals component.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_extract_weights"><code>M_EXTRACT_WEIGHTS</code><a href="#m_extract_weights" class="hash-link" aria-label="Direct link to m_extract_weights" title="Direct link to m_extract_weights" translate="no">​</a></h3>
+<p>Sets whether to extract the per-voxel weight values into a weights component (32-bit floating-point).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td></td></tr><tr><td><code>M_DISABLE</code></td><td>Specifies not to extract the weights component.</td></tr><tr><td><code>M_ENABLE</code></td><td>Specifies to extract the weights component.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_weight_min"><code>M_WEIGHT_MIN</code><a href="#m_weight_min" class="hash-link" aria-label="Direct link to m_weight_min" title="Direct link to m_weight_min" translate="no">​</a></h3>
+<p>Sets the minimum weight, inside a voxel of the integration space, that is required for a point to be extracted.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 0.</td></tr><tr><td><code>Value &gt;= 0.0</code></td><td>Specifies the minimum weight.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-3d-integration-result-buffer">For controlling a 3D integration result buffer<a href="#for-controlling-a-3d-integration-result-buffer" class="hash-link" aria-label="Direct link to For controlling a 3D integration result buffer" title="Direct link to For controlling a 3D integration result buffer" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ControlValue</code></a> parameter settings are used to control the 3D integration result buffer specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>ContextOrResult3dregId</code></a> parameter. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>Index</code></a> must be set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_GENERAL</code></a>.  The 3D integration result buffer can also be reset to a non-initialized state using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControl"><code>M_RESET</code></a> (described above), which is equivalent to calling <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregIntegrate"><code>M3dregIntegrate</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregIntegrate"><code>M_RESET</code></a>.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_clear"><code>M_CLEAR</code><a href="#m_clear" class="hash-link" aria-label="Direct link to m_clear" title="Direct link to m_clear" translate="no">​</a></h3>
+<p>Clears all integrations from the 3D integration result buffer, but does not return it to an uninitialized state. This is equivalent to calling <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregIntegrate"><code>M3dregIntegrate</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregIntegrate"><code>M_CLEAR</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.</td></tr></tbody></table></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregCalculate"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">M3dregCalculate</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/M3dregControlDraw"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">M3dregControlDraw</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#syntax" class="table-of-contents__link toc-highlight">Syntax</a></li><li><a href="#description" class="table-of-contents__link toc-highlight">Description</a></li><li><a href="#parameters" class="table-of-contents__link toc-highlight">Parameters</a><ul><li><a href="#contextorresult3dregid-out-ail_id" class="table-of-contents__link toc-highlight"><code>ContextOrResult3dregId</code> <em>(out, AIL_ID)</em></a></li><li><a href="#index-in-ail_int64" class="table-of-contents__link toc-highlight"><code>Index</code> <em>(in, AIL_INT64)</em></a></li><li><a href="#controltype-in-ail_int64" class="table-of-contents__link toc-highlight"><code>ControlType</code> <em>(in, AIL_INT64)</em></a></li><li><a href="#controlvalue-in-ail_double" class="table-of-contents__link toc-highlight"><code>ControlValue</code> <em>(in, AIL_DOUBLE)</em></a></li></ul></li><li><a href="#parameter-associations" class="table-of-contents__link toc-highlight">Parameter Associations</a><ul><li><a href="#for-controlling-a-pairwise-3d-registration-context" class="table-of-contents__link toc-highlight">For controlling a pairwise 3D registration context</a></li><li><a href="#m_error_minimization_metric" class="table-of-contents__link toc-highlight"><code>M_ERROR_MINIMIZATION_METRIC</code></a></li><li><a href="#m_max_iterations" class="table-of-contents__link toc-highlight"><code>M_MAX_ITERATIONS</code></a></li><li><a href="#m_number_of_registration_elements" class="table-of-contents__link toc-highlight"><code>M_NUMBER_OF_REGISTRATION_ELEMENTS</code></a></li><li><a href="#m_pairs_creation_from_target" class="table-of-contents__link toc-highlight"><code>M_PAIRS_CREATION_FROM_TARGET</code></a></li><li><a href="#m_pairs_creation_max_point_distance" class="table-of-contents__link toc-highlight"><code>M_PAIRS_CREATION_MAX_POINT_DISTANCE</code></a></li><li><a href="#m_pairs_creation_per_reference_point_mode" class="table-of-contents__link toc-highlight"><code>M_PAIRS_CREATION_PER_REFERENCE_POINT_MODE</code></a></li><li><a href="#m_pairs_limit_per_target_point_mode" class="table-of-contents__link toc-highlight"><code>M_PAIRS_LIMIT_PER_TARGET_POINT_MODE</code></a></li><li><a href="#m_preregistration_mode" class="table-of-contents__link toc-highlight"><code>M_PREREGISTRATION_MODE</code></a></li><li><a href="#m_rms_error_relative_threshold" class="table-of-contents__link toc-highlight"><code>M_RMS_ERROR_RELATIVE_THRESHOLD</code></a></li><li><a href="#m_rms_error_threshold" class="table-of-contents__link toc-highlight"><code>M_RMS_ERROR_THRESHOLD</code></a></li><li><a href="#m_save_pairs_info" class="table-of-contents__link toc-highlight"><code>M_SAVE_PAIRS_INFO</code></a></li><li><a href="#m_subsample" class="table-of-contents__link toc-highlight"><code>M_SUBSAMPLE</code></a></li><li><a href="#m_timeout" class="table-of-contents__link toc-highlight"><code>M_TIMEOUT</code></a></li><li><a href="#for-controlling-the-registration-elements-of-a-pairwise-3d-registration-context" class="table-of-contents__link toc-highlight">For controlling the registration elements of a pairwise 3D registration context</a></li><li><a href="#m_overlap" class="table-of-contents__link toc-highlight"><code>M_OVERLAP</code></a></li><li><a href="#m_pairs_rejection_factor" class="table-of-contents__link toc-highlight"><code>M_PAIRS_REJECTION_FACTOR</code></a></li><li><a href="#m_pairs_rejection_mode" class="table-of-contents__link toc-highlight"><code>M_PAIRS_REJECTION_MODE</code></a></li><li><a href="#m_subsample_reference" class="table-of-contents__link toc-highlight"><code>M_SUBSAMPLE_REFERENCE</code></a></li><li><a href="#m_subsample_target" class="table-of-contents__link toc-highlight"><code>M_SUBSAMPLE_TARGET</code></a></li><li><a href="#for-controlling-the-registration-elements-of-a-pairwise-3d-registration-result-buffer" class="table-of-contents__link toc-highlight">For controlling the registration elements of a pairwise 3D registration result buffer</a></li><li><a href="#m_iteration_index" class="table-of-contents__link toc-highlight"><code>M_ITERATION_INDEX</code></a></li><li><a href="#m_pairs_rank" class="table-of-contents__link toc-highlight"><code>M_PAIRS_RANK</code></a></li><li><a href="#for-controlling-a-pairwise-3d-registration-result-buffer" class="table-of-contents__link toc-highlight">For controlling a pairwise 3D registration result buffer</a></li><li><a href="#m_merge_location" class="table-of-contents__link toc-highlight"><code>M_MERGE_LOCATION</code></a></li><li><a href="#m_reset" class="table-of-contents__link toc-highlight"><code>M_RESET</code></a></li><li><a href="#m_stop_calculate" class="table-of-contents__link toc-highlight"><code>M_STOP_CALCULATE</code></a></li><li><a href="#for-controlling-a-3d-integration-context" class="table-of-contents__link toc-highlight">For controlling a 3D integration context</a></li><li><a href="#m_color_size_band" class="table-of-contents__link toc-highlight"><code>M_COLOR_SIZE_BAND</code></a></li><li><a href="#m_coordinate_system" class="table-of-contents__link toc-highlight"><code>M_COORDINATE_SYSTEM</code></a></li><li><a href="#m_truncation_voxel_size_factor" class="table-of-contents__link toc-highlight"><code>M_TRUNCATION_VOXEL_SIZE_FACTOR</code></a></li><li><a href="#m_voxel_size" class="table-of-contents__link toc-highlight"><code>M_VOXEL_SIZE</code></a></li><li><a href="#for-controlling-a-specific-camera-in-a-3d-integration-context" class="table-of-contents__link toc-highlight">For controlling a specific camera in a 3D integration context</a></li><li><a href="#m_depth_max" class="table-of-contents__link toc-highlight"><code>M_DEPTH_MAX</code></a></li><li><a href="#m_interpolation_surface_angle_max" class="table-of-contents__link toc-highlight"><code>M_INTERPOLATION_SURFACE_ANGLE_MAX</code></a></li><li><a href="#for-controlling-a-3d-extraction-context" class="table-of-contents__link toc-highlight">For controlling a 3D extraction context</a></li><li><a href="#m_color_component_type" class="table-of-contents__link toc-highlight"><code>M_COLOR_COMPONENT_TYPE</code></a></li><li><a href="#m_color_data_type" class="table-of-contents__link toc-highlight"><code>M_COLOR_DATA_TYPE</code></a></li><li><a href="#m_extract_mesh" class="table-of-contents__link toc-highlight"><code>M_EXTRACT_MESH</code></a></li><li><a href="#m_extract_normals" class="table-of-contents__link toc-highlight"><code>M_EXTRACT_NORMALS</code></a></li><li><a href="#m_extract_weights" class="table-of-contents__link toc-highlight"><code>M_EXTRACT_WEIGHTS</code></a></li><li><a href="#m_weight_min" class="table-of-contents__link toc-highlight"><code>M_WEIGHT_MIN</code></a></li><li><a href="#for-controlling-a-3d-integration-result-buffer" class="table-of-contents__link toc-highlight">For controlling a 3D integration result buffer</a></li><li><a href="#m_clear" class="table-of-contents__link toc-highlight"><code>M_CLEAR</code></a></li></ul></li></ul></div></div></div></div></main></div></div></div><div class="footerBar_TWO7"><span>Copyright © <!-- -->2026<!-- --> Zebra Technologies.</span><span>Content built from branch: <code>release_1200</code></span><span>Built at: <code>2026-11-18 10:59</code></span></div></div>
+</body>
+</html>

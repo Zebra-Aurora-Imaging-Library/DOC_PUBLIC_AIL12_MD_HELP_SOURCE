@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Reference/ocr/MocrAllocFont" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">MocrAllocFont | Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="MocrAllocFont | Documentation"><meta data-rh="true" name="description" content="| Board | Supported |"><meta data-rh="true" property="og:description" content="| Board | Supported |"><link data-rh="true" rel="icon" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont" hreflang="en"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ocr","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"},{"@type":"ListItem","position":2,"name":"MocrAllocFont","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"}]}</script><link rel="stylesheet" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/css/styles.25ba2b73.css">
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/runtime~main.be728705.js" defer="defer"></script>
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/main.bbf95216.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><div class="navbar__logo"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Documentation</b></a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/toc">User Guide</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc">Reference</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/BoardSpecificNotes/toc">Board-Specific Notes</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Examples/toc">Examples</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" aria-label="Search" class="navbar__search-button" style="display:flex;align-items:center;gap:0.4rem;padding:0.3rem 0.75rem;border:1px solid var(--ifm-toc-border-color);border-radius:999px;background:transparent;color:var(--ifm-font-color-secondary);font-size:0.8125rem;cursor:pointer;transition:border-color 0.15s, color 0.15s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>Search<kbd style="margin-left:0.25rem;padding:0.1rem 0.35rem;font-size:0.7rem;border:1px solid var(--ifm-toc-border-color);border-radius:4px;opacity:0.6;font-family:inherit">⌘K</kbd></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc"><span title="Table of Contents" class="linkLabel_WmDU">Table of Contents</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dblob/"><span title="3dblob" class="categoryLinkLabel_W154">3dblob</span></a><button aria-label="Expand sidebar category &#x27;3dblob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3ddisp/"><span title="3ddisp" class="categoryLinkLabel_W154">3ddisp</span></a><button aria-label="Expand sidebar category &#x27;3ddisp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgeo/"><span title="3dgeo" class="categoryLinkLabel_W154">3dgeo</span></a><button aria-label="Expand sidebar category &#x27;3dgeo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgra/"><span title="3dgra" class="categoryLinkLabel_W154">3dgra</span></a><button aria-label="Expand sidebar category &#x27;3dgra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/"><span title="3dim" class="categoryLinkLabel_W154">3dim</span></a><button aria-label="Expand sidebar category &#x27;3dim&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmap/"><span title="3dmap" class="categoryLinkLabel_W154">3dmap</span></a><button aria-label="Expand sidebar category &#x27;3dmap&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmeas/"><span title="3dmeas" class="categoryLinkLabel_W154">3dmeas</span></a><button aria-label="Expand sidebar category &#x27;3dmeas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmet/"><span title="3dmet" class="categoryLinkLabel_W154">3dmet</span></a><button aria-label="Expand sidebar category &#x27;3dmet&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmod/"><span title="3dmod" class="categoryLinkLabel_W154">3dmod</span></a><button aria-label="Expand sidebar category &#x27;3dmod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/"><span title="3dreg" class="categoryLinkLabel_W154">3dreg</span></a><button aria-label="Expand sidebar category &#x27;3dreg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/agm/"><span title="agm" class="categoryLinkLabel_W154">agm</span></a><button aria-label="Expand sidebar category &#x27;agm&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/"><span title="app" class="categoryLinkLabel_W154">app</span></a><button aria-label="Expand sidebar category &#x27;app&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/bead/"><span title="bead" class="categoryLinkLabel_W154">bead</span></a><button aria-label="Expand sidebar category &#x27;bead&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/blob/"><span title="blob" class="categoryLinkLabel_W154">blob</span></a><button aria-label="Expand sidebar category &#x27;blob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/"><span title="buf" class="categoryLinkLabel_W154">buf</span></a><button aria-label="Expand sidebar category &#x27;buf&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/cal/"><span title="cal" class="categoryLinkLabel_W154">cal</span></a><button aria-label="Expand sidebar category &#x27;cal&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/class/"><span title="class" class="categoryLinkLabel_W154">class</span></a><button aria-label="Expand sidebar category &#x27;class&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/code/"><span title="code" class="categoryLinkLabel_W154">code</span></a><button aria-label="Expand sidebar category &#x27;code&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/col/"><span title="col" class="categoryLinkLabel_W154">col</span></a><button aria-label="Expand sidebar category &#x27;col&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/com/"><span title="com" class="categoryLinkLabel_W154">com</span></a><button aria-label="Expand sidebar category &#x27;com&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dig/"><span title="dig" class="categoryLinkLabel_W154">dig</span></a><button aria-label="Expand sidebar category &#x27;dig&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/"><span title="disp" class="categoryLinkLabel_W154">disp</span></a><button aria-label="Expand sidebar category &#x27;disp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/"><span title="dlocr" class="categoryLinkLabel_W154">dlocr</span></a><button aria-label="Expand sidebar category &#x27;dlocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dmr/"><span title="dmr" class="categoryLinkLabel_W154">dmr</span></a><button aria-label="Expand sidebar category &#x27;dmr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/edge/"><span title="edge" class="categoryLinkLabel_W154">edge</span></a><button aria-label="Expand sidebar category &#x27;edge&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/fpga/"><span title="fpga" class="categoryLinkLabel_W154">fpga</span></a><button aria-label="Expand sidebar category &#x27;fpga&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/func/"><span title="func" class="categoryLinkLabel_W154">func</span></a><button aria-label="Expand sidebar category &#x27;func&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gen/"><span title="gen" class="categoryLinkLabel_W154">gen</span></a><button aria-label="Expand sidebar category &#x27;gen&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gra/"><span title="gra" class="categoryLinkLabel_W154">gra</span></a><button aria-label="Expand sidebar category &#x27;gra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/"><span title="im" class="categoryLinkLabel_W154">im</span></a><button aria-label="Expand sidebar category &#x27;im&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/meas/"><span title="meas" class="categoryLinkLabel_W154">meas</span></a><button aria-label="Expand sidebar category &#x27;meas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/met/"><span title="met" class="categoryLinkLabel_W154">met</span></a><button aria-label="Expand sidebar category &#x27;met&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/mod/"><span title="mod" class="categoryLinkLabel_W154">mod</span></a><button aria-label="Expand sidebar category &#x27;mod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/"><span title="obj" class="categoryLinkLabel_W154">obj</span></a><button aria-label="Expand sidebar category &#x27;obj&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"><span title="ocr" class="categoryLinkLabel_W154">ocr</span></a><button aria-label="Collapse sidebar category &#x27;ocr&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><span title="MocrAllocFont" class="linkLabel_WmDU">MocrAllocFont</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocResult"><span title="MocrAllocResult" class="linkLabel_WmDU">MocrAllocResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrCalibrateFont"><span title="MocrCalibrateFont" class="linkLabel_WmDU">MocrCalibrateFont</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrControl"><span title="MocrControl" class="linkLabel_WmDU">MocrControl</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrCopyFont"><span title="MocrCopyFont" class="linkLabel_WmDU">MocrCopyFont</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrDraw"><span title="MocrDraw" class="linkLabel_WmDU">MocrDraw</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrFree"><span title="MocrFree" class="linkLabel_WmDU">MocrFree</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrGetResult"><span title="MocrGetResult" class="linkLabel_WmDU">MocrGetResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrHookFunction"><span title="MocrHookFunction" class="linkLabel_WmDU">MocrHookFunction</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrImportFont"><span title="MocrImportFont" class="linkLabel_WmDU">MocrImportFont</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrInquire"><span title="MocrInquire" class="linkLabel_WmDU">MocrInquire</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrModifyFont"><span title="MocrModifyFont" class="linkLabel_WmDU">MocrModifyFont</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrPreprocess"><span title="MocrPreprocess" class="linkLabel_WmDU">MocrPreprocess</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrReadString"><span title="MocrReadString" class="linkLabel_WmDU">MocrReadString</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrRestoreFont"><span title="MocrRestoreFont" class="linkLabel_WmDU">MocrRestoreFont</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrSaveFont"><span title="MocrSaveFont" class="linkLabel_WmDU">MocrSaveFont</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrSetConstraint"><span title="MocrSetConstraint" class="linkLabel_WmDU">MocrSetConstraint</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrStream"><span title="MocrStream" class="linkLabel_WmDU">MocrStream</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrVerifyString"><span title="MocrVerifyString" class="linkLabel_WmDU">MocrVerifyString</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/pat/"><span title="pat" class="categoryLinkLabel_W154">pat</span></a><button aria-label="Expand sidebar category &#x27;pat&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/reg/"><span title="reg" class="categoryLinkLabel_W154">reg</span></a><button aria-label="Expand sidebar category &#x27;reg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/seq/"><span title="seq" class="categoryLinkLabel_W154">seq</span></a><button aria-label="Expand sidebar category &#x27;seq&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/str/"><span title="str" class="categoryLinkLabel_W154">str</span></a><button aria-label="Expand sidebar category &#x27;str&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"><span title="sys" class="categoryLinkLabel_W154">sys</span></a><button aria-label="Expand sidebar category &#x27;sys&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sysIo/"><span title="sysIo" class="categoryLinkLabel_W154">sysIo</span></a><button aria-label="Expand sidebar category &#x27;sysIo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/thr/"><span title="thr" class="categoryLinkLabel_W154">thr</span></a><button aria-label="Expand sidebar category &#x27;thr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"><span>ocr</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">MocrAllocFont</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>MocrAllocFont</h1></header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Board</th><th>Supported</th></tr></thead><tbody><tr><td>Clarity UHD</td><td>Yes</td></tr><tr><td>Concord PoE</td><td>No</td></tr><tr><td>GenTL</td><td>Yes</td></tr><tr><td>GevIQ</td><td>Yes</td></tr><tr><td>GigE Vision</td><td>Yes</td></tr><tr><td>Host System</td><td>Yes</td></tr><tr><td>Indio</td><td>No</td></tr><tr><td>Octo</td><td>Yes</td></tr><tr><td>Radient eV-CL</td><td>Yes</td></tr><tr><td>Rapixo CL</td><td>Yes</td></tr><tr><td>Rapixo CoF</td><td>Yes</td></tr><tr><td>Rapixo CXP</td><td>Yes</td></tr><tr><td>USB3 Vision</td><td>Yes</td></tr><tr><td>V4L2</td><td>Yes</td></tr></tbody></table>
+<blockquote>
+<p>Allocate an OCR font context.</p>
+</blockquote>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="syntax">Syntax<a href="#syntax" class="hash-link" aria-label="Direct link to Syntax" title="Direct link to Syntax" translate="no">​</a></h2>
+<div class="language-c codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-c codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">AIL_ID </span><span class="token function" style="color:#d73a49">MocrAllocFont</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_ID    SysId</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">               </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT64 FontType</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">            </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharNumber</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">          </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharCellSizeX</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">       </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharCellSizeY</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">       </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharOffsetX</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">         </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharOffsetY</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">         </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharSizeX</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">           </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharSizeY</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">           </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   CharThickness</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">       </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT   StringLength</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">        </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT64 InitFlag</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">            </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_ID </span><span class="token operator" style="color:#393A34">*</span><span class="token plain">  FontContextOcrIdPtr  </span><span class="token comment" style="color:#999988;font-style:italic">//out</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token punctuation" style="color:#393A34">)</span><br></span></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="description">Description<a href="#description" class="hash-link" aria-label="Direct link to Description" title="Direct link to Description" translate="no">​</a></h2>
+<p>This function allocates an OCR font context on the specified system. An OCR font context contains the OCR font, target image information, and processing controls.</p>
+<p>If the OCR font context already exists as an OCR font file that matches your constraints and character sizes, such as <em>SEMI_M12-92.mfo</em> (SEMI M12-92) or <em>SEMI_M13-88.mfo</em> (SEMI M13-88), restore it using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrRestoreFont"><code>MocrRestoreFont</code></a>. If you need a modified version of a SEMI font (changing its character size, offset, thickness, or the number of characters in the OCR font context) or need a user-defined font, you should allocate a new OCR font context. Note that using either <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_SEMI_M12_92</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_SEMI_M13_88</code></a> automatically sets the OCR font context type to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_CONSTRAINED</code></a>.</p>
+<p>A newly allocated OCR font context must have its grayscale character representations initialized using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrImportFont"><code>MocrImportFont</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrCopyFont"><code>MocrCopyFont</code></a>. Each part of the OCR font context can be changed using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrControl"><code>MocrControl</code></a> and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrModifyFont"><code>MocrModifyFont</code></a>. Constraints are set using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrSetConstraint"><code>MocrSetConstraint</code></a>.</p>
+<p>When allocating an OCR font context, you must specify an OCR font context type. This can be modified later using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrControl"><code>MocrControl</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrControl"><code>M_CONTEXT_CONVERT</code></a>. If your target image has a visible threshold difference between the target characters and the background, uniform illumination, and unknown spacing between characters, and unknown string lengths, and if your font is proportional, start by allocating an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_GENERAL</code></a> OCR font context. If your target image contains noisy, scratched, or low contrast characters, or if the illumination is not uniform, or if your font includes broken characters start by allocating an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_CONSTRAINED</code></a> OCR font context.</p>
+<p>You must calibrate the OCR font context when the cell, offset, size, or thickness of the characters in your target image differs from the OCR font. Font calibration can be either automatic (using<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrCalibrateFont"><code>MocrCalibrateFont</code></a>) or manual (using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrControl"><code>MocrControl</code></a>). Note, to use<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrCalibrateFont"><code>MocrCalibrateFont</code></a>, you must use an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_CONSTRAINED</code></a> OCR font context.</p>
+<p>If you change any controls or constraints, use <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrPreprocess"><code>MocrPreprocess</code></a> to speed up any following read or verify operation.</p>
+<p>If you intend to reuse a font that you modified, save it using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrSaveFont"><code>MocrSaveFont</code></a>, and restore it using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrRestoreFont"><code>MocrRestoreFont</code></a> when you need it.</p>
+<p>When the OCR font context is no longer required, release it using<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrFree"><code>MocrFree</code></a>unless <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_UNIQUE_ID</code></a> was specified during allocation; if <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_UNIQUE_ID</code></a> was specified, the smart identifier manages the OCR font context&#x27;s lifetime and you must not manually free it.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters">Parameters<a href="#parameters" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="sysid-in-ail_id"><code>SysId</code> <em>(in, AIL_ID)</em><a href="#sysid-in-ail_id" class="hash-link" aria-label="Direct link to sysid-in-ail_id" title="Direct link to sysid-in-ail_id" translate="no">​</a></h3>
+<p>Specifies the system on which to allocate the OCR font context. This parameter should be set to one of the following values:</p>
+<p><em>For specifying the system identifier</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT_HOST</code></td><td>Specifies the default Host system of the current Aurora Imaging Library application.</td></tr><tr><td><code>System identifier</code></td><td>Specifies a valid system identifier, previously allocated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>MsysAlloc</code></a>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="fonttype-in-ail_int64"><code>FontType</code> <em>(in, AIL_INT64)</em><a href="#fonttype-in-ail_int64" class="hash-link" aria-label="Direct link to fonttype-in-ail_int64" title="Direct link to fonttype-in-ail_int64" translate="no">​</a></h3>
+<p>Specifies the OCR font context type and the type of its font. This parameter should be set to one of the following values:</p>
+<p><em>For specifying the context type and the type of its font</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_USER_DEFINED</code></td></tr><tr><td><code>M_SEMI_M12_92</code></td><td>Specifies a font respecting the SEMI M12-92 standard as the type of font. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>StringLength</code></a> must be set to 12, the constraints (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrSetConstraint"><code>MocrSetConstraint</code></a>) for the target image are preset, and a checksum calculation is activated.</td></tr><tr><td><code>M_SEMI_M13_88</code></td><td>Specifies a font respecting the SEMI M13-88 standard as the type of font. <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>StringLength</code></a> must be set to 18, the constraints (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrSetConstraint"><code>MocrSetConstraint</code></a>) for the target image are preset, and a checksum calculation is activated.</td></tr><tr><td><code>M_USER_DEFINED</code> <em>(default)</em></td><td>Specifies a general, user-defined type of font. No maximum string length is set, the scale is set to 1.0, and the character spacing is the same as <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>CharCellSizeX</code></a>. No checksum is automatically associated with this OCR font context.</td></tr></tbody></table>
+<p><em>For</em></p>
+<blockquote>
+<p><strong>Usage:</strong> You must add one of the following values to the above-mentioned value to set the OCR font context type.</p>
+</blockquote>
+<p>For more information about which context type to use, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C13_Optical_character_recognition/S04_Guidelines_for_choosing_context_types">Guidelines for choosing context types</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_CONSTRAINED</code> <em>(default)</em></td><td>Specifies an OCR font context that works well with degraded target images and requires more information about the target string, but provides a more robust search. Note that using either <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_SEMI_M12_92</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_SEMI_M13_88</code></a> automatically sets the OCR font context type to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_CONSTRAINED</code></a>.</td></tr><tr><td><code>M_GENERAL</code></td><td>Specifies an OCR font context that works well with clean target images. It requires less information about the target string, but provides a less robust search.<br>If you are using clean target images but they are complex, have lighting variations, or require better binarization, you might consider trying the Aurora Imaging Library String Reader module, which is more suitable for these cases. Note that under the correct conditions, OCR is typically faster.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charnumber-in-ail_int"><code>CharNumber</code> <em>(in, AIL_INT)</em><a href="#charnumber-in-ail_int" class="hash-link" aria-label="Direct link to charnumber-in-ail_int" title="Direct link to charnumber-in-ail_int" translate="no">​</a></h3>
+<p>Specifies how many characters can be stored in the OCR font context.</p>
+<p><em>For specifying the number of characters to store</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>0 &lt; Value &lt;= 256</code></td><td>Specifies the maximum amount of characters that can be stored. At most 256 characters can be stored.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charcellsizex-in-ail_int"><code>CharCellSizeX</code> <em>(in, AIL_INT)</em><a href="#charcellsizex-in-ail_int" class="hash-link" aria-label="Direct link to charcellsizex-in-ail_int" title="Direct link to charcellsizex-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the width of the characters in the OCR font context, in pixels.</p>
+<p><em>For specifying the width of the characters in the context</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>6 &lt;= Value &lt;= 256</code></td><td>Specifies the width, in pixels.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charcellsizey-in-ail_int"><code>CharCellSizeY</code> <em>(in, AIL_INT)</em><a href="#charcellsizey-in-ail_int" class="hash-link" aria-label="Direct link to charcellsizey-in-ail_int" title="Direct link to charcellsizey-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the height of the characters in the OCR font context, in pixels.</p>
+<p><em>For specifying the height of the characters in the context</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>6 &lt;= Value &lt;= 256</code></td><td>Specifies the height, in pixels.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charoffsetx-in-ail_int"><code>CharOffsetX</code> <em>(in, AIL_INT)</em><a href="#charoffsetx-in-ail_int" class="hash-link" aria-label="Direct link to charoffsetx-in-ail_int" title="Direct link to charoffsetx-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the distance between the edge of each character and their surrounding cell, along the X-axis, in pixels.</p>
+<p><em>For specifying the X-character offset</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>1 &lt;= Value &lt;= 250</code></td><td>Specifies the horizontal distance, in pixels.<br>Typically, this is set to the same value as the character thickness.<br>&gt; <strong>Note:</strong> Note that the minimum distance is 1 pixel.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charoffsety-in-ail_int"><code>CharOffsetY</code> <em>(in, AIL_INT)</em><a href="#charoffsety-in-ail_int" class="hash-link" aria-label="Direct link to charoffsety-in-ail_int" title="Direct link to charoffsety-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the distance between the edge of each character and their surrounding cell, along the Y-axis, in pixels.</p>
+<p><em>For specifying the Y-character offset</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>1 &lt;= Value &lt;= 250</code></td><td>Specifies the vertical distance, in pixels.<br>&gt; <strong>Note:</strong> Note that the minimum distance is 1 pixel.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charsizex-in-ail_int"><code>CharSizeX</code> <em>(in, AIL_INT)</em><a href="#charsizex-in-ail_int" class="hash-link" aria-label="Direct link to charsizex-in-ail_int" title="Direct link to charsizex-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the width of the widest character in the font without its surrounding cell, in pixels.</p>
+<p><em>For specifying the width of the widest character in the font without its surrounding cell</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>6 &lt;= Value &lt;= 256</code></td><td>Specifies the width, in pixels. This should be equal to: <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>CharCellSizeX</code></a> <code>- (</code> <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>CharOffsetX</code></a> <code>*2)</code>.<br>&gt; <strong>Note:</strong> Note that, to be able to search for a string over a range of angles, the font context&#x27;s character size must be greater than 16x16.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charsizey-in-ail_int"><code>CharSizeY</code> <em>(in, AIL_INT)</em><a href="#charsizey-in-ail_int" class="hash-link" aria-label="Direct link to charsizey-in-ail_int" title="Direct link to charsizey-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the height of the tallest character in the font without its surrounding cell, in pixels.</p>
+<p><em>For specifying the height of the tallest character in the font without its surrounding cell</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>6 &lt;= Value &lt;= 256</code></td><td>Specifies the height, in pixels. This should be equal to: <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>CharCellSizeY</code></a> <code>- (</code> <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>CharOffsetY</code></a> <code>*2)</code>.<br>&gt; <strong>Note:</strong> Note that, to be able to search for a string over a range of angles, the font context&#x27;s character size must be greater than 16x16.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charthickness-in-ail_int"><code>CharThickness</code> <em>(in, AIL_INT)</em><a href="#charthickness-in-ail_int" class="hash-link" aria-label="Direct link to charthickness-in-ail_int" title="Direct link to charthickness-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the maximum thickness (stroke width) of the characters in the OCR font context.</p>
+<p><em>For specifying the character thickness</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>Value &gt;= 1</code></td><td>Specifies the maximum thickness (stroke width) of the characters in the OCR font context, in pixels.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="stringlength-in-ail_int"><code>StringLength</code> <em>(in, AIL_INT)</em><a href="#stringlength-in-ail_int" class="hash-link" aria-label="Direct link to stringlength-in-ail_int" title="Direct link to stringlength-in-ail_int" translate="no">​</a></h3>
+<p>Specifies the maximum length of the string that can be read or verified using the OCR font context.</p>
+<p><em>For specifying the string length</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>0 &lt;= Value &lt;= 100</code></td><td>Specifies the maximum length of the string that can be read or verified, in characters.<br>&gt; <strong>Note:</strong> Note that if <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_SEMI_M12_92</code></a> is used, the string length must be 12. If <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_SEMI_M13_88</code></a> is used, the string length must be 18. The maximum string length is 100 characters.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="initflag-in-ail_int64"><code>InitFlag</code> <em>(in, AIL_INT64)</em><a href="#initflag-in-ail_int64" class="hash-link" aria-label="Direct link to initflag-in-ail_int64" title="Direct link to initflag-in-ail_int64" translate="no">​</a></h3>
+<p>Specifies whether the characters are brighter than the background. This parameter should be set to one of the following values:</p>
+<p><em>For specifying the character brightness</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_FOREGROUND_BLACK</code></td><td>Specifies that the characters to read or verify are darker than the background.</td></tr><tr><td><code>M_FOREGROUND_WHITE</code></td><td>Specifies that the characters to read or verify are brighter than the background.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="fontcontextocridptr-out-ail_id"><code>FontContextOcrIdPtr</code> *(out, <em>AIL_ID)</em><a href="#fontcontextocridptr-out-ail_id" class="hash-link" aria-label="Direct link to fontcontextocridptr-out-ail_id" title="Direct link to fontcontextocridptr-out-ail_id" translate="no">​</a></h3>
+<p>Specifies the address of the variable in which to write the OCR font context identifier or specifies the data type that the function should use to return the OCR font context identifier.</p>
+<p><em>For retrieving the identifier or specifying how to return it</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_NULL</code></td><td>Specifies that you will use this function&#x27;s return value to obtain the identifier of the allocated OCR font context; in this case, a standard Aurora Imaging Library identifier of type <em>AIL_ID</em> is returned.</td></tr><tr><td><code>M_UNIQUE_ID</code></td><td>Specifies that you will use this function&#x27;s return value to obtain the identifier of the allocated OCR font context; in this case, an Aurora Imaging Library smart identifier of type _AIL_UNIQUE_OCR_ID_is returned instead of a standard Aurora Imaging Library identifier.This setting is only available when using C++11 (or later).An Aurora Imaging Library smart identifier manages the lifespan of the Aurora Imaging Library object it owns (similar to a <em>std::unique_ptr</em>). Note, you can use an Aurora Imaging Library smart identifier as though it were a standard Aurora Imaging Library identifier, except that you cannot use it to manually free the OCR font context (it is freed automatically). For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C02_Building_an_application/S16_Custom_data_types_extensions_and_portability_functions">Aurora Imaging Library smart identifiers</a>.</td></tr><tr><td><code>Address in which to write the OCR font context identifier</code></td><td>Specifies the address of an <em>AIL_ID</em> in which to write the identifier of the allocated OCR font context.<br>If allocation fails, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_NULL</code></a> is written as the identifier.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="return-value">Return Value<a href="#return-value" class="hash-link" aria-label="Direct link to Return Value" title="Direct link to Return Value" translate="no">​</a></h2>
+<p><strong>Type:</strong> <code>AIL_ID</code></p>
+<p>The returned value is the OCR font context identifier either as a standard identifier (<em>AIL_ID</em>) or a smart identifier (<em>AIL_UNIQUE_OCR_ID</em>). If allocation fails, <code>M_NULL</code> is returned (or <em>nullptr</em> if<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocFont"><code>M_UNIQUE_ID</code></a> was specified).</p>
+<p>An example of one character from the font, the letter &#x27;E&#x27;, follows:</p>
+<blockquote>
+<p><strong>Code example:</strong> <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/reference.MocrAllocFont.example">reference.MocrAllocFont.example</a></p>
+</blockquote>
+<p>Would look as follows: <em>[Image: dimen.png]</em></p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">ocr</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/MocrAllocResult"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">MocrAllocResult</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#syntax" class="table-of-contents__link toc-highlight">Syntax</a></li><li><a href="#description" class="table-of-contents__link toc-highlight">Description</a></li><li><a href="#parameters" class="table-of-contents__link toc-highlight">Parameters</a><ul><li><a href="#sysid-in-ail_id" class="table-of-contents__link toc-highlight"><code>SysId</code> <em>(in, AIL_ID)</em></a></li><li><a href="#fonttype-in-ail_int64" class="table-of-contents__link toc-highlight"><code>FontType</code> <em>(in, AIL_INT64)</em></a></li><li><a href="#charnumber-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharNumber</code> <em>(in, AIL_INT)</em></a></li><li><a href="#charcellsizex-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharCellSizeX</code> <em>(in, AIL_INT)</em></a></li><li><a href="#charcellsizey-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharCellSizeY</code> <em>(in, AIL_INT)</em></a></li><li><a href="#charoffsetx-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharOffsetX</code> <em>(in, AIL_INT)</em></a></li><li><a href="#charoffsety-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharOffsetY</code> <em>(in, AIL_INT)</em></a></li><li><a href="#charsizex-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharSizeX</code> <em>(in, AIL_INT)</em></a></li><li><a href="#charsizey-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharSizeY</code> <em>(in, AIL_INT)</em></a></li><li><a href="#charthickness-in-ail_int" class="table-of-contents__link toc-highlight"><code>CharThickness</code> <em>(in, AIL_INT)</em></a></li><li><a href="#stringlength-in-ail_int" class="table-of-contents__link toc-highlight"><code>StringLength</code> <em>(in, AIL_INT)</em></a></li><li><a href="#initflag-in-ail_int64" class="table-of-contents__link toc-highlight"><code>InitFlag</code> <em>(in, AIL_INT64)</em></a></li><li><a href="#fontcontextocridptr-out-ail_id" class="table-of-contents__link toc-highlight"><code>FontContextOcrIdPtr</code> *(out, <em>AIL_ID)</em></a></li></ul></li><li><a href="#return-value" class="table-of-contents__link toc-highlight">Return Value</a></li></ul></div></div></div></div></main></div></div></div><div class="footerBar_TWO7"><span>Copyright © <!-- -->2026<!-- --> Zebra Technologies.</span><span>Content built from branch: <code>release_1200</code></span><span>Built at: <code>2026-11-18 10:59</code></span></div></div>
+</body>
+</html>

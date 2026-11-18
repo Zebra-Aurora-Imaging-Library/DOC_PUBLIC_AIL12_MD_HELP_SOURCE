@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Reference/dlocr/MdlocrControl" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">MdlocrControl | Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="MdlocrControl | Documentation"><meta data-rh="true" name="description" content="| Board | Supported |"><meta data-rh="true" property="og:description" content="| Board | Supported |"><link data-rh="true" rel="icon" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl" hreflang="en"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"dlocr","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/"},{"@type":"ListItem","position":2,"name":"MdlocrControl","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"}]}</script><link rel="stylesheet" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/css/styles.25ba2b73.css">
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/runtime~main.be728705.js" defer="defer"></script>
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/main.bbf95216.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><div class="navbar__logo"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Documentation</b></a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/toc">User Guide</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc">Reference</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/BoardSpecificNotes/toc">Board-Specific Notes</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Examples/toc">Examples</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" aria-label="Search" class="navbar__search-button" style="display:flex;align-items:center;gap:0.4rem;padding:0.3rem 0.75rem;border:1px solid var(--ifm-toc-border-color);border-radius:999px;background:transparent;color:var(--ifm-font-color-secondary);font-size:0.8125rem;cursor:pointer;transition:border-color 0.15s, color 0.15s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>Search<kbd style="margin-left:0.25rem;padding:0.1rem 0.35rem;font-size:0.7rem;border:1px solid var(--ifm-toc-border-color);border-radius:4px;opacity:0.6;font-family:inherit">⌘K</kbd></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc"><span title="Table of Contents" class="linkLabel_WmDU">Table of Contents</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dblob/"><span title="3dblob" class="categoryLinkLabel_W154">3dblob</span></a><button aria-label="Expand sidebar category &#x27;3dblob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3ddisp/"><span title="3ddisp" class="categoryLinkLabel_W154">3ddisp</span></a><button aria-label="Expand sidebar category &#x27;3ddisp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgeo/"><span title="3dgeo" class="categoryLinkLabel_W154">3dgeo</span></a><button aria-label="Expand sidebar category &#x27;3dgeo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgra/"><span title="3dgra" class="categoryLinkLabel_W154">3dgra</span></a><button aria-label="Expand sidebar category &#x27;3dgra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/"><span title="3dim" class="categoryLinkLabel_W154">3dim</span></a><button aria-label="Expand sidebar category &#x27;3dim&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmap/"><span title="3dmap" class="categoryLinkLabel_W154">3dmap</span></a><button aria-label="Expand sidebar category &#x27;3dmap&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmeas/"><span title="3dmeas" class="categoryLinkLabel_W154">3dmeas</span></a><button aria-label="Expand sidebar category &#x27;3dmeas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmet/"><span title="3dmet" class="categoryLinkLabel_W154">3dmet</span></a><button aria-label="Expand sidebar category &#x27;3dmet&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmod/"><span title="3dmod" class="categoryLinkLabel_W154">3dmod</span></a><button aria-label="Expand sidebar category &#x27;3dmod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/"><span title="3dreg" class="categoryLinkLabel_W154">3dreg</span></a><button aria-label="Expand sidebar category &#x27;3dreg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/agm/"><span title="agm" class="categoryLinkLabel_W154">agm</span></a><button aria-label="Expand sidebar category &#x27;agm&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/"><span title="app" class="categoryLinkLabel_W154">app</span></a><button aria-label="Expand sidebar category &#x27;app&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/bead/"><span title="bead" class="categoryLinkLabel_W154">bead</span></a><button aria-label="Expand sidebar category &#x27;bead&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/blob/"><span title="blob" class="categoryLinkLabel_W154">blob</span></a><button aria-label="Expand sidebar category &#x27;blob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/"><span title="buf" class="categoryLinkLabel_W154">buf</span></a><button aria-label="Expand sidebar category &#x27;buf&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/cal/"><span title="cal" class="categoryLinkLabel_W154">cal</span></a><button aria-label="Expand sidebar category &#x27;cal&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/class/"><span title="class" class="categoryLinkLabel_W154">class</span></a><button aria-label="Expand sidebar category &#x27;class&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/code/"><span title="code" class="categoryLinkLabel_W154">code</span></a><button aria-label="Expand sidebar category &#x27;code&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/col/"><span title="col" class="categoryLinkLabel_W154">col</span></a><button aria-label="Expand sidebar category &#x27;col&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/com/"><span title="com" class="categoryLinkLabel_W154">com</span></a><button aria-label="Expand sidebar category &#x27;com&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dig/"><span title="dig" class="categoryLinkLabel_W154">dig</span></a><button aria-label="Expand sidebar category &#x27;dig&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/"><span title="disp" class="categoryLinkLabel_W154">disp</span></a><button aria-label="Expand sidebar category &#x27;disp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/"><span title="dlocr" class="categoryLinkLabel_W154">dlocr</span></a><button aria-label="Collapse sidebar category &#x27;dlocr&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAddImageToDataset"><span title="MdlocrAddImageToDataset" class="linkLabel_WmDU">MdlocrAddImageToDataset</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAlloc"><span title="MdlocrAlloc" class="linkLabel_WmDU">MdlocrAlloc</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAllocDataset"><span title="MdlocrAllocDataset" class="linkLabel_WmDU">MdlocrAllocDataset</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAllocResult"><span title="MdlocrAllocResult" class="linkLabel_WmDU">MdlocrAllocResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><span title="MdlocrControl" class="linkLabel_WmDU">MdlocrControl</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControlConstraint"><span title="MdlocrControlConstraint" class="linkLabel_WmDU">MdlocrControlConstraint</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControlStringModel"><span title="MdlocrControlStringModel" class="linkLabel_WmDU">MdlocrControlStringModel</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrCopy"><span title="MdlocrCopy" class="linkLabel_WmDU">MdlocrCopy</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrDefineModel"><span title="MdlocrDefineModel" class="linkLabel_WmDU">MdlocrDefineModel</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrDefineModelFromResult"><span title="MdlocrDefineModelFromResult" class="linkLabel_WmDU">MdlocrDefineModelFromResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrDeleteLastImageFromDataset"><span title="MdlocrDeleteLastImageFromDataset" class="linkLabel_WmDU">MdlocrDeleteLastImageFromDataset</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrDraw"><span title="MdlocrDraw" class="linkLabel_WmDU">MdlocrDraw</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrExport"><span title="MdlocrExport" class="linkLabel_WmDU">MdlocrExport</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrFinetune"><span title="MdlocrFinetune" class="linkLabel_WmDU">MdlocrFinetune</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrFree"><span title="MdlocrFree" class="linkLabel_WmDU">MdlocrFree</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetHookInfo"><span title="MdlocrGetHookInfo" class="linkLabel_WmDU">MdlocrGetHookInfo</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><span title="MdlocrGetResult" class="linkLabel_WmDU">MdlocrGetResult</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetStringIndex"><span title="MdlocrGetStringIndex" class="linkLabel_WmDU">MdlocrGetStringIndex</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrHookFunction"><span title="MdlocrHookFunction" class="linkLabel_WmDU">MdlocrHookFunction</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrImport"><span title="MdlocrImport" class="linkLabel_WmDU">MdlocrImport</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><span title="MdlocrInquire" class="linkLabel_WmDU">MdlocrInquire</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquireConstraint"><span title="MdlocrInquireConstraint" class="linkLabel_WmDU">MdlocrInquireConstraint</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquireStringModel"><span title="MdlocrInquireStringModel" class="linkLabel_WmDU">MdlocrInquireStringModel</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrPreprocess"><span title="MdlocrPreprocess" class="linkLabel_WmDU">MdlocrPreprocess</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><span title="MdlocrRead" class="linkLabel_WmDU">MdlocrRead</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRestore"><span title="MdlocrRestore" class="linkLabel_WmDU">MdlocrRestore</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrSave"><span title="MdlocrSave" class="linkLabel_WmDU">MdlocrSave</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrStream"><span title="MdlocrStream" class="linkLabel_WmDU">MdlocrStream</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dmr/"><span title="dmr" class="categoryLinkLabel_W154">dmr</span></a><button aria-label="Expand sidebar category &#x27;dmr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/edge/"><span title="edge" class="categoryLinkLabel_W154">edge</span></a><button aria-label="Expand sidebar category &#x27;edge&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/fpga/"><span title="fpga" class="categoryLinkLabel_W154">fpga</span></a><button aria-label="Expand sidebar category &#x27;fpga&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/func/"><span title="func" class="categoryLinkLabel_W154">func</span></a><button aria-label="Expand sidebar category &#x27;func&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gen/"><span title="gen" class="categoryLinkLabel_W154">gen</span></a><button aria-label="Expand sidebar category &#x27;gen&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gra/"><span title="gra" class="categoryLinkLabel_W154">gra</span></a><button aria-label="Expand sidebar category &#x27;gra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/"><span title="im" class="categoryLinkLabel_W154">im</span></a><button aria-label="Expand sidebar category &#x27;im&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/meas/"><span title="meas" class="categoryLinkLabel_W154">meas</span></a><button aria-label="Expand sidebar category &#x27;meas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/met/"><span title="met" class="categoryLinkLabel_W154">met</span></a><button aria-label="Expand sidebar category &#x27;met&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/mod/"><span title="mod" class="categoryLinkLabel_W154">mod</span></a><button aria-label="Expand sidebar category &#x27;mod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/"><span title="obj" class="categoryLinkLabel_W154">obj</span></a><button aria-label="Expand sidebar category &#x27;obj&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"><span title="ocr" class="categoryLinkLabel_W154">ocr</span></a><button aria-label="Expand sidebar category &#x27;ocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/pat/"><span title="pat" class="categoryLinkLabel_W154">pat</span></a><button aria-label="Expand sidebar category &#x27;pat&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/reg/"><span title="reg" class="categoryLinkLabel_W154">reg</span></a><button aria-label="Expand sidebar category &#x27;reg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/seq/"><span title="seq" class="categoryLinkLabel_W154">seq</span></a><button aria-label="Expand sidebar category &#x27;seq&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/str/"><span title="str" class="categoryLinkLabel_W154">str</span></a><button aria-label="Expand sidebar category &#x27;str&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"><span title="sys" class="categoryLinkLabel_W154">sys</span></a><button aria-label="Expand sidebar category &#x27;sys&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sysIo/"><span title="sysIo" class="categoryLinkLabel_W154">sysIo</span></a><button aria-label="Expand sidebar category &#x27;sysIo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/thr/"><span title="thr" class="categoryLinkLabel_W154">thr</span></a><button aria-label="Expand sidebar category &#x27;thr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/"><span>dlocr</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">MdlocrControl</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>MdlocrControl</h1></header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Board</th><th>Supported</th></tr></thead><tbody><tr><td>Clarity UHD</td><td>Yes</td></tr><tr><td>Concord PoE</td><td>No</td></tr><tr><td>GenTL</td><td>Yes</td></tr><tr><td>GevIQ</td><td>Yes</td></tr><tr><td>GigE Vision</td><td>Yes</td></tr><tr><td>Host System</td><td>Yes</td></tr><tr><td>Indio</td><td>No</td></tr><tr><td>Octo</td><td>Yes</td></tr><tr><td>Radient eV-CL</td><td>Yes</td></tr><tr><td>Rapixo CL</td><td>Yes</td></tr><tr><td>Rapixo CoF</td><td>Yes</td></tr><tr><td>Rapixo CXP</td><td>Yes</td></tr><tr><td>USB3 Vision</td><td>Yes</td></tr><tr><td>V4L2</td><td>Yes</td></tr></tbody></table>
+<blockquote>
+<p>Control a Deep Learning OCR context, result buffer, or dataset.</p>
+</blockquote>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="syntax">Syntax<a href="#syntax" class="hash-link" aria-label="Direct link to Syntax" title="Direct link to Syntax" translate="no">​</a></h2>
+<div class="language-c codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-c codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token keyword" style="color:#00009f">void</span><span class="token plain"> </span><span class="token function" style="color:#d73a49">MdlocrControl</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_ID     ContextOrResultDlocrId</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">  </span><span class="token comment" style="color:#999988;font-style:italic">//out</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT64  ControlType</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">             </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_DOUBLE ControlValue             </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token punctuation" style="color:#393A34">)</span><br></span></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="description">Description<a href="#description" class="hash-link" aria-label="Direct link to Description" title="Direct link to Description" translate="no">​</a></h2>
+<p>This function allows you to control a Deep Learning OCR context, a Deep Learning OCR result buffer, or a Deep Learning OCR dataset. To inquire about settings in a context, result buffer, or a dataset, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>MdlocrInquire</code></a>. To get results from a result buffer, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>MdlocrGetResult</code></a>.</p>
+<p>To control the string model-specific settings and positional constraints held in a Deep Learning OCR read context, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControlStringModel"><code>MdlocrControlStringModel</code></a> and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControlConstraint"><code>MdlocrControlConstraint</code></a>, respectively.</p>
+<p>You must preprocess the Deep Learning OCR context after you have finished adjusting context settings and before calling <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><code>MdlocrRead</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrFinetune"><code>MdlocrFinetune</code></a>. To know if a context needs to be preprocessed, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>MdlocrInquire</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>M_PREPROCESSED</code></a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters">Parameters<a href="#parameters" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="contextorresultdlocrid-out-ail_id"><code>ContextOrResultDlocrId</code> <em>(out, AIL_ID)</em><a href="#contextorresultdlocrid-out-ail_id" class="hash-link" aria-label="Direct link to contextorresultdlocrid-out-ail_id" title="Direct link to contextorresultdlocrid-out-ail_id" translate="no">​</a></h3>
+<p>Specifies the identifier of the Deep Learning OCR context, result buffer, or dataset to control. The context must have been previously allocated on the system using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAlloc"><code>MdlocrAlloc</code></a>. The result buffer must have been previously allocated on the system using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAllocResult"><code>MdlocrAllocResult</code></a>. The dataset must have been previously allocated on the system using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAllocDataset"><code>MdlocrAllocDataset</code></a>.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="controltype-in-ail_int64"><code>ControlType</code> <em>(in, AIL_INT64)</em><a href="#controltype-in-ail_int64" class="hash-link" aria-label="Direct link to controltype-in-ail_int64" title="Direct link to controltype-in-ail_int64" translate="no">​</a></h3>
+<p>Specifies the type of control to set.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="controlvalue-in-ail_double"><code>ControlValue</code> <em>(in, AIL_DOUBLE)</em><a href="#controlvalue-in-ail_double" class="hash-link" aria-label="Direct link to controlvalue-in-ail_double" title="Direct link to controlvalue-in-ail_double" translate="no">​</a></h3>
+<p>Specifies the required value for the control.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameter-associations">Parameter Associations<a href="#parameter-associations" class="hash-link" aria-label="Direct link to Parameter Associations" title="Direct link to Parameter Associations" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-deep-learning-ocr-read-context-setting">For controlling a Deep Learning OCR read context setting<a href="#for-controlling-a-deep-learning-ocr-read-context-setting" class="hash-link" aria-label="Direct link to For controlling a Deep Learning OCR read context setting" title="Direct link to For controlling a Deep Learning OCR read context setting" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlValue</code></a> parameter settings are used to control a setting of the Deep Learning OCR read context specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ContextOrResultDlocrId</code></a> parameter.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_accepted_chars"><code>M_ACCEPTED_CHARS</code><a href="#m_accepted_chars" class="hash-link" aria-label="Direct link to m_accepted_chars" title="Direct link to m_accepted_chars" translate="no">​</a></h3>
+<p>Sets the list of accepted characters. The characters in this list should be among those supported by the context type; use <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>MdlocrInquire</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>M_SUPPORTED_CHARS</code></a> to establish the list of supported characters.  &gt; <strong>Note:</strong> Note that calls to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>MdlocrControl</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_ACCEPTED_CHARS</code></a> are not accumulative. To get the list of characters in a predefined list, set <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_ACCEPTED_CHARS</code></a> to the required predefined list, and then inquire what characters this corresponds to using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>MdlocrInquire</code></a> with<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>M_ACCEPTED_CHARS</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT_ACCEPTED_CHARS</code> <em>(default)</em></td><td>Specifies the list of all letters (upper and lowercase) and digits.</td></tr><tr><td><code>M_DIGITS_CHARS</code></td><td>Specifies the list of all numeric digits.</td></tr><tr><td><code>M_LETTERS_CHARS</code></td><td>Specifies the list of all upper and lowercase letters.</td></tr><tr><td><code>M_LETTERS_LOWERCASE_CHARS</code></td><td>Specifies the list of all lowercase letters.</td></tr><tr><td><code>M_LETTERS_UPPERCASE_CHARS</code></td><td>Specifies the list of all uppercase letters.</td></tr><tr><td><code>&quot;Accepted characters&quot;</code></td><td>Specifies the list of accepted characters.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_char_acceptance"><code>M_CHAR_ACCEPTANCE</code><a href="#m_char_acceptance" class="hash-link" aria-label="Direct link to m_char_acceptance" title="Direct link to m_char_acceptance" translate="no">​</a></h3>
+<p>Sets the acceptance level for the character score. To be accepted as a read result, the character&#x27;s score must be greater than or equal to this value.  The character&#x27;s score quantifies the confidence that the Deep Learning OCR classifier has correctly predicted the character. Character scores can be retrieved, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>MdlocrGetResult</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>M_CHAR_SCORE</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 0.2.</td></tr><tr><td><code>0.0 &lt;= Value &lt;= 1.0</code></td><td>Specifies the minimum score.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_char_max_aspect_ratio"><code>M_CHAR_MAX_ASPECT_RATIO</code><a href="#m_char_max_aspect_ratio" class="hash-link" aria-label="Direct link to m_char_max_aspect_ratio" title="Direct link to m_char_max_aspect_ratio" translate="no">​</a></h3>
+<p>Sets the expected aspect ratio of characters to be read.  &gt; <strong>Note:</strong> This should be set when working with very wide or very narrow fonts.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 1.0.</td></tr><tr><td><code>Value &gt; 0.0</code></td><td>Specifies the aspect ratio (width/height).</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_detection_angle"><code>M_DETECTION_ANGLE</code><a href="#m_detection_angle" class="hash-link" aria-label="Direct link to m_detection_angle" title="Direct link to m_detection_angle" translate="no">​</a></h3>
+<p>Sets the angle by which the image must be internally rotated to be able to read strings.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 0.</td></tr><tr><td><code>M_ACCORDING_TO_REGION</code></td><td>Specifies to use the angle of the region of interest.</td></tr><tr><td><code>0.0 &lt;= Value &lt;= 360.0</code></td><td>Specifies the angle, in degrees. The angle should be specified in the counterclockwise direction.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_detection_char_height_max"><code>M_DETECTION_CHAR_HEIGHT_MAX</code><a href="#m_detection_char_height_max" class="hash-link" aria-label="Direct link to m_detection_char_height_max" title="Direct link to m_detection_char_height_max" translate="no">​</a></h3>
+<p>Sets the maximum height of an uppercase character that can be read.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 150.0.</td></tr><tr><td><code>Value &gt;= M_DETECTION_CHAR_HEIGHT_MIN</code></td><td>Specifies the maximum character height, in pixels.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_detection_char_height_min"><code>M_DETECTION_CHAR_HEIGHT_MIN</code><a href="#m_detection_char_height_min" class="hash-link" aria-label="Direct link to m_detection_char_height_min" title="Direct link to m_detection_char_height_min" translate="no">​</a></h3>
+<p>Sets the minimum height of an uppercase character that can be read. Note, setting this to a low value negatively impacts performance.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 20.0.</td></tr><tr><td><code>6.0 &lt;= Value &lt;= M_DETECTION_CHAR_HEIGHT_MAX</code></td><td>Specifies the minimum character height, in pixels.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_interchar_max_width"><code>M_INTERCHAR_MAX_WIDTH</code><a href="#m_interchar_max_width" class="hash-link" aria-label="Direct link to m_interchar_max_width" title="Direct link to m_interchar_max_width" translate="no">​</a></h3>
+<p>Sets the maximum gap size between the last character of a string and the first character of another. Gaps larger than this will be read as separate strings. Adjusting this setting allows you to split and merge strings on the same line.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 50.0.</td></tr><tr><td><code>Value &gt; 0.0</code></td><td>Specifies the maximum character gap, in pixels.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_presearch_angle_range"><code>M_PRESEARCH_ANGLE_RANGE</code><a href="#m_presearch_angle_range" class="hash-link" aria-label="Direct link to m_presearch_angle_range" title="Direct link to m_presearch_angle_range" translate="no">​</a></h3>
+<p>Sets the range of angles at which to presearch. Note, this setting only has an impact if <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_PRESEARCH_STRATEGY</code></a> is set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_PRESEARCH_NET1_V1</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_NARROW_RANGE</code></td></tr><tr><td><code>M_NARROW_RANGE</code> <em>(default)</em></td><td>Specifies to use a narrow range of [-90,90] degrees around the detection angle.</td></tr><tr><td><code>M_WIDE_RANGE</code></td><td>Specifies to use a wide range of [-180,180] degrees around the detection angle. This can decrease the speed of read operations.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_presearch_strategy"><code>M_PRESEARCH_STRATEGY</code><a href="#m_presearch_strategy" class="hash-link" aria-label="Direct link to m_presearch_strategy" title="Direct link to m_presearch_strategy" translate="no">​</a></h3>
+<p>Sets which presearch algorithm to use before other <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><code>MdlocrRead</code></a> operations.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_NO_PRESEARCH</code></td></tr><tr><td><code>M_NO_PRESEARCH</code> <em>(default)</em></td><td>Specifies to not use the AI presearch strategy.</td></tr><tr><td><code>M_PRESEARCH_NET1_V1</code></td><td>Specifies to use the AI presearch strategy. The AI presearch is designed to accelerate calls to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><code>MdlocrRead</code></a> in large images containing mostly &#x27;background&#x27; and few characters. The AI presearch also allows text to be detected at a wider angle than what would typically be possible with without the presearch.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_sort_criterion"><code>M_SORT_CRITERION</code><a href="#m_sort_criterion" class="hash-link" aria-label="Direct link to m_sort_criterion" title="Direct link to m_sort_criterion" translate="no">​</a></h3>
+<p>Sets the sorting criterion applied to the strings returned by <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>MdlocrGetResult</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_NONE</code></td></tr><tr><td><code>M_NONE</code> <em>(default)</em></td><td>Specifies that the returned strings are not sorted in any specific order.</td></tr><tr><td><code>M_READING_ORDER</code></td><td>Specifies that the returned strings are sorted in the natural Latin-based reading order, with respect to the angle of the bounding box around all the strings that were read. This angle value can be retrieved using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>MdlocrGetResult</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>M_STRING_ANGLE</code></a> and the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>M_GENERAL</code></a> index.</td></tr><tr><td><code>M_STRING_SCORE</code></td><td>Specifies that the returned strings are sorted by their string score in descending order.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_string_number"><code>M_STRING_NUMBER</code><a href="#m_string_number" class="hash-link" aria-label="Direct link to m_string_number" title="Direct link to m_string_number" translate="no">​</a></h3>
+<p>Sets the total number of strings to read in the image. For values other than <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_INFINITE</code></a>, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><code>MdlocrRead</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><code>M_MODEL_BASED</code></a> will attempt to read exactly that number of strings while respecting <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControlStringModel"><code>M_MIN_NUMBER_OF_OCCURRENCES</code></a>and <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControlStringModel"><code>M_MAX_NUMBER_OF_OCCURRENCES</code></a> of each string model. If <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><code>MdlocrRead</code></a>does not read enough strings, nothing will be read. Once the number of string occurrences for the context has been reached, the read operation will stop, regardless of whether the actual number set for any individual model has been found.  &gt; <strong>Note:</strong> Note, this setting is ignored when performing an <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrRead"><code>M_READ_ALL</code></a> operation.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_INFINITE</code></td></tr><tr><td><code>M_INFINITE</code> <em>(default)</em></td><td>Specifies that there is no limit.</td></tr><tr><td><code>Value &gt; 0</code></td><td>Specifies the number of strings to read in an image.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_target_max_size_x"><code>M_TARGET_MAX_SIZE_X</code><a href="#m_target_max_size_x" class="hash-link" aria-label="Direct link to m_target_max_size_x" title="Direct link to m_target_max_size_x" translate="no">​</a></h3>
+<p>Sets the maximum width of a target image buffer used for a Deep Learning OCR function. Note that when working with an image buffer with an ROI, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_TARGET_MAX_SIZE_X</code></a> refers to the width of the ROI rather than the width of the image.  Note, setting this much larger than the target image can reduce performance.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_INVALID</code></td></tr><tr><td><code>M_INVALID</code> <em>(default)</em></td><td>Specifies that the width is invalid. An error is generated if a Deep Learning OCR function is called on a context with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_TARGET_MAX_SIZE_X</code></a>set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_INVALID</code></a>.</td></tr><tr><td><code>Value &gt; 0</code></td><td>Specifies the maximum width of the buffer, in pixels.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_target_max_size_y"><code>M_TARGET_MAX_SIZE_Y</code><a href="#m_target_max_size_y" class="hash-link" aria-label="Direct link to m_target_max_size_y" title="Direct link to m_target_max_size_y" translate="no">​</a></h3>
+<p>Sets the maximum height of a target image buffer used for a Deep Learning OCR function. Note that when working with an image buffer with an ROI, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_TARGET_MAX_SIZE_Y</code></a> refers to the height of the ROI rather than the height of the image.  Note, setting this much larger than the target image can reduce performance.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_INVALID</code></td></tr><tr><td><code>M_INVALID</code> <em>(default)</em></td><td>Specifies that the height is invalid. An error is generated if a Deep Learning OCR function is called on a context with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_TARGET_MAX_SIZE_Y</code></a>set to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>M_INVALID</code></a>.</td></tr><tr><td><code>Value &gt; 0</code></td><td>Specifies the maximum height of the buffer, in pixels.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_timeout"><code>M_TIMEOUT</code><a href="#m_timeout" class="hash-link" aria-label="Direct link to m_timeout" title="Direct link to m_timeout" translate="no">​</a></h3>
+<p>Sets the maximum read time. No results are returned if the read operation times out.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 10000.0 msec.</td></tr><tr><td><code>M_DISABLE</code></td><td>Specifies an infinite amount of read time.</td></tr><tr><td><code>Value &gt; 0.0</code></td><td>Specifies the maximum read time, in msec.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-the-predict-engine">For controlling the predict engine<a href="#for-controlling-the-predict-engine" class="hash-link" aria-label="Direct link to For controlling the predict engine" title="Direct link to For controlling the predict engine" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlValue</code></a> parameter settings are used to control the predict engine.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_predict_engine"><code>M_PREDICT_ENGINE</code><a href="#m_predict_engine" class="hash-link" aria-label="Direct link to m_predict_engine" title="Direct link to m_predict_engine" translate="no">​</a></h3>
+<p>Sets the predict engine to use. You can get predict engine information by calling<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>MdlocrInquire</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrInquire"><code>M_PREDICT_ENGINE_...</code></a>.  You must have installed the appropriate <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C47_ML_with_the_MIL_Classification_module/S06_Requirements_recommendations_and_troubleshooting">Aurora Imaging Library add-ons and updates</a> to perform GPU accelerated prediction using CUDA or OpenVINO.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default predict engine, set using the <strong>Aurora Imaging Configurator</strong> utility.</td></tr><tr><td><code>0 &lt;= Value &lt; M_NUMBER_OF_PREDICT_ENGINES</code></td><td>Specifies the index of the predict engine to use.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-deep-learning-ocr-read-result-buffer">For controlling a Deep Learning OCR read result buffer<a href="#for-controlling-a-deep-learning-ocr-read-result-buffer" class="hash-link" aria-label="Direct link to For controlling a Deep Learning OCR read result buffer" title="Direct link to For controlling a Deep Learning OCR read result buffer" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlValue</code></a> parameter settings are used to control the Deep Learning OCR read result buffer specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ContextOrResultDlocrId</code></a> parameter.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_result_output_units"><code>M_RESULT_OUTPUT_UNITS</code><a href="#m_result_output_units" class="hash-link" aria-label="Direct link to m_result_output_units" title="Direct link to m_result_output_units" translate="no">​</a></h3>
+<p>Sets whether to return results in pixels or world units. This essentially sets the output coordinate system to use. The setting of this control type will only affect functions within this module which return positional results. This control type can be changed at any time to return results in the required output units.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Same as <code>M_ACCORDING_TO_CALIBRATION</code></td></tr><tr><td><code>M_ACCORDING_TO_CALIBRATION</code> <em>(default)</em></td><td>Specifies that results are returned in world units if the result was calculated on an image associated with a camera calibration context; otherwise, specifies that results are returned in pixel units.</td></tr><tr><td><code>M_PIXEL</code></td><td>Specifies that results are returned in pixel units, with respect to the pixel coordinate system.</td></tr><tr><td><code>M_WORLD</code></td><td>Specifies that results are returned in world units, with respect to the relative coordinate system. If world units are specified, calling <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrGetResult"><code>MdlocrGetResult</code></a> generates an error if the result was not calculated on a calibrated image.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_stop_read"><code>M_STOP_READ</code><a href="#m_stop_read" class="hash-link" aria-label="Direct link to m_stop_read" title="Direct link to m_stop_read" translate="no">​</a></h3>
+<p>Stops the current read operation. You can only perform this operation from another thread of higher priority. No results are returned if you stop the read operation.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-deep-learning-ocr-fine-tuning-context">For controlling a Deep Learning OCR fine-tuning context<a href="#for-controlling-a-deep-learning-ocr-fine-tuning-context" class="hash-link" aria-label="Direct link to For controlling a Deep Learning OCR fine-tuning context" title="Direct link to For controlling a Deep Learning OCR fine-tuning context" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlValue</code></a> parameter settings are used to control the Deep Learning OCR fine-tuning context specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ContextOrResultDlocrId</code></a> parameter.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_finetuning_level"><code>M_FINETUNING_LEVEL</code><a href="#m_finetuning_level" class="hash-link" aria-label="Direct link to m_finetuning_level" title="Direct link to m_finetuning_level" translate="no">​</a></h3>
+<p>Sets the fine-tuning level. The fine-tuning level determines how much the fine-tuning context will adapt to the dataset.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.</td></tr><tr><td><code>M_HIGH</code></td><td>Specifies a high fine-tuning level.</td></tr><tr><td><code>M_LOW</code> <em>(default)</em></td><td>Specifies a low fine-tuning level.</td></tr><tr><td><code>M_MEDIUM</code></td><td>Specifies a medium fine-tuning level.</td></tr><tr><td><code>M_VERY_HIGH</code></td><td>Specifies a very high fine-tuning level.</td></tr><tr><td><code>M_VERY_LOW</code></td><td>Specifies a very low fine-tuning level.</td></tr></tbody></table>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_mini_batch_size"><code>M_MINI_BATCH_SIZE</code><a href="#m_mini_batch_size" class="hash-link" aria-label="Direct link to m_mini_batch_size" title="Direct link to m_mini_batch_size" translate="no">​</a></h3>
+<p>Sets the number of images in the fine-tuning dataset that can be processed at the same time. Note that higher values will use more memory and lower values will increase the speed of fine-tuning.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value; the default value is 4.</td></tr><tr><td><code>Value &gt; 0</code></td><td>Specifies the number of images in the mini-batch.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-deep-learning-ocr-fine-tuning-result-buffer">For controlling a Deep Learning OCR fine-tuning result buffer<a href="#for-controlling-a-deep-learning-ocr-fine-tuning-result-buffer" class="hash-link" aria-label="Direct link to For controlling a Deep Learning OCR fine-tuning result buffer" title="Direct link to For controlling a Deep Learning OCR fine-tuning result buffer" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlValue</code></a> parameter settings are used to control the Deep Learning OCR fine-tuning result buffer specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ContextOrResultDlocrId</code></a> parameter.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_stop_finetuning"><code>M_STOP_FINETUNING</code><a href="#m_stop_finetuning" class="hash-link" aria-label="Direct link to m_stop_finetuning" title="Direct link to m_stop_finetuning" translate="no">​</a></h3>
+<p>Stops the current fine-tuning operation. You can only perform this operation from another thread of higher priority. No results are returned if you stop the fine-tuning operation.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="for-controlling-a-deep-learning-ocr-read-result-buffer-fine-tuning-result-buffer-or-dataset">For controlling a Deep Learning OCR read result buffer, fine-tuning result buffer, or dataset<a href="#for-controlling-a-deep-learning-ocr-read-result-buffer-fine-tuning-result-buffer-or-dataset" class="hash-link" aria-label="Direct link to For controlling a Deep Learning OCR read result buffer, fine-tuning result buffer, or dataset" title="Direct link to For controlling a Deep Learning OCR read result buffer, fine-tuning result buffer, or dataset" translate="no">​</a></h3>
+<p>The following <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlType</code></a> and corresponding <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ControlValue</code></a> parameter setting is used to control the Deep Learning OCR read result buffer, fine-tuning result buffer, or dataset specified with the <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControl"><code>ContextOrResultDlocrId</code></a> parameter.</p>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="m_reset"><code>M_RESET</code><a href="#m_reset" class="hash-link" aria-label="Direct link to m_reset" title="Direct link to m_reset" translate="no">​</a></h3>
+<p>Removes all images and results from the Deep Learning OCR read result buffer, fine-tuning result buffer, or dataset. This does not delete the object&#x27;s identifier, as is the case with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrFree"><code>MdlocrFree</code></a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default behavior.</td></tr></tbody></table></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrAllocResult"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">MdlocrAllocResult</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/MdlocrControlConstraint"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">MdlocrControlConstraint</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#syntax" class="table-of-contents__link toc-highlight">Syntax</a></li><li><a href="#description" class="table-of-contents__link toc-highlight">Description</a></li><li><a href="#parameters" class="table-of-contents__link toc-highlight">Parameters</a><ul><li><a href="#contextorresultdlocrid-out-ail_id" class="table-of-contents__link toc-highlight"><code>ContextOrResultDlocrId</code> <em>(out, AIL_ID)</em></a></li><li><a href="#controltype-in-ail_int64" class="table-of-contents__link toc-highlight"><code>ControlType</code> <em>(in, AIL_INT64)</em></a></li><li><a href="#controlvalue-in-ail_double" class="table-of-contents__link toc-highlight"><code>ControlValue</code> <em>(in, AIL_DOUBLE)</em></a></li></ul></li><li><a href="#parameter-associations" class="table-of-contents__link toc-highlight">Parameter Associations</a><ul><li><a href="#for-controlling-a-deep-learning-ocr-read-context-setting" class="table-of-contents__link toc-highlight">For controlling a Deep Learning OCR read context setting</a></li><li><a href="#m_accepted_chars" class="table-of-contents__link toc-highlight"><code>M_ACCEPTED_CHARS</code></a></li><li><a href="#m_char_acceptance" class="table-of-contents__link toc-highlight"><code>M_CHAR_ACCEPTANCE</code></a></li><li><a href="#m_char_max_aspect_ratio" class="table-of-contents__link toc-highlight"><code>M_CHAR_MAX_ASPECT_RATIO</code></a></li><li><a href="#m_detection_angle" class="table-of-contents__link toc-highlight"><code>M_DETECTION_ANGLE</code></a></li><li><a href="#m_detection_char_height_max" class="table-of-contents__link toc-highlight"><code>M_DETECTION_CHAR_HEIGHT_MAX</code></a></li><li><a href="#m_detection_char_height_min" class="table-of-contents__link toc-highlight"><code>M_DETECTION_CHAR_HEIGHT_MIN</code></a></li><li><a href="#m_interchar_max_width" class="table-of-contents__link toc-highlight"><code>M_INTERCHAR_MAX_WIDTH</code></a></li><li><a href="#m_presearch_angle_range" class="table-of-contents__link toc-highlight"><code>M_PRESEARCH_ANGLE_RANGE</code></a></li><li><a href="#m_presearch_strategy" class="table-of-contents__link toc-highlight"><code>M_PRESEARCH_STRATEGY</code></a></li><li><a href="#m_sort_criterion" class="table-of-contents__link toc-highlight"><code>M_SORT_CRITERION</code></a></li><li><a href="#m_string_number" class="table-of-contents__link toc-highlight"><code>M_STRING_NUMBER</code></a></li><li><a href="#m_target_max_size_x" class="table-of-contents__link toc-highlight"><code>M_TARGET_MAX_SIZE_X</code></a></li><li><a href="#m_target_max_size_y" class="table-of-contents__link toc-highlight"><code>M_TARGET_MAX_SIZE_Y</code></a></li><li><a href="#m_timeout" class="table-of-contents__link toc-highlight"><code>M_TIMEOUT</code></a></li><li><a href="#for-controlling-the-predict-engine" class="table-of-contents__link toc-highlight">For controlling the predict engine</a></li><li><a href="#m_predict_engine" class="table-of-contents__link toc-highlight"><code>M_PREDICT_ENGINE</code></a></li><li><a href="#for-controlling-a-deep-learning-ocr-read-result-buffer" class="table-of-contents__link toc-highlight">For controlling a Deep Learning OCR read result buffer</a></li><li><a href="#m_result_output_units" class="table-of-contents__link toc-highlight"><code>M_RESULT_OUTPUT_UNITS</code></a></li><li><a href="#m_stop_read" class="table-of-contents__link toc-highlight"><code>M_STOP_READ</code></a></li><li><a href="#for-controlling-a-deep-learning-ocr-fine-tuning-context" class="table-of-contents__link toc-highlight">For controlling a Deep Learning OCR fine-tuning context</a></li><li><a href="#m_finetuning_level" class="table-of-contents__link toc-highlight"><code>M_FINETUNING_LEVEL</code></a></li><li><a href="#m_mini_batch_size" class="table-of-contents__link toc-highlight"><code>M_MINI_BATCH_SIZE</code></a></li><li><a href="#for-controlling-a-deep-learning-ocr-fine-tuning-result-buffer" class="table-of-contents__link toc-highlight">For controlling a Deep Learning OCR fine-tuning result buffer</a></li><li><a href="#m_stop_finetuning" class="table-of-contents__link toc-highlight"><code>M_STOP_FINETUNING</code></a></li><li><a href="#for-controlling-a-deep-learning-ocr-read-result-buffer-fine-tuning-result-buffer-or-dataset" class="table-of-contents__link toc-highlight">For controlling a Deep Learning OCR read result buffer, fine-tuning result buffer, or dataset</a></li><li><a href="#m_reset" class="table-of-contents__link toc-highlight"><code>M_RESET</code></a></li></ul></li></ul></div></div></div></div></main></div></div></div><div class="footerBar_TWO7"><span>Copyright © <!-- -->2026<!-- --> Zebra Technologies.</span><span>Content built from branch: <code>release_1200</code></span><span>Built at: <code>2026-11-18 10:59</code></span></div></div>
+</body>
+</html>

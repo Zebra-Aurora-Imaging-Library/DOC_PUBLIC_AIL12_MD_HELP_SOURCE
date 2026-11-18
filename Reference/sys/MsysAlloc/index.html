@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-Reference/sys/MsysAlloc" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">MsysAlloc | Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="MsysAlloc | Documentation"><meta data-rh="true" name="description" content="| Board | Supported |"><meta data-rh="true" property="og:description" content="| Board | Supported |"><link data-rh="true" rel="icon" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc" hreflang="en"><link data-rh="true" rel="alternate" href="https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"sys","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"},{"@type":"ListItem","position":2,"name":"MsysAlloc","item":"https://your-docusaurus-site.example.com/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"}]}</script><link rel="stylesheet" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/css/styles.25ba2b73.css">
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/runtime~main.be728705.js" defer="defer"></script>
+<script src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/assets/js/main.bbf95216.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><div class="navbar__logo"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/img/logo.png" alt="Zebra Technologies" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Documentation</b></a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/toc">User Guide</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc">Reference</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/BoardSpecificNotes/toc">Board-Specific Notes</a><a class="navbar__item navbar__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Examples/toc">Examples</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" aria-label="Search" class="navbar__search-button" style="display:flex;align-items:center;gap:0.4rem;padding:0.3rem 0.75rem;border:1px solid var(--ifm-toc-border-color);border-radius:999px;background:transparent;color:var(--ifm-font-color-secondary);font-size:0.8125rem;cursor:pointer;transition:border-color 0.15s, color 0.15s"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>Search<kbd style="margin-left:0.25rem;padding:0.1rem 0.35rem;font-size:0.7rem;border:1px solid var(--ifm-toc-border-color);border-radius:4px;opacity:0.6;font-family:inherit">⌘K</kbd></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/toc"><span title="Table of Contents" class="linkLabel_WmDU">Table of Contents</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dblob/"><span title="3dblob" class="categoryLinkLabel_W154">3dblob</span></a><button aria-label="Expand sidebar category &#x27;3dblob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3ddisp/"><span title="3ddisp" class="categoryLinkLabel_W154">3ddisp</span></a><button aria-label="Expand sidebar category &#x27;3ddisp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgeo/"><span title="3dgeo" class="categoryLinkLabel_W154">3dgeo</span></a><button aria-label="Expand sidebar category &#x27;3dgeo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dgra/"><span title="3dgra" class="categoryLinkLabel_W154">3dgra</span></a><button aria-label="Expand sidebar category &#x27;3dgra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dim/"><span title="3dim" class="categoryLinkLabel_W154">3dim</span></a><button aria-label="Expand sidebar category &#x27;3dim&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmap/"><span title="3dmap" class="categoryLinkLabel_W154">3dmap</span></a><button aria-label="Expand sidebar category &#x27;3dmap&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmeas/"><span title="3dmeas" class="categoryLinkLabel_W154">3dmeas</span></a><button aria-label="Expand sidebar category &#x27;3dmeas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmet/"><span title="3dmet" class="categoryLinkLabel_W154">3dmet</span></a><button aria-label="Expand sidebar category &#x27;3dmet&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dmod/"><span title="3dmod" class="categoryLinkLabel_W154">3dmod</span></a><button aria-label="Expand sidebar category &#x27;3dmod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/3dreg/"><span title="3dreg" class="categoryLinkLabel_W154">3dreg</span></a><button aria-label="Expand sidebar category &#x27;3dreg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/agm/"><span title="agm" class="categoryLinkLabel_W154">agm</span></a><button aria-label="Expand sidebar category &#x27;agm&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/"><span title="app" class="categoryLinkLabel_W154">app</span></a><button aria-label="Expand sidebar category &#x27;app&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/bead/"><span title="bead" class="categoryLinkLabel_W154">bead</span></a><button aria-label="Expand sidebar category &#x27;bead&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/blob/"><span title="blob" class="categoryLinkLabel_W154">blob</span></a><button aria-label="Expand sidebar category &#x27;blob&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/buf/"><span title="buf" class="categoryLinkLabel_W154">buf</span></a><button aria-label="Expand sidebar category &#x27;buf&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/cal/"><span title="cal" class="categoryLinkLabel_W154">cal</span></a><button aria-label="Expand sidebar category &#x27;cal&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/class/"><span title="class" class="categoryLinkLabel_W154">class</span></a><button aria-label="Expand sidebar category &#x27;class&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/code/"><span title="code" class="categoryLinkLabel_W154">code</span></a><button aria-label="Expand sidebar category &#x27;code&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/col/"><span title="col" class="categoryLinkLabel_W154">col</span></a><button aria-label="Expand sidebar category &#x27;col&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/com/"><span title="com" class="categoryLinkLabel_W154">com</span></a><button aria-label="Expand sidebar category &#x27;com&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dig/"><span title="dig" class="categoryLinkLabel_W154">dig</span></a><button aria-label="Expand sidebar category &#x27;dig&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/"><span title="disp" class="categoryLinkLabel_W154">disp</span></a><button aria-label="Expand sidebar category &#x27;disp&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dlocr/"><span title="dlocr" class="categoryLinkLabel_W154">dlocr</span></a><button aria-label="Expand sidebar category &#x27;dlocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dmr/"><span title="dmr" class="categoryLinkLabel_W154">dmr</span></a><button aria-label="Expand sidebar category &#x27;dmr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/edge/"><span title="edge" class="categoryLinkLabel_W154">edge</span></a><button aria-label="Expand sidebar category &#x27;edge&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/fpga/"><span title="fpga" class="categoryLinkLabel_W154">fpga</span></a><button aria-label="Expand sidebar category &#x27;fpga&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/func/"><span title="func" class="categoryLinkLabel_W154">func</span></a><button aria-label="Expand sidebar category &#x27;func&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gen/"><span title="gen" class="categoryLinkLabel_W154">gen</span></a><button aria-label="Expand sidebar category &#x27;gen&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/gra/"><span title="gra" class="categoryLinkLabel_W154">gra</span></a><button aria-label="Expand sidebar category &#x27;gra&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/im/"><span title="im" class="categoryLinkLabel_W154">im</span></a><button aria-label="Expand sidebar category &#x27;im&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/meas/"><span title="meas" class="categoryLinkLabel_W154">meas</span></a><button aria-label="Expand sidebar category &#x27;meas&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/met/"><span title="met" class="categoryLinkLabel_W154">met</span></a><button aria-label="Expand sidebar category &#x27;met&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/mod/"><span title="mod" class="categoryLinkLabel_W154">mod</span></a><button aria-label="Expand sidebar category &#x27;mod&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/obj/"><span title="obj" class="categoryLinkLabel_W154">obj</span></a><button aria-label="Expand sidebar category &#x27;obj&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/ocr/"><span title="ocr" class="categoryLinkLabel_W154">ocr</span></a><button aria-label="Expand sidebar category &#x27;ocr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/pat/"><span title="pat" class="categoryLinkLabel_W154">pat</span></a><button aria-label="Expand sidebar category &#x27;pat&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/reg/"><span title="reg" class="categoryLinkLabel_W154">reg</span></a><button aria-label="Expand sidebar category &#x27;reg&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/seq/"><span title="seq" class="categoryLinkLabel_W154">seq</span></a><button aria-label="Expand sidebar category &#x27;seq&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/str/"><span title="str" class="categoryLinkLabel_W154">str</span></a><button aria-label="Expand sidebar category &#x27;str&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"><span title="sys" class="categoryLinkLabel_W154">sys</span></a><button aria-label="Collapse sidebar category &#x27;sys&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><span title="MsysAlloc" class="linkLabel_WmDU">MsysAlloc</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysControl"><span title="MsysControl" class="linkLabel_WmDU">MsysControl</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysControlFeature"><span title="MsysControlFeature" class="linkLabel_WmDU">MsysControlFeature</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysFree"><span title="MsysFree" class="linkLabel_WmDU">MsysFree</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysGetHookInfo"><span title="MsysGetHookInfo" class="linkLabel_WmDU">MsysGetHookInfo</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysHookFunction"><span title="MsysHookFunction" class="linkLabel_WmDU">MsysHookFunction</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysInquire"><span title="MsysInquire" class="linkLabel_WmDU">MsysInquire</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysInquireFeature"><span title="MsysInquireFeature" class="linkLabel_WmDU">MsysInquireFeature</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sysIo/"><span title="sysIo" class="categoryLinkLabel_W154">sysIo</span></a><button aria-label="Expand sidebar category &#x27;sysIo&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/thr/"><span title="thr" class="categoryLinkLabel_W154">thr</span></a><button aria-label="Expand sidebar category &#x27;thr&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"><span>sys</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">MsysAlloc</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>MsysAlloc</h1></header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Board</th><th>Supported</th></tr></thead><tbody><tr><td>Clarity UHD</td><td>Partial</td></tr><tr><td>Concord PoE</td><td>Partial</td></tr><tr><td>GenTL</td><td>Partial</td></tr><tr><td>GevIQ</td><td>Partial</td></tr><tr><td>GigE Vision</td><td>Partial</td></tr><tr><td>Host System</td><td>Partial</td></tr><tr><td>Indio</td><td>Partial</td></tr><tr><td>Octo</td><td>Partial</td></tr><tr><td>Radient eV-CL</td><td>Partial</td></tr><tr><td>Rapixo CL</td><td>Partial</td></tr><tr><td>Rapixo CoF</td><td>Partial</td></tr><tr><td>Rapixo CXP</td><td>Partial</td></tr><tr><td>USB3 Vision</td><td>Partial</td></tr><tr><td>V4L2</td><td>Partial</td></tr></tbody></table>
+<blockquote>
+<p>Allocate an Aurora Imaging Library system.</p>
+</blockquote>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="syntax">Syntax<a href="#syntax" class="hash-link" aria-label="Direct link to Syntax" title="Direct link to Syntax" translate="no">​</a></h2>
+<div class="language-c codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-c codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">AIL_ID </span><span class="token function" style="color:#d73a49">MsysAlloc</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_ID             ContextAppId</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">      </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_CONST_TEXT_PTR SystemDescriptor</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">  </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT            SystemNum</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">         </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_INT64          InitFlag</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain">          </span><span class="token comment" style="color:#999988;font-style:italic">//in</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">    AIL_ID </span><span class="token operator" style="color:#393A34">*</span><span class="token plain">           SysIdPtr           </span><span class="token comment" style="color:#999988;font-style:italic">//out</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain"></span><span class="token punctuation" style="color:#393A34">)</span><br></span></code></pre></div></div>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="description">Description<a href="#description" class="hash-link" aria-label="Direct link to Description" title="Direct link to Description" translate="no">​</a></h2>
+<p>This function allocates an Aurora Imaging Library system so that it can be used by subsequent Aurora Imaging Library functions. This function can allocate an Aurora Imaging Library system, which consists of a Zebra imaging board (or third-party board), the Host CPU and memory, and any available graphics controller. Alternatively, this function can allocate a Host-type system, which consists of the Host CPU and memory, and any available graphics controller.</p>
+<p>A system must be allocated before any buffers, displays, or digitizer can be allocated on it. Before allocating a system, an application must be allocated, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappAlloc"><code>MappAlloc</code></a> or <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappAllocDefault"><code>MappAllocDefault</code></a>. To use the default system, you must allocate it using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_SYSTEM_DEFAULT</code></a>.</p>
+<p>Note, upon allocation of an application, a default Host system is automatically allocated. Rather than using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>MsysAlloc</code></a> to allocate a Host system, you can use this default Host system, by specifying <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/disp/MdispAlloc"><code>M_DEFAULT_HOST</code></a> wherever a Host system identifier is required.</p>
+<p>After allocating the system, you should check if the operation was successful, using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappGetError"><code>MappGetError</code></a> or by verifying that the system identifier returned is not <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_NULL</code></a> (or <em>nullptr</em> if<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_UNIQUE_ID</code></a> was specified).</p>
+<p>When the system is no longer required, release it using<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysFree"><code>MsysFree</code></a>unless <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_UNIQUE_ID</code></a> was specified during allocation; if <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_UNIQUE_ID</code></a> was specified, the smart identifier manages the system&#x27;s lifetime and you must not manually free it.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="parameters">Parameters<a href="#parameters" class="hash-link" aria-label="Direct link to Parameters" title="Direct link to Parameters" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="contextappid-in-ail_id"><code>ContextAppId</code> <em>(in, AIL_ID)</em><a href="#contextappid-in-ail_id" class="hash-link" aria-label="Direct link to contextappid-in-ail_id" title="Direct link to contextappid-in-ail_id" translate="no">​</a></h3>
+<p>Specifies the identifier of the application context to use.</p>
+<p><em>For specifying the application context</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the current application context.</td></tr><tr><td><code>Application Context Identifier</code></td><td>Specifies the application context identifier.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="systemdescriptor-in-ail_const_text_ptr"><code>SystemDescriptor</code> <em>(in, AIL_CONST_TEXT_PTR)</em><a href="#systemdescriptor-in-ail_const_text_ptr" class="hash-link" aria-label="Direct link to systemdescriptor-in-ail_const_text_ptr" title="Direct link to systemdescriptor-in-ail_const_text_ptr" translate="no">​</a></h3>
+<p>Specifies the type of system to allocate. Set this parameter to one of the following values:</p>
+<p><em>For specifying the type of system to allocate</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_SYSTEM_CLARITY_UHD</code></td><td>Allocates an Aurora Imaging Library Clarity UHD system.</td></tr><tr><td><code>M_SYSTEM_CONCORD_POE</code></td><td>Allocates an Aurora Imaging Library Concord POE system.<br>&gt; <strong>Note:</strong> Note that to use Zebra Concord PoE for acquisition, you must allocate and use an Aurora Imaging Library GigE Vision system (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_SYSTEM_GIGE_VISION</code></a>) instead; refer to information denoted for a GigE Vision system. You only need to allocate and use an Aurora Imaging Library Concord PoE system (<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_SYSTEM_CONCORD_POE</code></a>) to use the other functionality on the board and to inquire about the board itself. So information in this reference, for use with an Aurora Imaging Library Concord PoE system, is denoted Aurora Imaging Library Concord PoE with ToE since it is typically only applicable to this model of the board. If the information is applicable to the Zebra Concord PoE base model, it will be explicitly specified. For more information, see Using an Aurora Imaging Library Concord PoE system with the Zebra Concord PoE base model.</td></tr><tr><td><code>M_SYSTEM_DEFAULT</code></td><td>Specifies the default system. This value is set during Aurora Imaging Library installation and using the Aurora Imaging Configurator utility. Note that the end-user can always change this value.</td></tr><tr><td><code>M_SYSTEM_GENTL</code></td><td>Allocates an Aurora Imaging Library GenTL system. This allocation opens general communication with a GenTL Producer (library).</td></tr><tr><td><code>M_SYSTEM_GEVIQ</code></td><td>Allocates an Aurora Imaging Library GevIQ system.</td></tr><tr><td><code>M_SYSTEM_GIGE_VISION</code></td><td>Allocates an Aurora Imaging Library GigE Vision system. This allocation opens general communication with all the GigE Vision-compliant cameras (or devices) found on your subnet (through one or more Gigabit Ethernet network adapters in your computer).</td></tr><tr><td><code>M_SYSTEM_HOST</code></td><td>Specifies a Host system. Note that a Host system has no hardware-supported acquisition capabilities, however some acquisition capabilities are available when using a simulated digitizer, allocated using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dig/MdigAlloc"><code>MdigAlloc</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/dig/MdigAlloc"><code>M_EMULATED</code></a>.</td></tr><tr><td><code>M_SYSTEM_INDIO</code></td><td>Allocates an Aurora Imaging Library Indio system. If you need to capture images from a GigE Vision camera, you will need to allocate <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_SYSTEM_GIGE_VISION</code></a> as well.</td></tr><tr><td><code>M_SYSTEM_RADIENTEVCL</code></td><td>Allocates an Aurora Imaging Library Radient eV-CL system.</td></tr><tr><td><code>M_SYSTEM_RAPIXOCL</code></td><td>Allocates an Aurora Imaging Library Rapixo CL system.</td></tr><tr><td><code>M_SYSTEM_RAPIXOCOF</code></td><td>Allocates an Aurora Imaging Library Rapixo CoF system.</td></tr><tr><td><code>M_SYSTEM_RAPIXOCXP</code></td><td>Allocates an Aurora Imaging Library Rapixo CXP system.</td></tr><tr><td><code>M_SYSTEM_USB3_VISION</code></td><td>Allocates an Aurora Imaging Library USB3 Vision system. This allocation opens general communication with all the USB3 Vision-compliant cameras (or devices) connected to your computer.</td></tr><tr><td><code>M_SYSTEM_V4L2</code></td><td>Allocates a Video4Linux2 system. This allocation opens general communication with all the V4L2-compliant cameras (or devices) connected to your computer.</td></tr><tr><td><code>&quot;dailshm://[Passkey:]localhost[:Port]/AILSystemType&quot;</code></td><td>Allocates a DAIL remote system for a separate process on the local computer, using the DAIL SHM protocol. This protocol allows you to communicate between a client and server process on the same computer using shared memory. To allocate a DAIL remote system on a computer, that computer must have a valid DAIL installation.<br>When specifying the string that indicates the local computer:<br>1. If required, replace <em>[Passkey]</em> with the passkey for the DAIL server on the local computer. The passkey is an alphanumeric string of up to 16 characters in length. This passkey is set by the Aurora Imaging Configurator utility in the server settings page. If a passkey was not set for the DAIL server, omit the passkey and the &quot;:&quot; that follows it.<br>2. Following &quot;localhost:&quot;, replace <em>[Port]</em> with the port that the local computer should access to initiate new connections with the DAIL server, unless the default connection port is the listening port of the DAIL server; in which case, omit the port number and the &quot;:&quot; that follows it.<br>3. Replace <em>AILSystemType</em> with any valid Aurora Imaging Library system type listed in this table, such as <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_SYSTEM_RAPIXOCXP</code></a>. The &quot;://&quot; and &quot;/&quot; must be included.<br>&gt; <strong>Note:</strong> The DAIL SHM protocol only supports connections to localhost.<br>Prior to allocating a DAIL remote system, certain conditions must be met. For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C66_Distributed_AIL/ChapterInformation">Distributed Aurora Imaging Library</a>.</td></tr><tr><td><code>&quot;dailtcp://[Passkey:]RemoteComputerName[:Port]/AILSystemType&quot;</code></td><td>Allocates a DAIL remote system on a remote or local computer, using the TCP/IP protocol. To allocate a DAIL remote system on a computer, that computer must have a valid DAIL installation.<br>When specifying the string that indicates the remote computer (or local computer for a DAIL server also running locally):<br>1. If required, replace <em>[Passkey]</em> with the passkey for the remote computer. The passkey is an alphanumeric string of up to 16 characters in length. This passkey is set by the Aurora Imaging Configurator utility in the server settings page. If a passkey was not set for the remote computer, omit the passkey and the &quot;:&quot; that follows it. If you are attempting to connect to a local computer, specify the passkey for the DAIL server on the local computer.<br>2. Replace <em>RemoteComputerName</em> with the remote computer&#x27;s name or IP address; Aurora Imaging Library supports both IPv4 and IPv6 addresses. A typical IPv4 string has the format n.n.n.n, where <em>n</em> is a number between 0 and 255. A typical IPv6 string has the format x❌x❌x❌x:x, where <em>x</em> is a hexadecimal number between 0000 and FFFF. If you are supplying an IPv6 address, you must use square brackets to separate the address from the port. If you are attempting to connect to the local computer, set this to localhost.<br>3. If required, replace <em>[Port]</em> with the port that the local computer should access on the remote computer to initiate new connections, unless the default connection port is the listening port of the DAIL server on the remote computer; in which case, omit the port number and the &quot;:&quot; that follows it. If you are attempting to connect to a local computer, specify the listening port of the DAIL server on the local computer.<br>4. Replace <em>AILSystemType</em> with any valid Aurora Imaging Library system type listed in this table, such as <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_SYSTEM_RAPIXOCXP</code></a>. The &quot;://&quot; and &quot;/&quot; must be included.<br>Prior to allocating a DAIL remote system, certain conditions must be met. For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C66_Distributed_AIL/ChapterInformation">Distributed Aurora Imaging Library</a>.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="systemnum-in-ail_int"><code>SystemNum</code> <em>(in, AIL_INT)</em><a href="#systemnum-in-ail_int" class="hash-link" aria-label="Direct link to systemnum-in-ail_int" title="Direct link to systemnum-in-ail_int" translate="no">​</a></h3>
+<p>Accepts the address of one of the following: <code>AIL_CONST_TEXT_PTR</code></p>
+<p>Specifies the number (rank) or user-defined name of the target board of the specified system type. This parameter can be set to one of the following:</p>
+<p><em>For specifying the number of the target board</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default board.<br>&gt; <strong>Note:</strong> The default board is set in the Aurora Imaging Configurator utility.</td></tr><tr><td><code>M_DEVn</code></td><td>Specifies the device number (rank) of the board. You can set <em>n</em> to one of the following values: 0 &lt;= <em>n</em> &lt;=15.</td></tr><tr><td><code>&quot;BoardIdentifierString&quot;</code></td><td>Specifies the user-defined name of the board. When allocating the board with a name, the InitFlag must be set to<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysControl"><code>M_DEVICE_NAME</code></a>. The name must also have been previously assigned and written to the board. Typically, this is done from a different executable that allocates a system for the board using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_DEVn</code></a>, and then assigns a name to the board using <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysControl"><code>MsysControl</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysControl"><code>M_DEVICE_NAME</code></a>.</td></tr></tbody></table>
+<p><em>For identifying the instance of the GenTL library to use</em></p>
+<blockquote>
+<p><strong>Usage:</strong> You can add the following value to the above-mentioned value to identify the GenTL library for which to allocate an Aurora Imaging Library GenTL system.</p>
+</blockquote>
+<p>All third-party proprietary GenTL libraries installed on your computer are sorted and indexed by Aurora Imaging Library. Use the GenTL Producer index number to identify the library that your Aurora Imaging Library system should use to communicate with the hardware devices on the specified transportation layer. These libraries are indexed and sorted for reference by Aurora Imaging Library (the GenTL Consumer). In all cases, the same number and type of libraries should be installed on every computer that will run your application; the order in which they are installed, however, is not important.</p>
+<p>To determine the number of GenTL libraries installed on your computer, use <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappInquire"><code>MappInquire</code></a> with <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/app/MappInquire"><code>M_GENTL_PRODUCER_COUNT</code></a> or use the <strong>General Default Values</strong> page of the Aurora Imaging Configurator utility.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_GENTL_PRODUCER</code></td><td>Specifies the GenTL Producer (library) for which to allocate this Aurora Imaging Library GenTL system.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="initflag-in-ail_int64"><code>InitFlag</code> <em>(in, AIL_INT64)</em><a href="#initflag-in-ail_int64" class="hash-link" aria-label="Direct link to initflag-in-ail_int64" title="Direct link to initflag-in-ail_int64" translate="no">​</a></h3>
+<p>Specifies how to perform the allocation.</p>
+<p>To specify the type of initialization to perform on the selected system, set this parameter to one of the following:</p>
+<p><em>For specifying the type of initialization setup</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEFAULT</code></td><td>Specifies the default value.</td></tr><tr><td><code>M_CL</code></td><td>Specifies to initialize Camera Link transport layer technology.</td></tr><tr><td><code>M_COMPLETE</code></td><td>Specifies to initialize the system completely; the system is initialized to its default state and any required resident software is downloaded. At least one complete initialization is necessary after you power-up your system.</td></tr><tr><td><code>M_CXP</code></td><td>Specifies to initialize CoaXPress transport layer technology.</td></tr><tr><td><code>M_GEV</code></td><td>Specifies to initialize Ethernet transport layer technology.</td></tr><tr><td><code>M_MIXED</code></td><td>Specifies to initialize the transport layer technology specified by the GenTL Producer (library).</td></tr><tr><td><code>M_U3V</code></td><td>Specifies to initialize USB transport layer technology.</td></tr></tbody></table>
+<p><em>For specifying that the target board is identified using its user-defined name</em></p>
+<blockquote>
+<p><strong>Usage:</strong> You can use the following value on its own, or add it to the above-mentioned value, to set that the target board is identified using its user-defined name.</p>
+</blockquote>
+<blockquote>
+<p><strong>Note:</strong> This InitFlag is also available for the Zebra Concord PoE base model.</p>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_DEVICE_NAME</code></td><td>Specifies that the<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>SystemNum</code></a> parameter identifies the target board using its user-defined name.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="sysidptr-out-ail_id"><code>SysIdPtr</code> *(out, <em>AIL_ID)</em><a href="#sysidptr-out-ail_id" class="hash-link" aria-label="Direct link to sysidptr-out-ail_id" title="Direct link to sysidptr-out-ail_id" translate="no">​</a></h3>
+<p>Specifies the address of the variable in which to write the system identifier or specifies the data type that the function should use to return the system identifier.</p>
+<p><em>For retrieving the identifier or specifying how to return it</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Value</th><th>Description</th></tr></thead><tbody><tr><td><code>M_NULL</code></td><td>Specifies that you will use this function&#x27;s return value to obtain the identifier of the allocated system; in this case, a standard Aurora Imaging Library identifier of type <em>AIL_ID</em> is returned.</td></tr><tr><td><code>M_UNIQUE_ID</code></td><td>Specifies that you will use this function&#x27;s return value to obtain the identifier of the allocated system; in this case, an Aurora Imaging Library smart identifier of type _AIL_UNIQUE_SYS_ID_is returned instead of a standard Aurora Imaging Library identifier.<br>&gt; <strong>Note:</strong> This setting is only available when using C++11 (or later).<br>An Aurora Imaging Library smart identifier manages the lifespan of the Aurora Imaging Library object it owns (similar to a <em>std::unique_ptr</em>). Note, you can use an Aurora Imaging Library smart identifier as though it were a standard Aurora Imaging Library identifier, except that you cannot use it to manually free the system (it is freed automatically). For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C02_Building_an_application/S16_Custom_data_types_extensions_and_portability_functions">Aurora Imaging Library smart identifiers</a>.</td></tr><tr><td><code>Address in which to write the identifier</code></td><td>Specifies the address of an <em>AIL_ID</em> in which to write the identifier of the allocated system.<br>If allocation fails, <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_NULL</code></a> is written as the identifier.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="return-value">Return Value<a href="#return-value" class="hash-link" aria-label="Direct link to Return Value" title="Direct link to Return Value" translate="no">​</a></h2>
+<p><strong>Type:</strong> <code>AIL_ID</code></p>
+<p>The returned value is the system identifier either as a standard identifier (<em>AIL_ID</em>) or a smart identifier (<em>AIL_UNIQUE_SYS_ID</em>). If allocation fails, <code>M_NULL</code> is returned (or <em>nullptr</em> if<a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>M_UNIQUE_ID</code></a> was specified).</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="remarks">Remarks<a href="#remarks" class="hash-link" aria-label="Direct link to Remarks" title="Direct link to Remarks" translate="no">​</a></h2>
+<blockquote>
+<p>If you are creating a DLL that includes a call to <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>MsysAlloc</code></a>, ensure that the call is not made from the <code>DllMain()</code> function, because <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>MsysAlloc</code></a> might load a required DLL and you cannot load a DLL from <code>DllMain()</code>. If necessary, call <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysAlloc"><code>MsysAlloc</code></a> from an initialization function in your DLL instead.</p>
+</blockquote>
+<p>Note that to allocate this system, the Distributed Aurora Imaging Library server cannot be running as a service on the remote computer; you must either set it to run at logon, or start it manually. To set it to run at logon, open the Aurora Imaging Configurator utility and select <strong>Run at every logon with user credentials</strong> in the <strong>Server Settings</strong> pane, found under the <strong>Distributed Aurora Imaging Library</strong> item.</p>
+<p>To start it manually, you must logon to the remote computer and, from the Aurora Imaging Configurator utility, click on the <strong>Start Server</strong> button, found in the <strong>Server Settings</strong> pane under the <strong>Distributed Aurora Imaging Library</strong> item. For more information, see <a class="" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/UserGuide/C66_Distributed_AIL/S03_Preparing_computers_for_Distributed_AIL">Setting up the Distributed Aurora Imaging Library server on remote computers</a>.</p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">sys</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/Reference/sys/MsysControl"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">MsysControl</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#syntax" class="table-of-contents__link toc-highlight">Syntax</a></li><li><a href="#description" class="table-of-contents__link toc-highlight">Description</a></li><li><a href="#parameters" class="table-of-contents__link toc-highlight">Parameters</a><ul><li><a href="#contextappid-in-ail_id" class="table-of-contents__link toc-highlight"><code>ContextAppId</code> <em>(in, AIL_ID)</em></a></li><li><a href="#systemdescriptor-in-ail_const_text_ptr" class="table-of-contents__link toc-highlight"><code>SystemDescriptor</code> <em>(in, AIL_CONST_TEXT_PTR)</em></a></li><li><a href="#systemnum-in-ail_int" class="table-of-contents__link toc-highlight"><code>SystemNum</code> <em>(in, AIL_INT)</em></a></li><li><a href="#initflag-in-ail_int64" class="table-of-contents__link toc-highlight"><code>InitFlag</code> <em>(in, AIL_INT64)</em></a></li><li><a href="#sysidptr-out-ail_id" class="table-of-contents__link toc-highlight"><code>SysIdPtr</code> *(out, <em>AIL_ID)</em></a></li></ul></li><li><a href="#return-value" class="table-of-contents__link toc-highlight">Return Value</a></li><li><a href="#remarks" class="table-of-contents__link toc-highlight">Remarks</a></li></ul></div></div></div></div></main></div></div></div><div class="footerBar_TWO7"><span>Copyright © <!-- -->2026<!-- --> Zebra Technologies.</span><span>Content built from branch: <code>release_1200</code></span><span>Built at: <code>2026-11-18 10:59</code></span></div></div>
+</body>
+</html>
