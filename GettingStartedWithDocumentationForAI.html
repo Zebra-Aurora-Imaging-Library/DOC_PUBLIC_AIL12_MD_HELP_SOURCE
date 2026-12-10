@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started: Aurora Imaging Library Documentation for AI</title>
+  <style>
+    :root {
+      --zebra-grey: #f2f2f2;
+      --zebra-grey-border: #d9d9d9;
+      --text: #000;
+      --muted: #555;
+      --border: #e1e4e8;
+      --bg: #ffffff;
+      --bg-alt: #f7f8fa;
+      --code-bg: #f6f8fa;
+      --link: #0071d9;
+      --link-hover: #004f99;
+      --note-bg: #fffbe6;
+      --note-border: #FFD100;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      letter-spacing: 0.04em;
+      color: #000;
+      background: var(--bg);
+    }
+
+    header.page-header {
+      background: #fff;
+      border-bottom: 1px solid #333;
+      padding: 22px 0;
+    }
+    header.page-header .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+    }
+    header.page-header img.zebra-logo {
+      height: 44px;
+      width: auto;
+      display: block;
+      mix-blend-mode: multiply;
+    }
+
+    .title-block {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 24px 0 24px;
+    }
+    .title-block h1 {
+      margin: 0;
+      font-size: 42px;
+      line-height: 1.2;
+      font-weight: 400;
+      color: #000;
+    }
+    .title-block .last-updated {
+      margin: 8px 0 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 16px 24px 60px 24px;
+    }
+
+    main > p:first-of-type {
+      font-size: 17px;
+      color: #000;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-top: 46px;
+      margin-bottom: 12px;
+      page-break-after: avoid;
+      break-after: avoid;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-top: 24px;
+      margin-bottom: 8px;
+      page-break-after: avoid;
+      break-after: avoid;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    li, blockquote, pre, table, .note {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    p { margin: 0 0 12px 0; }
+
+    a { color: var(--link); text-decoration: none; }
+    a:hover { color: var(--link-hover); text-decoration: underline; }
+
+    ul, ol { padding-left: 24px; margin: 0 0 14px 0; }
+    li { margin-bottom: 4px; }
+
+    code {
+      font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.9em;
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1px 6px;
+    }
+
+    pre {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      margin: 0 0 16px 0;
+    }
+    pre code {
+      background: transparent;
+      border: none;
+      padding: 0;
+      font-size: 0.9em;
+    }
+
+    blockquote {
+      margin: 0 0 16px 0;
+      padding: 10px 16px;
+      border-left: 4px solid var(--zebra-yellow);
+      background: var(--bg-alt);
+      color: var(--text);
+      font-style: italic;
+    }
+    blockquote p { margin: 0; }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 0 0 18px 0;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--bg-alt);
+      font-weight: 700;
+    }
+
+    .note {
+      background: #f7f8fa;
+      border-left: 4px solid #e4e6ea;
+      padding: 16px 20px;
+      margin: 26px 0;
+      font-weight: 400;
+      letter-spacing: normal;
+      line-height: 1.6;
+    }
+    .note p { margin: 0 0 8px 0; }
+    .note p:last-child, .note ul:last-child { margin-bottom: 0; }
+
+    .feedback-email {
+      display: inline-block;
+      font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+      background: var(--bg-alt);
+      border: 1px dashed #b8b8b8;
+      padding: 6px 10px;
+      border-radius: 4px;
+    }
+
+    .chat-mock { margin: 18px 0 24px 0; }
+    .chat-box {
+      border: 2px solid #0071d9;
+      border-radius: 14px;
+      padding: 16px 18px 14px 18px;
+      background: #fff;
+      letter-spacing: normal;
+    }
+    .chat-prompt { font-size: 16px; color: #333; min-height: 44px; }
+    .chat-code { font-family: Consolas, "Liberation Mono", monospace; font-size: 0.9em; }
+    .chat-bar { display: flex; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--bg-alt);
+      border-radius: 8px;
+      padding: 5px 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .chip-label { font-weight: 400; color: var(--muted); margin-right: 8px; }
+    .chat-send { margin-left: auto; color: #0071d9; font-size: 20px; }
+    .chat-mock figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+    footer.page-footer {
+      background: #fff;
+      border-top: 1px solid #d9d9d9;
+      padding: 24px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer.page-footer .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    footer.page-footer p { margin: 0 0 6px 0; }
+    footer.page-footer a { color: var(--link); }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <img class="zebra-logo" alt="Zebra" src="data:image/png;base64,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vLDwG/eE8/s3BCkeAAAACXBIWXMAAC4jAAAuIwF4pT92AAADcGlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSfvu78nIGlkPSdXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQnPz4NCjx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iPjxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+PHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9InV1aWQ6ZmFmNWJkZDUtYmEzZC0xMWRhLWFkMzEtZDMzZDc1MTgyZjFiIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iPjxkYzpjcmVhdG9yPjxyZGY6U2VxIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+PHJkZjpsaT5NY0RvdWdhbGwsIEphbWVzPC9yZGY6bGk+PC9yZGY6U2VxPg0KCQkJPC9kYzpjcmVhdG9yPjwvcmRmOkRlc2NyaXB0aW9uPjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSJ1dWlkOmZhZjViZGQ1LWJhM2QtMTFkYS1hZDMxLWQzM2Q3NTE4MmYxYiIgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iPjxleGlmOkRhdGVUaW1lT3JpZ2luYWw+MjAyNS0wNy0zMVQxMjo0NTo0Ni40MzE8L2V4aWY6RGF0ZVRpbWVPcmlnaW5hbD48L3JkZjpEZXNjcmlwdGlvbj48cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0idXVpZDpmYWY1YmRkNS1iYTNkLTExZGEtYWQzMS1kMzNkNzUxODJmMWIiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyI+PHhtcDpDcmVhdGVEYXRlPjIwMjUtMDctMzFUMTI6NDU6NDYuNDMxPC94bXA6Q3JlYXRlRGF0ZT48L3JkZjpEZXNjcmlwdGlvbj48L3JkZjpSREY+PC94OnhtcG1ldGE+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">
+    </div>
+  </header>
+
+  <div class="title-block">
+    <h1>Getting Started: Aurora Imaging Library Documentation for AI</h1>
+    <p class="last-updated">Last updated: December 9, 2026</p>
+  </div>
+
+  <main>
+    <p>
+      To help you use AI tools (such as <strong>Claude</strong>, <strong>Cursor</strong>,
+      <strong>GitHub Copilot</strong>, or <strong>Gemini</strong>) with Aurora Imaging Library,
+      the documentation is published in GitHub repos formatted for AI consumption. Each Aurora Imaging Library
+      release has two repos, one in Markdown and one in PDF:
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Version</th>
+          <th>Repo</th>
+          <th>Format</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td rowspan="2">Aurora Imaging Library 12</td>
+          <td><a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_MD"><code>DOC_PUBLIC_AIL12_MD</code></a></td>
+          <td>Markdown (<code>.md</code>) files*</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_PDF"><code>DOC_PUBLIC_AIL12_PDF</code></a></td>
+          <td>PDF files</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Aurora Imaging Library 11</td>
+          <td><a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL11_MD"><code>DOC_PUBLIC_AIL11_MD</code></a></td>
+          <td>Markdown (<code>.md</code>) files*</td>
+        </tr>
+        <tr>
+          <td><a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL11_PDF"><code>DOC_PUBLIC_AIL11_PDF</code></a></td>
+          <td>PDF files</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3"><em>*Use the Markdown (MD) repo whenever possible. It is the best source for AI tools.</em></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <p>
+      Repo names follow the pattern <code>DOC_PUBLIC_AIL&lt;version&gt;_MD</code> or
+      <code>DOC_PUBLIC_AIL&lt;version&gt;_PDF</code>. Use the repo that matches your
+      Aurora Imaging Library version. The examples on this page use Aurora Imaging Library 12; for another
+      version, replace <code>AIL12</code> with your version (for example, <code>AIL11</code>).
+    </p>
+
+    <p>
+      After you point an AI tool at a repo, you can ask natural-language questions about
+      Aurora Imaging Library (for example, <em>&ldquo;How do I find a model and read a
+      string?&rdquo;</em>) and get answers based on the documentation, including code
+      samples in C, C++, C#, and Python.
+    </p>
+
+    <div class="note">
+      <p>
+        These repos are intended for AI consumption. For the official human-readable
+        documentation, see the product support page at
+        <a href="https://zebra.com/ail-info">zebra.com/ail-info</a> (Documentation tab).
+      </p>
+    </div>
+
+    <h2 id="quick-start-md">Quick start: Markdown repo (recommended)</h2>
+
+    <p>The following steps provide a basic methodology for using the Aurora Imaging Library documentation with AI:</p>
+
+    <h3>1. Clone the repo</h3>
+<pre><code>git clone https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_MD.git</code></pre>
+
+    <h3>2. Open the folder in your AI tool</h3>
+    <p>
+      Open the cloned <code>DOC_PUBLIC_AIL12_MD</code> folder as a project or workspace in
+      your AI tool, or start the tool from that folder, to give the AI access to it as a
+      source. If the AI does not use the folder automatically, reference it in your prompt
+      or attach it as context (for example, with <code>#codebase</code> in GitHub Copilot).
+      The exact method depends on the tool.
+    </p>
+
+    <h3>3. Choose a strong reasoning model</h3>
+    <p>
+      Use a strong reasoning model. Stronger models give more accurate code, better
+      cross-module reasoning, and more useful citations back to the documentation.
+    </p>
+
+    <h3>4. Ask a question</h3>
+    <p>Name the repo in your prompt to direct the AI to look there first:</p>
+    <blockquote>
+      <p>
+        Using <strong>DOC_PUBLIC_AIL12_MD</strong>, give me the steps to create an Aurora
+        Imaging Library application that finds a model and reads a string. Include the
+        Python code.
+      </p>
+    </blockquote>
+    <p>More example prompts, from simple to complex:</p>
+    <ul>
+      <li><em>Simple:</em> &ldquo;Using DOC_PUBLIC_AIL12_MD, what does
+          <code>MbufAlloc2d</code> do?&rdquo;</li>
+      <li><em>Typical:</em> &ldquo;Using DOC_PUBLIC_AIL12_MD, write a C# example that
+          performs a 1D barcode read.&rdquo;</li>
+      <li><em>Complex:</em> &ldquo;Using DOC_PUBLIC_AIL12_MD, summarize how to grab from a
+          GenICam camera with <code>MdigProcess</code>, run a model find on each frame, and
+          save matches to disk. Provide C++ code.&rdquo;</li>
+    </ul>
+    <p>
+      The following illustration shows a generic AI chat box with the repo added as a
+      source and a strong reasoning model selected. The controls differ between tools, but
+      the setup is the same. Make sure the repo is selected; otherwise, the answers are not
+      based on the documentation.
+    </p>
+    <figure class="chat-mock" role="img" aria-label="Illustration of an AI chat box with the repo DOC_PUBLIC_AIL12_MD selected as a source and a strong reasoning model selected">
+      <div class="chat-box">
+        <div class="chat-prompt">Using DOC_PUBLIC_AIL12_MD, what does <span class="chat-code">MbufAlloc2d</span> do?</div>
+        <div class="chat-bar">
+          <span class="chip"><span class="chip-label">Source</span>DOC_PUBLIC_AIL12_MD</span>
+          <span class="chip"><span class="chip-label">Model</span>Strong reasoning model</span>
+          <span class="chat-send"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2L18 10L2 18L5.5 10Z" fill="none" stroke="#0071d9" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+        </div>
+      </div>
+      <figcaption>Illustration: chat box with the Aurora Imaging Library 12 Markdown repo and a strong reasoning model selected.</figcaption>
+    </figure>
+
+    <h3>Tips</h3>
+    <ul>
+      <li>Name the repo in the first prompt of a session to base the AI's answers on it.</li>
+      <li>Ask the AI to cite the file or section it used, and verify the answer against it.</li>
+      <li>For longer projects, keep the cloned folder in your workspace.</li>
+    </ul>
+
+    <h3>Alternatives</h3>
+    <ul>
+      <li><strong>AI tool that connects to GitHub:</strong> No clone is needed. Select
+          <code>DOC_PUBLIC_AIL12_MD</code> as the repo or source in the tool (for example,
+          the GitHub Copilot coding agent on github.com).</li>
+      <li><strong>AI tool that cannot open a folder (for example, a web chat):</strong> Use the
+          <a href="#chat-tool">chat-tool workflow</a>.</li>
+    </ul>
+
+    <h2 id="chat-tool">Chat-tool workflow</h2>
+    <p>Most web-based chat tools (for example, Gemini) do not accept a whole repo, so attach only the files you need.</p>
+    <ol>
+      <li><strong>Pick the files.</strong> Browse <a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_MD"><code>DOC_PUBLIC_AIL12_MD</code></a> on GitHub. A good
+          starting set is the <strong>User Guide</strong> overview file plus
+          <code>Reference/&lt;Module&gt;/&lt;Module&gt;.md</code> for the module you are using
+          (for example, <code>Mbuf</code>, <code>Mim</code>, or <code>MdigProcess</code>).</li>
+      <li><strong>Attach the <code>.md</code> files</strong> to a new chat (drag and drop, or
+          <em>Attach file</em>).</li>
+      <li><strong>Ask your question</strong> and name the files:
+        <blockquote>
+          <p>
+            Using the attached <code>UserGuide.md</code> and <code>MdigProcess.md</code>, give
+            me a C++ example that grabs continuously from a GenICam camera and processes each
+            frame.
+          </p>
+        </blockquote>
+      </li>
+    </ol>
+    <p>
+      If your tool accepts PDFs only, use <code>DOC_PUBLIC_AIL12_PDF</code> (clone it or
+      download the files from GitHub) and attach the relevant PDFs instead. The repo has one
+      PDF per guide or module: <code>UserGuide</code>, <code>Reference/&lt;Module&gt;</code>,
+      <code>Examples</code>, <code>BoardSpecificNotes</code>, and <code>ReleaseNotes</code>.
+    </p>
+    <p>
+      The chat-tool workflow gives the AI less context than the quick start workflow. For larger
+      or open-ended questions, use the quick start workflow.
+    </p>
+
+    <h2 id="works-well">Accuracy and limitations</h2>
+    <p>
+      AI tools can work well for answering questions about Aurora Imaging Library and
+      generating code from the documentation, especially if you use the strongest reasoning
+      models. They can also give incorrect information and, in some cases, be less reliable,
+      for example, when asked about the exact numerical behavior of operations, very recent
+      additions, or topics that depend on hardware-specific notes (board-specific notes) that you did not provide.
+      Always verify AI-generated answers and code for accuracy.
+    </p>
+
+    <h2 id="feedback">Feedback</h2>
+          <p>
+        Send feedback to
+        <a href="mailto:AuroraAIDocFeedback@zebra.mail.onmicrosoft.com" class="feedback-email">AuroraAIDocFeedback@zebra.mail.onmicrosoft.com</a>.
+        Include:
+      </p>
+      <ul>
+        <li>The repo you used (version, and MD or PDF)</li>
+        <li>The AI tool and model</li>
+        <li>The prompt you sent</li>
+        <li>The result you expected and the result you got</li>
+      </ul>
+
+    <h2 id="more-info">More information</h2>
+    <ul>
+      <li>Official documentation: <a href="https://zebra.com/ail-info">zebra.com/ail-info</a></li>
+      <li>Aurora Imaging Library 12 repos: <a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_MD"><code>DOC_PUBLIC_AIL12_MD</code></a>, <a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_PDF"><code>DOC_PUBLIC_AIL12_PDF</code></a></li>
+      <li>Aurora Imaging Library 11 repos: <a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL11_MD"><code>DOC_PUBLIC_AIL11_MD</code></a>, <a href="https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL11_PDF"><code>DOC_PUBLIC_AIL11_PDF</code></a></li>
+      <li>Experimental HTML help built from the MD repos (may change or be removed):
+          <a href="https://zebra-aurora-imaging-library.github.io/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/">Aurora Imaging Library 12</a>,
+          <a href="https://zebra-aurora-imaging-library.github.io/DOC_PUBLIC_AIL11_MD_HELP_SOURCE/">Aurora Imaging Library 11</a></li>
+    </ul>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <p>
+        <a href="https://www.zebra.com/us/en/about-zebra/company-information/legal.html">Legal</a> |
+        <a href="https://www.zebra.com/us/en/about-zebra/company-information/legal/terms-of-use.html">Terms of Use</a> |
+        <a href="https://www.zebra.com/us/en/about-zebra/company-information/legal/privacy-statement.html">Privacy Policy</a>
+      </p>
+      <p>
+        The Zebra wordmark and logo are trademarks of Zebra Technologies Corp.,
+        registered in many jurisdictions worldwide. All other trademarks are the
+        property of their respective owners. &copy;2026 Zebra Technologies Corp. and/or its affiliates.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
